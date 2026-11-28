@@ -433,9 +433,10 @@
    "dashboard": "https://www.revid.ai/affiliate",
    "platform": "In-app affiliate page (one-click join, no approval)",
    "partner_since": "2026-11-19",
-   "status": "active — link issued; en hub Hero Pick 2026-11-28 22:30 (Before/After global short); pricing re-read live 2026-11-28 22:37-22:44 KST",
+   "status": "active — link issued; moved from en hub Hero Pick to the collapsed tested-tools list 2026-11-29 07:30 (Klap took the hero); pricing re-read live 2026-11-28 22:37-22:44 KST",
    "rules": "No coupon/deal sites, no brand-keyword ads, no self-referral, no ads-driven commissions",
    "placed_on": [
+    "en/index.html (collapsed 'View all tested tools' list — badge 'Last night's pick · a few free credits', 2026-11-29 07:30)",
     "en/index.html (Hero Pick, 2026-11-28 22:30 global short — replaced Submagic)",
     "en/index.html (section 03 'Try today's pick, free' card, 2026-11-28 22:30)",
     "en/index.html (hero pick, 2026-11-22 22:30 global short — replaced by Fliki later that night)"
@@ -598,7 +599,7 @@
    "promo_code": "HEEJAE",
    "promo_code_note": "30% off the first payment — issued by the affiliate dashboard on 2026-11-24 together with the link",
    "signup": "klap.app/affiliate sign-up completed 2026-11-24 with phappyj@gmail.com (Google sign-in); product account still on the free trial",
-   "status": "active — link https://klap.app?via=heejae + code HEEJAE (30% off first payment); Pro plan live on phappyj@gmail.com; moved from en hub Hero Pick to the collapsed list 2026-11-25 07:30 (LoopCV took the hero)",
+   "status": "active — link https://klap.app?via=heejae + code HEEJAE (30% off first payment); Pro plan live on phappyj@gmail.com; en hub Hero Pick again 2026-11-29 07:30 (Before/After global short, real 6-clip project page + live pricing read 29 Nov)",
    "contact": "Louise Lansdell <louise@videoshortsklapp.com> — Partnerships, Klap",
    "source": "Inbound partnership email 2026-11-23 14:16 UTC, sent after she saw the Work Cheatkey quso.ai Short 'I Stopped Cutting Podcasts By Hand'; affiliate kit + video brief followed 2026-11-23 22:50 / 23:10 UTC",
    "gmail": {
@@ -610,30 +611,29 @@
     "followup_sent_at": "2026-11-24 14:00 KST"
    },
    "placed_on": [
-    "en/tools/klap.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
+    "en/index.html (Hero Pick, 2026-11-29 07:30 global short — replaced Revid) + section 03 'Try today's pick, free' card (same slot)",
+    "en/tools/klap.html — tool test page, affiliate CTA data-loc=en_tool_page (updated 2026-11-29 with the 6-clip run)",
     "kr hub index.html #tips-section card tip-009 'AI · 영상·마케팅 · 09' (2026-11-25 08:30 short + deals.json tips front)",
-    "en/index.html (collapsed 'View all tested tools' list — badge now '1 video free · no card', stale 'Last night's pick' badge cleared 2026-11-25 22:30)",
+    "en/index.html (collapsed 'View all tested tools' list, 2026-11-25 22:30 → back to the hero 2026-11-29 07:30)",
     "en/index.html (Hero Pick, 2026-11-24 22:30 global short — replaced Submagic)",
-    "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'I ran the same 11-minute interview through Klap, quso.ai and OpusClip' (2026-11-26, affiliate CTA in the closing list + code HEEJAE named in the disclosure): https://dev.to/workcheatkeyai/i-ran-the-same-11-minute-interview-through-klap-qusoai-and-opusclip-db8 · https://medium.com/@workcheatkeyai/i-ran-the-same-11-minute-interview-through-klap-quso-ai-and-opusclip-e5607b09781f"
+    "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'I ran the same 11-minute interview through Klap, quso.ai and OpusClip' (2026-11-26): https://dev.to/workcheatkeyai/i-ran-the-same-11-minute-interview-through-klap-qusoai-and-opusclip-db8"
    ],
-   "pricing_checked": "2026-11-24 22:31 KST — klap.app/pricing read in the browser (Monthly toggle) and the 'Is Klap free?' FAQ expanded at 125% zoom",
+   "pricing_checked": "2026-11-29 07:35-07:38 KST — klap.app/pricing (Monthly and Yearly toggles) + the expanded 'Is Klap free?' FAQ on the logged-in Pro account; affiliate page FAQ 'What isn't allowed?' read the same day (spam, false claims, cookie stuffing, posing as Klap — no coupon restriction stated)",
    "pricing": {
-    "free_plan": "One video, no credit card: create a free account and Klap turns that video into clips you can preview and edit. Downloading and posting clips needs a paid plan.",
-    "basic": "USD 29/month — 100 clips/month, 1 user",
-    "pro": "USD 79/month — 300 clips/month ('Current Plan' on the account)",
-    "pro_plus": "USD 189/month — 1,000 clips/month",
-    "yearly": "Yearly billing saves 50%: $14.50 / $39.50 / $94.50 per month ($174 / $474 / $1,134 a year)",
-    "billing_unit": "Priced per clip generated, not per minute; source videos up to 3 hours; paid exports carry no Klap branding",
-    "promo": "Code HEEJAE takes 30% off the first payment (creator codes apply to monthly checkout)",
-    "source_quote": "FAQ 'Is Klap free?': 'You can try Klap free on 1 video with no credit card: create a free account and Klap turns that video into clips you can preview and edit. Downloading and posting clips needs a paid plan. Paid exports carry no Klap branding. Paid plans: Basic is $14.50/month for 100 clips a month, Pro $39.50/month for 300 clips and Pro+ $94.50/month for 1,000 clips, all billed yearly ($29, $79 and $189 month to month).'"
+    "free": "1 video, no card — clips can be previewed and edited; downloading and posting need a paid plan; free clips stay inside Klap",
+    "basic": "$29/mo — 100 clips a month ($14.50/mo billed yearly, $174/yr)",
+    "pro": "$79/mo — 300 clips ($39.50/mo yearly, $474/yr) — the plan the logged-in account shows as 'Current Plan'",
+    "pro_plus": "$189/mo — 1,000 clips ($94.50/mo yearly, $1,134/yr)",
+    "billing_unit": "clip (not minutes of source); source up to 3 hours"
    },
    "honest_limit": "The free plan is one video and it is view-only: you can preview and edit the clips, but downloading or posting them needs a paid plan. After that it is $29/month for 100 clips — priced per clip generated. Clip count follows how much speech/topic the source has: our 2026-11-25 tests gave 1 clip from a 1:42 Korean seminar and 6 clips from the 11:42 interview (Klap said 'not enough speech' for the short one).",
-   "video": "downloads/cheatkey-global-short-2026-11-24-2230-klap.mp4 (22:30 global short, 13.75s) + https://youtu.be/fO5qMd91kik (9-min head-to-head long form) + https://youtu.be/zRBpAEsWfSg (08:30 KR tip-009, 12.63s)",
+   "video": "downloads/cheatkey-global-short-2026-11-29-0730-klap.mp4 (07:30 global short, 13.58s) — YouTube https://youtube.com/shorts/WocU9FFHsg0 · TikTok (URL in the 29 Nov publish note) · earlier: downloads/cheatkey-global-short-2026-11-24-2230-klap.mp4 + https://youtu.be/fO5qMd91kik (9-min head-to-head)",
    "head_to_head": {
     "test": "Same 11:42 interview (Blender Foundation 'Interview: Ton Roosendaal introducing Project Gooseberry', CC BY 3.0) pasted as the same YouTube link into both tools, default settings, 2026-11-24 20:20-21:00 KST",
     "klap": "6 clips, virality scores 82/80/78/75/70/68 with a stated reason per clip; cuts inside the clip (transcript gaps + waveform holes), captions burned in word by word, layout follows the speaker",
     "opusclip": "18 clips, scores 84-73; 4 Blender Cloud clips on the same moment, 2 clips opening on a black frame; top clip 1:35 is one continuous take; 'Creative Commons' mis-transcribed as 'Graves Common'"
-   }
+   },
+   "measured_run_2026_11_29": "Project 'Interview: Ton Roosendaal introducing Project Gooseberry' (source YouTube G5CAAY-unN4, 11:42) — 6 shorts scored 82, 80, 78, 75, 70, 68 out of 100; clip lengths 0:17-0:48; captions word-timed and burned in, editor timeline still editable. One real caption miss seen in the editor: 'everything is in the cloud' rendered as 'club'."
   }
  ],
  "_updated": "2026-11-28 07:30 — Submagic Hero Pick (Before/After short), Fliki to the collapsed list, Submagic re-measured 28 Nov",
