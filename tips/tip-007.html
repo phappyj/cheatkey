@@ -113,6 +113,30 @@
   .cta .txt{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:800;line-height:1.4;letter-spacing:-0.02em}
   .cta .txt svg{flex:0 0 auto;width:15px;height:15px;color:#6EE7B7}
   .fine{margin:8px 1px 0;font-size:10.5px;line-height:1.6;color:var(--ink-3);font-weight:500}
+  /* ── 첫 화면 히어로 CTA (모바일 첫 화면에서 바로 눌리는 1탭 버튼) ── */
+  .hero{margin:14px 0 2px;padding:13px 13px 12px;border:1px solid var(--mint-line);
+    border-radius:16px;background:linear-gradient(180deg,#F7FDFA 0%,#EFFAF5 100%)}
+  .hero .hc-k{display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:.06em;
+    color:var(--mint-deep);background:#fff;border:1px solid var(--mint-line);
+    border-radius:999px;padding:3px 8px;margin-bottom:8px}
+  .hero .hc-result{margin:0 0 11px;font-size:14.2px;font-weight:800;line-height:1.5;
+    letter-spacing:-0.035em;color:var(--ink)}
+  .hero-btn{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;
+    min-height:52px;padding:14px 15px;border:0;border-radius:13px;background:var(--mint-deep);
+    color:#fff;font:inherit;font-size:14.5px;font-weight:800;letter-spacing:-0.025em;
+    text-align:center;text-decoration:none;cursor:pointer;
+    box-shadow:0 10px 22px -14px rgba(11,122,85,.85)}
+  .hero-btn:active{transform:scale(.99)}
+  .hero-btn svg{flex:0 0 auto;width:15px;height:15px;color:#A7F3D0}
+  .hc-fine{margin:8px 1px 0;font-size:10.5px;line-height:1.55;color:#55655D;font-weight:600}
+  .hc-fine .aff{color:var(--ink-3);font-weight:600}
+  .mini-cta{display:flex;align-items:center;gap:8px;margin:9px 0 0;padding:11px 13px;
+    background:#fff;border:1px solid var(--mint-line);border-radius:12px;text-decoration:none}
+  .mini-cta:active{background:var(--mint-soft)}
+  .mini-cta .t{min-width:0;font-size:12.4px;font-weight:700;color:#374151;line-height:1.45;
+    letter-spacing:-0.02em}
+  .mini-cta .go{margin-left:auto;flex:0 0 auto;font-size:11.5px;font-weight:800;
+    color:var(--mint-deep);white-space:nowrap}
   .more{margin-top:26px}
   .more-head{display:flex;align-items:baseline;gap:8px;margin-bottom:10px;padding:0 2px}
   .more-head b{font-size:13px;font-weight:800;letter-spacing:-0.03em}
@@ -281,8 +305,21 @@
         <span>프롬프트 1탭 복사</span>
       </div>
 
+      <section class="hero" aria-label="바로 시작하기">
+        <span class="hc-k">이 툴이 해주는 것</span>
+        <p class="hc-result">메일 열면 답장 초안이 옆에, 톤만 고르면 사내 말투</p>
+        <a class="hero-btn" href="https://rytr.me?via=heejae" target="_blank" rel="noopener sponsored" data-aff="Rytr" data-cat="AI Tips" data-id="tip-007" data-loc="tip_hero_cta"><span>Rytr 무료로 시작하기</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <p class="hc-fine"><span class="aff">제휴 링크</span> · 무료 월 10,000자·소스 1개 · 무료는 언어 1개만</p>
+      </section>
+
       <h2><span class="k">01</span>3단계면 끝</h2>
       <ol class="steps"><li><span class="num">1</span><span class="body"><span class="k">연결</span><span class="v">Rytr에 Gmail(또는 Slack·캘린더) 한 개를 연결 — 무료 플랜은 소스 1개까지</span></span></li><li><span class="num">2</span><span class="body"><span class="k">초안</span><span class="v">메일 스레드를 열고 'Reply ready' 카드의 초안을 확인 → 내가 고쳐서 발송 (승인 없이는 나가지 않음)</span></span></li><li><span class="num">3</span><span class="body"><span class="k">톤 맞추기</span><span class="v">Tone(정중·간결 등)·Language를 고르고 다시 쓰기, 주간보고는 Create에서 아래 프롬프트로 초안 생성</span></span></li></ol>
+      <a class="mini-cta" href="https://rytr.me?via=heejae" target="_blank" rel="noopener sponsored"
+        data-aff="Rytr" data-cat="AI Tips" data-id="tip-007"
+        data-loc="tip_after_steps">
+        <span class="t">이 3단계, Rytr에서 그대로 해보기</span>
+        <span class="go">열어보기 →</span>
+      </a>
     <h2><span class="k">02</span>복사해서 그대로 쓰는 프롬프트</h2>
     <div class="prompt">
       <div class="prompt-bar">

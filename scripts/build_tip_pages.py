@@ -92,6 +92,76 @@ SEO_OVERRIDES = {
     },
 }
 
+# 첫 화면(히어로 직하) 카드용 문구. 없으면 deals.json 의 sub/note 에서 자동으로 만든다.
+# result: 이 툴이 해주는 핵심 결과 한 줄 / cta: 1탭 버튼 문구 / free: 무료 한도·주의점 한 줄
+HERO = {
+    "tip-013": {
+        "result": "주제 한 줄 → 표지·목차·요약 15장, 1분 완성",
+        "cta": "무료 크레딧으로 3장 만들어보기",
+        "free": "무료는 가입 크레딧 3장까지 · 4장부터 결제, PDF 저장도 유료",
+    },
+    "tip-012": {
+        "result": "답할 요점 3줄 → 톤만 고르면 답장 초안 5초",
+        "cta": "Rytr 무료로 시작하기",
+        "free": "무료 월 10,000자·소스 1개 · 무료는 한 달에 언어 1개만",
+    },
+    "tip-011": {
+        "result": "예약 링크 하나 → 상대가 빈 시간 선택, 확정 메일까지 자동",
+        "cta": "Lunacal 7일 무료로 시작",
+        "free": "7일 무료 체험 뒤 월 $9 · 손님용 예약 페이지는 한국어 미지원",
+    },
+    "tip-010": {
+        "result": "거래처 메일 → 구글시트에 자동으로 한 줄씩, 코드 0줄",
+        "cta": "Make 무료로 시작하기",
+        "free": "무료 월 1,000크레딧·15분 간격 · 메일 1통에 2크레딧",
+    },
+    "tip-009": {
+        "result": "세미나 영상 링크 → 쇼츠 클립·한국어 자막까지 한 번에",
+        "cta": "Klap 무료로 열어보기",
+        "free": "무료는 미리보기·편집만, 내려받기는 Basic $29/월부터",
+    },
+    "tip-008": {
+        "result": "보고서 문단 붙여넣으면 AI 티 문장을 10초에 표시",
+        "cta": "무료 크레딧 100개로 검사하기",
+        "free": "무료 100크레딧(약 10,000단어) · 점수는 참고용 신호",
+    },
+    "tip-007": {
+        "result": "메일 열면 답장 초안이 옆에, 톤만 고르면 사내 말투",
+        "cta": "Rytr 무료로 시작하기",
+        "free": "무료 월 10,000자·소스 1개 · 무료는 언어 1개만",
+    },
+    "tip-006": {
+        "result": "녹음만 올리면 전사·화자 구분·요약·할 일까지",
+        "cta": "Speak AI 7일 무료 체험",
+        "free": "7일 체험(카드 없이) · 이후 전사 2크레딧/시간",
+    },
+    "tip-005": {
+        "result": "보고서 본문 → 장면·자막·목소리 붙은 30초 영상",
+        "cta": "Pictory 무료 체험 시작",
+        "free": "무료 체험은 720p·워터마크·영상 3개까지",
+    },
+    "tip-004": {
+        "result": "주제 + 결론 3줄 → 표지·차트·본문 15장 자동 구성",
+        "cta": "Decktopus 무료로 시작",
+        "free": "무료는 크레딧·장수 제한 · 한국어는 폰트 1분 수정",
+    },
+    "tip-003": {
+        "result": "매일 07:00, 메일·일정 요약이 내 메일로 자동 도착",
+        "cta": "Make 무료로 시작하기",
+        "free": "무료 월 1,000크레딧이면 하루 1회는 충분",
+    },
+    "tip-001": {
+        "result": "회의 메모 붙여넣으면 결정·할 일·다음 안건 표로",
+        "cta": "",
+        "free": "가입·결제 없이 프롬프트만 복사하면 끝",
+    },
+    "tip-002": {
+        "result": "상대·사정·대안 3줄이면 20초 만에 거절 메일",
+        "cta": "",
+        "free": "가입·결제 없이 프롬프트만 복사하면 끝",
+    },
+}
+
 CSS = """
   :root{
     --bg:#F8F9FA; --card:#FFFFFF; --line:#EAECEF; --line-2:#F1F2F4;
@@ -178,6 +248,30 @@ CSS = """
   .cta .txt{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:800;line-height:1.4;letter-spacing:-0.02em}
   .cta .txt svg{flex:0 0 auto;width:15px;height:15px;color:#6EE7B7}
   .fine{margin:8px 1px 0;font-size:10.5px;line-height:1.6;color:var(--ink-3);font-weight:500}
+  /* ── 첫 화면 히어로 CTA (모바일 첫 화면에서 바로 눌리는 1탭 버튼) ── */
+  .hero{margin:14px 0 2px;padding:13px 13px 12px;border:1px solid var(--mint-line);
+    border-radius:16px;background:linear-gradient(180deg,#F7FDFA 0%,#EFFAF5 100%)}
+  .hero .hc-k{display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:.06em;
+    color:var(--mint-deep);background:#fff;border:1px solid var(--mint-line);
+    border-radius:999px;padding:3px 8px;margin-bottom:8px}
+  .hero .hc-result{margin:0 0 11px;font-size:14.2px;font-weight:800;line-height:1.5;
+    letter-spacing:-0.035em;color:var(--ink)}
+  .hero-btn{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;
+    min-height:52px;padding:14px 15px;border:0;border-radius:13px;background:var(--mint-deep);
+    color:#fff;font:inherit;font-size:14.5px;font-weight:800;letter-spacing:-0.025em;
+    text-align:center;text-decoration:none;cursor:pointer;
+    box-shadow:0 10px 22px -14px rgba(11,122,85,.85)}
+  .hero-btn:active{transform:scale(.99)}
+  .hero-btn svg{flex:0 0 auto;width:15px;height:15px;color:#A7F3D0}
+  .hc-fine{margin:8px 1px 0;font-size:10.5px;line-height:1.55;color:#55655D;font-weight:600}
+  .hc-fine .aff{color:var(--ink-3);font-weight:600}
+  .mini-cta{display:flex;align-items:center;gap:8px;margin:9px 0 0;padding:11px 13px;
+    background:#fff;border:1px solid var(--mint-line);border-radius:12px;text-decoration:none}
+  .mini-cta:active{background:var(--mint-soft)}
+  .mini-cta .t{min-width:0;font-size:12.4px;font-weight:700;color:#374151;line-height:1.45;
+    letter-spacing:-0.02em}
+  .mini-cta .go{margin-left:auto;flex:0 0 auto;font-size:11.5px;font-weight:800;
+    color:var(--mint-deep);white-space:nowrap}
   .more{margin-top:26px}
   .more-head{display:flex;align-items:baseline;gap:8px;margin-bottom:10px;padding:0 2px}
   .more-head b{font-size:13px;font-weight:800;letter-spacing:-0.03em}
@@ -521,6 +615,64 @@ TRACKER = r"""<script>
 """
 
 
+# ────────────────────────── hero CTA ──────────────────────────
+ARROW_SVG = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" '
+             'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+             '<path d="M5 12h14M13 6l6 6-6 6"/></svg>')
+COPY_SVG = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" '
+            'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+            '<rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>')
+
+
+def hero_copy(tip: dict) -> dict:
+    o = HERO.get(tip.get("id", ""), {})
+    result = o.get("result") or clip(plain(tip.get("sub") or tip.get("title") or ""), 64)
+    free = o.get("free") or clip(plain(tip.get("note") or ""), 70)
+    cta = (o.get("cta") or (tip.get("linkLabel") or "무료로 바로 시작하기")
+           .replace("→", "").strip())
+    return {"result": result, "free": free, "cta": cta}
+
+
+def hero_block(tip: dict) -> str:
+    """첫 화면(히어로 직하) 카드 — 핵심 결과 1줄 + 1탭 CTA + 무료 한도 1줄.
+
+    제휴 팁이면 기존 affiliate_click 추적이 그대로 잡히도록 data-aff/data-cat/data-loc 를
+    붙인 링크 버튼(위치값 tip_hero_cta), 원문이 제휴가 아니면 프롬프트 복사 버튼을 둔다.
+    """
+    c = hero_copy(tip)
+    tid = esc(tip.get("id", ""))
+    if is_aff(tip):
+        btn = (f'<a class="hero-btn" href="{esc(tip.get("link"))}" target="_blank" '
+               f'rel="noopener sponsored" data-aff="{esc(tip.get("tool"))}" data-cat="AI Tips" '
+               f'data-id="{tid}" data-loc="tip_hero_cta">'
+               f'<span>{esc(c["cta"])}</span>{ARROW_SVG}</a>')
+        fine = ('<span class="aff">제휴 링크</span> · ' + esc(c["free"])) if c["free"] else '<span class="aff">제휴 링크</span>'
+    else:
+        btn = (f'<button class="hero-btn" type="button" data-copy="{esc(tip.get("prompt") or "")}" '
+               f'data-tip="{tid}">{COPY_SVG}<span>프롬프트 복사하기</span></button>')
+        fine = esc(c["free"]) or "가입·결제 없이 프롬프트만 복사하면 됩니다."
+    return f"""      <section class="hero" aria-label="바로 시작하기">
+        <span class="hc-k">이 툴이 해주는 것</span>
+        <p class="hc-result">{esc(c["result"])}</p>
+        {btn}
+        <p class="hc-fine">{fine}</p>
+      </section>
+"""
+
+
+def mini_cta_block(tip: dict) -> str:
+    """3단계 가이드 직후의 얇은 제휴 CTA(본문 하단 큰 CTA와 별개)."""
+    if not is_aff(tip):
+        return ""
+    return f"""      <a class="mini-cta" href="{esc(tip.get("link"))}" target="_blank" rel="noopener sponsored"
+        data-aff="{esc(tip.get("tool"))}" data-cat="AI Tips" data-id="{esc(tip.get("id", ""))}"
+        data-loc="tip_after_steps">
+        <span class="t">이 3단계, {esc(tip.get("tool"))}에서 그대로 해보기</span>
+        <span class="go">열어보기 →</span>
+      </a>
+"""
+
+
 def cta_block(tip: dict) -> str:
     link = tip.get("link") or ""
     label = (tip.get("linkLabel") or "원문 보기").replace("→", "").strip()
@@ -693,9 +845,10 @@ def build_tip_page(tip: dict, tips: list[dict]) -> str:
         <span>프롬프트 1탭 복사</span>
       </div>
 
+{hero_block(tip)}
       <h2><span class="k">01</span>3단계면 끝</h2>
       <ol class="steps">{steps_html}</ol>
-{prompt_block}{note_block}      <h2><span class="k">{'04' if prompt_block and note_block else '03'}</span>한 번만 써볼 링크</h2>
+{mini_cta_block(tip)}{prompt_block}{note_block}      <h2><span class="k">{'04' if prompt_block and note_block else '03'}</span>한 번만 써볼 링크</h2>
 {cta_block(tip)}
     </article>
 
