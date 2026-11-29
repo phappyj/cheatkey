@@ -134,7 +134,8 @@
     "en/index.html (collapsed 'View all tested tools' list, 2026-11-28 22:30, after Revid took the hero)",
     "en/index.html (Hero Pick — 2026-11-28 07:30 global short, data-loc=hero_pick)",
     "en/index.html (section 03 'Try today's pick, free' — data-loc=hero_card)",
-    "en/tools/submagic.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)"
+    "en/tools/submagic.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
+    "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'Klap vs Submagic' article (2026-11-29): https://dev.to/workcheatkeyai/klap-vs-submagic-the-same-11-minute-interview-6-clips-vs-22-1co · https://medium.com/@workcheatkeyai/klap-vs-submagic-the-same-11-minute-interview-6-clips-vs-22-edf7bc6a7262"
    ],
    "free_plan": {
     "plan": "Free plan — 15 credits a month",
@@ -159,8 +160,17 @@
     "Magic Clips tab: one long video with 3 markers -> 3 vertical shorts"
    ],
    "video": "downloads/cheatkey-global-short-2026-11-28-0730-submagic.mp4 (07:30 global short, 13.35s, youtube.com/shorts/DDgf4iOvgfA · tiktok.com/@workcheatkeyai/video/7712618741640547605)",
-   "pricing_checked": "2026-11-28 07:44 KST — submagic.co/pricing, Monthly toggle: Starter $19/mo (45 credits, 15 captioned videos, 1080p, 2-min videos, no watermark), Pro $39 (120 credits, 5-min, 2K), Business $69 (300 credits, 30-min, 4K 60fps). Free plan no longer appears as a pricing card; its terms come from the help centre (15 credits/month, watermark, no rollover).",
-   "rules_note": "submagic.co/affiliate FAQ: paid ads on the affiliate link are prohibited and unpaid commissions follow a breach. No coupon-promotion ban stated, but the Black Friday discount was left out of all copy anyway."
+   "pricing_checked": "2026-11-29 17:03 KST — submagic.co/pricing, Monthly toggle: Starter $19/mo (45 credits, 15 captioned videos, 5 Magic Clips long videos, 2-min videos, 1080p), Pro $39 (120 credits, 15 long videos, 5-min), Business $69 (300 credits, 37 long videos, 30-min); Yearly toggle was running Black Friday (-60%, $12/$19/$27) that is NOT used in any copy",
+   "rules_note": "submagic.co/affiliate FAQ: paid ads on the affiliate link are prohibited and unpaid commissions follow a breach. No coupon-promotion ban stated, but the Black Friday discount was left out of all copy anyway.",
+   "measured_run_2026_11_29": {
+    "test": "Same 11:42 interview (Blender Foundation 'Interview: Ton Roosendaal introducing Project Gooseberry', CC BY 3.0) pasted as a YouTube link into Magic Clips on a new no-card account, 2026-11-29 17:00-17:10 KST. Speech language switched by hand from Korean (account locale default) to English; clip length Auto, caption theme Leon, face tracking on.",
+    "result": "22 clips, 0:45-0:58 each, all auto-framed; virality percentages 92% down to 89% (a 3-point band across all 22); auto titles ('NOT DISNEY BUT AMBITIOUS'), auto-added emoji in captions; editor reports 'Captions accuracy: 96.7%'; approve/reject/export/publish workflow.",
+    "limit_found": "Export is blocked on the trial: 'Your video is ready. Choose a plan to export it.' The help centre still describes a 15-credit free plan with a watermark on exports; the new account got a trial that cannot export at all.",
+    "credits": "Generate Clips button quoted 8 credits for this run (balance still showed 15 after generation)",
+    "timing": "Quoted ETA 13 minutes; clips were ready in about 10",
+    "clips_start": "Most clips open mid-sentence ('So you have…', 'Because that's the…')",
+    "source_footage": "https://www.youtube.com/watch?v=G5CAAY-unN4"
+   }
   },
   {
    "id": "pixa",
@@ -623,7 +633,8 @@
     "kr hub index.html #tips-section card tip-009 'AI · 영상·마케팅 · 09' (2026-11-25 08:30 short + deals.json tips front)",
     "en/index.html (collapsed 'View all tested tools' list, 2026-11-25 22:30 → back to the hero 2026-11-29 07:30)",
     "en/index.html (Hero Pick, 2026-11-24 22:30 global short — replaced Submagic)",
-    "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'I ran the same 11-minute interview through Klap, quso.ai and OpusClip' (2026-11-26): https://dev.to/workcheatkeyai/i-ran-the-same-11-minute-interview-through-klap-qusoai-and-opusclip-db8"
+    "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'I ran the same 11-minute interview through Klap, quso.ai and OpusClip' (2026-11-26): https://dev.to/workcheatkeyai/i-ran-the-same-11-minute-interview-through-klap-qusoai-and-opusclip-db8",
+    "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'Klap vs Submagic' article (2026-11-29, 6-clip set from the 24 Nov run re-read 29 Nov): https://dev.to/workcheatkeyai/klap-vs-submagic-the-same-11-minute-interview-6-clips-vs-22-1co"
    ],
    "pricing_checked": "2026-11-29 07:35-07:38 KST — klap.app/pricing (Monthly and Yearly toggles) + the expanded 'Is Klap free?' FAQ on the logged-in Pro account; affiliate page FAQ 'What isn't allowed?' read the same day (spam, false claims, cookie stuffing, posing as Klap — no coupon restriction stated)",
    "pricing": {
@@ -643,7 +654,7 @@
    "measured_run_2026_11_29": "Project 'Interview: Ton Roosendaal introducing Project Gooseberry' (source YouTube G5CAAY-unN4, 11:42) — 6 shorts scored 82, 80, 78, 75, 70, 68 out of 100; clip lengths 0:17-0:48; captions word-timed and burned in, editor timeline still editable. One real caption miss seen in the editor: 'everything is in the cloud' rendered as 'club'."
   }
  ],
- "_updated": "2026-11-29 08:30 — Decktopus KR tip-013 (5 channels: hub·YouTube·TikTok·Naver·Tistory), real Korean generation run measured 29 Nov",
+ "_updated": "2026-11-29 18:00 — Klap vs Submagic Dev.to·Medium 발행(Submagic Magic Clips 22클립 실측, 체험판 수출 차단 확인)",
  "_published_articles": [
   {
    "date": "2026-11-26 KST",
@@ -667,6 +678,17 @@
    "files": [
     "downloads/uk-four-day-workweek-trial-results-revenue-stable-quit-rates-halved.mp4 (Fliki export)",
     "downloads/the_four-day_workweek_started_as_a_headline_not_a_.mp4 (Pictory export)"
+   ]
+  },
+  {
+   "date": "2026-11-29 KST",
+   "title": "Klap vs Submagic: the Same 11-Minute Interview, 6 Clips vs 22",
+   "devto": "https://dev.to/workcheatkeyai/klap-vs-submagic-the-same-11-minute-interview-6-clips-vs-22-1co",
+   "medium": "https://medium.com/@workcheatkeyai/klap-vs-submagic-the-same-11-minute-interview-6-clips-vs-22-edf7bc6a7262",
+   "notes": "Fresh hands-on: Submagic Magic Clips on the same 11:42 interview on a new no-card trial account (22 clips, 92%→89%, export blocked) against Klap's 24 Nov 6-clip run re-read on 29 Nov. Medium was imported from a temporary noindex page (phappyj.github.io/cheatkey/en/tmp/klap-vs-submagic-2026-11-29-v2.html) because Medium's importer mangles markdown tables — the two comparison tables were rendered to PNG and embedded so they survive; canonical set to the Dev.to URL and verified ('Canonical link successfully updated'). Dev.to AI label: 'Some AI (AI-assisted)', tags ai/video/productivity/tools, cover image uploads/… (downloads/cheatkey-article-cover-klap-vs-submagic-2026-11-29.png).",
+   "screenshots": [
+    "downloads/devto-klap-vs-submagic-2026-11-29.png",
+    "downloads/medium-klap-vs-submagic-2026-11-29.png"
    ]
   }
  ]
