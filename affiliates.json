@@ -11,16 +11,16 @@
    "name": "Make.com",
    "url": "https://www.make.com/en/register?pc=cheatkey",
    "offer": "1 month Core plan free for new accounts",
-   "status": "active (link live; back in the en hub verified stack #1 'Automate' 2026-11-25 07:30 when LoopCV took the hero; PartnerStack dashboard inaccessible after network decline until 2026-12-02)",
+   "status": "active — en hub Hero Pick 2026-11-30 07:30 (Before/After global short) + section 03 card; make.com/pricing and the compare table read live 2026-11-30, sign-up page itself was 'sign-ups temporarily disabled' that morning",
    "source": "PartnerStack (approved before network decline; dash.partnerstack.com shows '참여 중인 프로그램 없음' until 2026-12-02 reapply)",
    "placed_on": [
+    "en/index.html (Hero Pick + section 03 'Try today's pick, free', 2026-11-30 07:30 global short — replaced Klap; Klap moved to the collapsed list)",
     "KR hub tips card #10 + tips/tip-010.html — tip-010 Korean short (2026-11-26 08:30, https://youtube.com/shorts/f9Nsar_CzTc), data-loc tips",
     "en/tools/make-com.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
     "en/index.html (verified stack #1 'Automate', 2026-11-25 07:30 — returned when LoopCV moved up to the hero)",
-    "en/index.html (collapsed list, 2026-11-23 11:30 — moved down from hero pick)",
-    "en/index.html (hero pick, 2026-11-23 07:30 global short)"
+    "en/index.html (collapsed list, 2026-11-23 11:30 — moved down from hero pick)"
    ],
-   "pricing_checked": "2026-11-26 08:33-08:39 KST — make.com/pricing (annual tab): Free $0 1,000 credits/mo, 2 active scenarios, 15-min minimum interval, 5-min execution; Core $9/mo billed yearly (Save 15%), unlimited active scenarios, scheduled runs to the minute, 40-min execution",
+   "pricing_checked": "2026-11-30 07:34-07:37 KST on make.com/pricing — Annual billing toggle: Free $0, Core $9/mo (Save 15%), Pro $16/mo, Teams $29/mo; Monthly toggle: Core $10.59, Pro $18.82, Teams $34.12. Compare table read the same morning.",
    "pricing": {
     "free": "$0 — 1,000 credits/month, 2 active scenarios, 15-minute minimum interval between runs, 5-minute max execution, 512MB transfer, 7-day logs, 3,500+ apps",
     "core": "$9/mo billed yearly (Save 15%, $0.90 per 1,000 credits) or $10.59/mo monthly — 10,000 credits, unlimited active scenarios, scheduled runs down to 1 minute, 40-minute max execution, 30-day logs",
@@ -28,9 +28,31 @@
     "teams": "$29/mo yearly / $34.12 monthly",
     "billing_unit": "credits (renamed from operations on 27 Aug 2025)"
    },
-   "honest_limit": "Free caps you at 2 active scenarios and 1,000 credits/month and checks at most every 15 minutes (1 credit per module run, so Gmail watch + Sheets row = 2 credits per email); unused credits expire at the end of the term (no rollover). Said on camera in tip-010 (2026-11-26): '무료는 크레딧 1천, 15분 간격'.",
+   "honest_limit": "Free keeps only 2 scenarios running and cannot check more often than every 15 minutes, with 5-minute runs and 7-day logs — fine for a 3-module email sorter, not for anything near real time. Every app still has to be connected by you once, and each module run spends credits.",
    "offer_terms": "1 month Core plan free for new accounts (affiliate-program offer; shown on the hub and in the video as '1 month Core free', register page itself was behind a Cloudflare check when re-read 2026-11-23 07:32 KST)",
-   "video": "KR @cheatkeywork tip-010 short https://youtube.com/shorts/f9Nsar_CzTc (2026-11-26 08:30, 13.7s, downloads/cheatkey-tip-reel-2026-11-26-0830.mp4) · EN global 2026-11-23 07:30 short downloads/cheatkey-global-short-2026-11-23-0730-make.mp4 (12.58s)"
+   "video": "downloads/cheatkey-global-short-2026-11-30-0730-make.mp4 (07:30 global short, 13.46s, 7 cuts) — YouTube https://youtube.com/shorts/GD4O2-Abz18 · TikTok https://www.tiktok.com/@workcheatkeyai/video/7713732345974639892",
+   "free_plan_live_2026_11_30": {
+    "price": "$0",
+    "credits": "1,000 credits/month",
+    "active_scenarios": "2",
+    "min_interval": "15 minutes (minimum time between scheduled executions)",
+    "max_execution": "5 minutes",
+    "max_file": "5 MB",
+    "data_transfer": "512 MB",
+    "log_storage": "7 days",
+    "card": "no credit card required; no time limit on the free plan (make.com home, 2026-11-30)",
+    "apps": "3,500+ apps (pricing page)"
+   },
+   "core_live_2026_11_30": {
+    "price": "$9/month billed yearly (Save 15%); $10.59 billed monthly",
+    "credits": "10,000 credits/month at $0.90-$0.91 per 1,000",
+    "active_scenarios": "unlimited",
+    "min_interval": "1 minute",
+    "max_execution": "40 minutes",
+    "log_storage": "30 days"
+   },
+   "signup_note": "2026-11-30 07:37 KST: make.com/en/register returned 'Due to platform maintenance, new sign-ups are temporarily disabled.' So no new free account was created for a measured run this round; the video uses Make's own published guide screens (Gmail inbox + Client Mail pane, 3-module scenario) and no self-referral signup was attempted.",
+   "source_screens": "make.com/how-to-guides/create-gmail-ticketing-system (real Gmail inbox 68 unread + Client Mail pane + 3-module scenario, captured as published) and make.com/product ('Log new emails to a spreadsheet' card)"
   },
   {
    "id": "quso",
@@ -616,7 +638,7 @@
    "promo_code": "HEEJAE",
    "promo_code_note": "30% off the first payment — issued by the affiliate dashboard on 2026-11-24 together with the link",
    "signup": "klap.app/affiliate sign-up completed 2026-11-24 with phappyj@gmail.com (Google sign-in); product account still on the free trial",
-   "status": "active — link https://klap.app?via=heejae + code HEEJAE (30% off first payment); Pro plan live on phappyj@gmail.com; en hub Hero Pick again 2026-11-29 07:30 (Before/After global short, real 6-clip project page + live pricing read 29 Nov)",
+   "status": "active — moved from en hub Hero Pick to the collapsed 'View all tested tools' list 2026-11-30 07:30 (Make.com took the hero)",
    "contact": "Louise Lansdell <louise@videoshortsklapp.com> — Partnerships, Klap",
    "source": "Inbound partnership email 2026-11-23 14:16 UTC, sent after she saw the Work Cheatkey quso.ai Short 'I Stopped Cutting Podcasts By Hand'; affiliate kit + video brief followed 2026-11-23 22:50 / 23:10 UTC",
    "gmail": {
@@ -628,7 +650,7 @@
     "followup_sent_at": "2026-11-24 14:00 KST"
    },
    "placed_on": [
-    "en/index.html (Hero Pick, 2026-11-29 07:30 global short — replaced Revid) + section 03 'Try today's pick, free' card (same slot)",
+    "en/index.html (collapsed 'View all tested tools' list — badge \"Yesterday's pick · 6 clips\", 2026-11-30 07:30)",
     "en/tools/klap.html — tool test page, affiliate CTA data-loc=en_tool_page (updated 2026-11-29 with the 6-clip run)",
     "kr hub index.html #tips-section card tip-009 'AI · 영상·마케팅 · 09' (2026-11-25 08:30 short + deals.json tips front)",
     "en/index.html (collapsed 'View all tested tools' list, 2026-11-25 22:30 → back to the hero 2026-11-29 07:30)",
@@ -654,7 +676,7 @@
    "measured_run_2026_11_29": "Project 'Interview: Ton Roosendaal introducing Project Gooseberry' (source YouTube G5CAAY-unN4, 11:42) — 6 shorts scored 82, 80, 78, 75, 70, 68 out of 100; clip lengths 0:17-0:48; captions word-timed and burned in, editor timeline still editable. One real caption miss seen in the editor: 'everything is in the cloud' rendered as 'club'."
   }
  ],
- "_updated": "2026-11-29 18:00 — Klap vs Submagic Dev.to·Medium 발행(Submagic Magic Clips 22클립 실측, 체험판 수출 차단 확인)",
+ "_updated": "2026-11-30 08:45 — Make.com 글로벌 07:30 Before/After 발행(무료 1,000크레딧·2시나리오·15분 간격·Core $9/월 연결제 실측, make.com 가입 일시 중단 확인)",
  "_published_articles": [
   {
    "date": "2026-11-26 KST",
