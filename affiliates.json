@@ -63,8 +63,9 @@
    "cookie_days": 30,
    "payout": "PayPal on the 15th, $20 minimum; PayPal email + W-8BEN required before first payout",
    "dashboard": "https://quso.firstpromoter.com/home",
-   "status": "active — link issued; en hub Hero Pick + section 03 from 2026-11-30 22:30 global short (Before/After format, first quso round in that format); Black Friday kit (yearly 50% off) still shown as the standing 'Save 50% every year' yearly price on 2026-11-30",
+   "status": "active — link issued; en hub Hero Pick + section 03 2026-11-30 22:30 → replaced by Taja AI 2026-12-01 07:30 and moved to the top of the collapsed 'View all tested tools' list (badge 'Nov 30 pick · 6 scored clips'); Black Friday kit (yearly 50% off) still shown as the standing 'Save 50% every year' yearly price on 2026-12-01",
    "placed_on": [
+    "en/index.html (collapsed 'View all tested tools' list, 2026-12-01 07:30 — back in the list when Taja AI took the hero; sits top of the list)",
     "en/index.html (Hero Pick — 2026-11-30 22:30 global short, data-loc=hero_pick: 'Hero pick · 52 min in, 6 clips out' / 'quso.ai · 52:47 → 6 scored clips')",
     "en/index.html (section 03 'Try today's pick, free' — data-loc=hero_card, 2026-11-30 22:30)",
     "en/index.html (collapsed 'View all tested tools' list, 2026-11-25 22:30 → removed 2026-11-30 22:30 when it took the hero; Make.com took its place in the list)",
@@ -401,26 +402,27 @@
    "dashboard": "https://taja-ai.getrewardful.com",
    "platform": "Rewardful (instant approval)",
    "partner_since": "2026-11-19",
-   "status": "active — link issued; real pages read 2026-11-23 22:31-22:35 KST; en hub Hero Pick 2026-11-23 22:30, moved to collapsed list 2026-11-24 07:30",
+   "status": "active — link issued; real pages re-read 2026-12-01 07:32-07:35 KST; en hub Hero Pick 2026-12-01 07:30 global short (Before/After, paper/editorial format); Hero Pick 2026-11-23 22:30, collapsed list 2026-11-24 07:30, back to the hero 2026-12-01 07:30",
    "placed_on": [
+    "en/index.html (Hero Pick — 2026-12-01 07:30 global short, data-loc=hero_pick: 'Hero pick · 1 video in, 7 shorts out' / 'Taja AI · one upload → 7 shorts + titles')",
+    "en/index.html (section 03 'Try today's pick, free' — data-loc=hero_card, 2026-12-01 07:30)",
+    "en/index.html (collapsed 'View all tested tools' list — removed 2026-12-01 07:30 when it took the hero; quso.ai took its place at the top of the list)",
     "en/tools/taja-ai.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
-    "en/index.html (collapsed 'View all tested tools' list — badge '7-day trial · 4 videos'; the stale '22:30 pick' badge cleared 2026-11-24 22:30 when Klap took the hero)",
-    "en/index.html (hero pick, 2026-11-23 22:30 global short — replaced Pictory; Pictory kept in collapsed list)",
-    "en/index.html (verified stack #3, 2026-11-23 11:30 — moved up to the hero 2026-11-23 22:30)"
+    "en/index.html (hero pick, 2026-11-23 22:30 global short — replaced Pictory; moved to the collapsed list 2026-11-24 07:30)"
    ],
    "free_plan": {
     "plan": "No free plan — 7-day free trial only",
     "limits": "Trial optimises and repurposes up to 4 long-form videos (free-trial column: '4'), up to 2 hours each, video import up to 5 GB, up to 5 shorts per video. Watermark removal and Download Shorts are NOT included in the trial (pricing compare table shows '-' for both).",
     "card_required": "no — homepage 'No credit card required' and 'Get Started Free'",
     "faq_quote": "Pricing FAQ (23 Nov 2026): 'No—Taja AI offers a free 7 day trial. In the trial you can optimize and repurpose up to 4 long form videos.'",
-    "checked_on": "2026-11-23 22:31-22:35 KST on taja.ai and taja.ai/pricing (plan cards + full compare table + pricing FAQ)"
+    "checked_on": "2026-12-01 07:32-07:35 KST on taja.ai and taja.ai/pricing (plan cards + full compare table + pricing FAQ) — trial still 4 videos, watermark removal and downloads still excluded"
    },
    "paid_plans": {
     "starter": "USD 19/month (or $15.99/month billed annually, 'save 20%') — 1 user, 1 social set, 4 videos a month, up to 10 shorts per video, watermark removal + short downloads, blog/LinkedIn/Threads posts, scheduling to all platforms, thumbnail generation, premium support",
     "professional": "USD 49/month ($39.99/month billed annually) — 5 social sets, 10 videos a month, up to 20 shorts per video, Nitro processing",
     "teams": "USD 99/month ($79.99/month billed annually) — 5 users, 10 social sets, unlimited videos and shorts, Rocket processing",
     "annual_note": "Annual toggle is selected by default on the pricing page and shows $15.99 / $39.99 / $79.99 a month billed annually; monthly prices $19 / $49 / $99 were read from the compare table below the cards.",
-    "checked_on": "2026-11-23 22:31-22:35 KST on taja.ai/pricing"
+    "checked_on": "2026-12-01 07:32-07:35 KST on taja.ai/pricing (plan cards + compare table)"
    },
    "honest_limit": "No free plan: a 7-day trial that takes only 4 long-form videos, and the trial blocks watermark removal and short downloads — you have to pay (from $19/mo, $15.99/mo billed yearly) to export. Auto-written titles and captions also come back as drafts that need a human pass for your channel's tone.",
    "claims_seen": [
@@ -430,7 +432,9 @@
     "Homepage: '2,652,887+ total hours saved'",
     "Homepage: auto-schedule to YouTube, X, Instagram & Facebook, TikTok and LinkedIn"
    ],
-   "video": "downloads/cheatkey-global-short-2026-11-23-2230-taja.mp4 (22:30 global short, 13.75s)"
+   "video": "downloads/cheatkey-global-short-2026-12-01-0730-taja.mp4 (07:30 global short, 13.82s, 6 cuts, Before/After, paper/editorial) + contact sheet downloads/cheatkey-global-short-2026-12-01-0730-contact.png",
+   "pricing_checked": "2026-12-01 07:32-07:35 KST — taja.ai/pricing read logged out (KR exit, same global cards). Annual tab selected by default: Starter $15.99/month billed annually, Professional $39.99, Teams/Agency $79.99; compare table monthly prices Starter $19, Professional $49, Teams/Agency $99. Free Trial column: 7 Days Free Use, Number of Videos 4, up to 2 hours, shorts up to 5/video, Watermark Removal '-', Download Shorts '-'. FAQ: 'No—Taja AI offers a free 7 day trial. In the trial you can optimize and repurpose up to 4 long form videos.' Unchanged from 2026-11-23 except confirmation.",
+   "material_2026_12_01": "All product pixels are Taja's own published screens, captured 2026-12-01 07:32-07:35 KST (logged out, KR exit): features/shorts-clips… page 'We found 7 shorts' (7 vertical shorts, 00:23/00:35/00:58/00:33, captions burned in); same page title 'AI Hack: Generate 100+ Content Ideas in 10 Minutes', Moment 00:00-06:35, generated description + hashtags, '96 SCORE'; same page 'LinkedIn Post' with Publish Now / Schedule; features/thumbnail-generator 'Generated Thumbnails' grid (6); pricing compare table (Free Trial 4 videos, Watermark Removal '-', Starter $19/mo); plan cards (Starter $15.99/mo billed annually). No first-person run claim in the video or on the hub — no Taja trial account was created."
   },
   {
    "id": "lunacal",
