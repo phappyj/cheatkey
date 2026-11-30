@@ -63,14 +63,13 @@
    "cookie_days": 30,
    "payout": "PayPal on the 15th, $20 minimum; PayPal email + W-8BEN required before first payout",
    "dashboard": "https://quso.firstpromoter.com/home",
-   "status": "active — link issued; Black Friday kit received 2026-11-21 04:49 (yearly 50% off, renewals keep 50%)",
+   "status": "active — link issued; en hub Hero Pick + section 03 from 2026-11-30 22:30 global short (Before/After format, first quso round in that format); Black Friday kit (yearly 50% off) still shown as the standing 'Save 50% every year' yearly price on 2026-11-30",
    "placed_on": [
+    "en/index.html (Hero Pick — 2026-11-30 22:30 global short, data-loc=hero_pick: 'Hero pick · 52 min in, 6 clips out' / 'quso.ai · 52:47 → 6 scored clips')",
+    "en/index.html (section 03 'Try today's pick, free' — data-loc=hero_card, 2026-11-30 22:30)",
+    "en/index.html (collapsed 'View all tested tools' list, 2026-11-25 22:30 → removed 2026-11-30 22:30 when it took the hero; Make.com took its place in the list)",
     "en/tools/quso-ai.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
-    "en/index.html (Hero Pick, 2026-11-25 22:30 global short — replaced LoopCV; LoopCV moved into the collapsed list)",
-    "en/index.html (section 03 'Try today's pick, free' card, 2026-11-25 22:30)",
-    "en/index.html (hero pick 2026-11-21 11:30, and collapsed list 2026-11-19 — both replaced)",
-    "en/index.html (collapsed 'View all tested tools' list — badge 'Last night's pick · 75 credits free', 2026-11-26 07:30, after Decktopus took the hero)",
-    "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — same 2026-11-26 article, quso.ai priced in the comparison and linked in the closing list: https://dev.to/workcheatkeyai/i-ran-the-same-11-minute-interview-through-klap-qusoai-and-opusclip-db8 · https://medium.com/@workcheatkeyai/i-ran-the-same-11-minute-interview-through-klap-quso-ai-and-opusclip-e5607b09781f"
+    "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — same 2026-11-26 article, quso.ai priced in the comparison and linked in the closing list"
    ],
    "black_friday": {
     "offer": "50% off yearly plans, discount kept at every renewal while subscribed",
@@ -85,16 +84,29 @@
     "free_plan": "75 credits/month (~75 min processed), 720p with quso.ai watermark, 7-day data retention, CutMagic on first 3 videos",
     "note": "KR pricing shown to Korean IPs is credit packs only (100 credits ₩3,290); the subscription plans above are the US/global page."
    },
-   "pricing_checked": "2026-11-25 22:34-22:40 KST on quso.ai/pricing (US plan cards) + quso.ai home/FAQ",
+   "pricing_checked": "2026-11-30 22:35-22:37 KST — quso.ai/pricing read logged-out (US/global plan cards): Free $0/mo — 75 credits/month, 720p with quso.ai watermark, 7 days data retention, 16:9/9:16/1:1 clips, TikTok publishing, CutMagic on first 3 videos, 'Get started free'; Lite $174/year (list $348, 'Save 50% every year with yearly billing') or $29/month billed monthly, 100 credits/month. A banner on the same page read 'Your plan works inside Claude and ChatGPT' (Free included). Logged in, the same URL served a KR page of one-time KRW credit packs with no free plan — the $0/75-credit card is the global card.",
    "free_plan": "$0/mo: 75 credits/month (about 75 min of video), 720p exports with a quso.ai watermark, chapters & short videos, 16:9/9:16/1:1 clips, TikTok publishing, CutMagic on the first 3 videos, 7 days data retention, 'Get started free'",
    "paid_plans": {
     "lite": "$174/year (list $348) or $29/month billed monthly — 100 credits/month, unlimited 1080p clips, desktop editor, 10GB",
     "essential": "$234/year (list $468) or $39/month — 300 credits/month, schedule to 7 platforms, AI filler & silence removal, 25GB",
-    "growth": "$294/year (list $588) or $49/month — 600 credits/month, custom brand kit, Vidyo AI assistant"
+    "growth": "$294/year (list $588) or $49/month — 600 credits/month, custom brand kit, Vidyo AI assistant",
+    "lite_today": "$174/year billed yearly (list $348, 50% off yearly) or $29/month billed monthly — 100 credits/month, unlimited 1080p clips, desktop editor, 10GB"
    },
    "honest_limit": "free is 720p with a quso.ai watermark and clips are kept 7 days; 1 credit is about 1 minute of processed video",
    "note": "Black Friday: the 11-21 affiliate kit (vedant@news.quso.ai) said yearly 50% off until 2026-12-01 23:59 IST with the 50% kept at renewal. On 2026-11-25 the pricing page shows the same $174/year vs $348 list without a dated BF banner, and it re-served Korean visitors a credit-pack page (100 credits KRW 3,290) whose FAQ says 'there is no free plan' — so free-plan and $174 claims are US/global plan cards only. KR pricing shown to Korean IPs is credit packs only.",
-   "video": "downloads/cheatkey-global-short-2026-11-25-2230-quso.mp4 — https://youtube.com/shorts/Mj42L8Y791w (2026-11-25 22:30, 13.38s)"
+   "video": "downloads/cheatkey-global-short-2026-11-30-2230-quso.mp4 (22:30 global short, 11.54s, 6 cuts, Before/After) — YouTube https://youtube.com/shorts/OUHT6GNVJSM · TikTok https://www.tiktok.com/@workcheatkeyai/video/7713963081981873428",
+   "free_plan_today": {
+    "card": "$0/mo — 75 credits/month, 720p with quso.ai watermark, 7 days data retention, CutMagic on the first 3 videos, TikTok publishing, no card required",
+    "credit_rule": "1 credit ≈ 1 minute of source video (upload screen 2026-11-30: 'A credit is about a minute of video'; pricing FAQ: '1 credit = 1 minute of video processed') → 75 credits ≈ 75 minutes of source a month",
+    "checked_on": "2026-11-30 22:35-22:37 KST on quso.ai/pricing (logged out)"
+   },
+   "measured_run_2026_11_30": {
+    "what": "Fresh free account created via Google (phappyj@gmail.com) on 2026-11-30 22:38-22:41 KST to run a real clip test on the 11:42 interview (YouTube G5CAAY-unN4).",
+    "result": "The account landed on 'Pay as you go · 0 credits'. Uploading a 48.5 s MP4 ('1 min · needs ~1 credits') was refused: 'This video is longer than your plan covers — You have 0 credits left. This video: ~1'. 'Buy credits' opened KRW one-time packs (from ₩3,290) and 'Not now' was pressed. No paid step was taken and no credit pack was bought.",
+    "why_it_matters": "The $0 / 75-credit free card is the US/global one. A signup from this KR session got no free credits at all, matching the earlier note that KR visitors are served credit packs. A viewer outside the US may therefore land on a pay-as-you-go account with 0 credits and no way to try it free.",
+    "screen": "downloads/quso-0credits-2026-11-30.png"
+   },
+   "material_2026_11_30": "All product pixels are quso.ai's own published output captured 2026-11-30 22:39-22:40 KST: hero demo card (52:47 podcast → 6 platform clips, SCORE 99/97/98/94/97/98, burned-in captions 'I COULD' / 'NOT STOP' / 'LAUGHING') and the Claude/ChatGPT card (Found 13 clips in 'How to Measure the Health of Your Business' 29:51 → 99 34s, 98 59s, 95 34s, 91 46s). No first-person run claim is made in the video or on the hub."
   },
   {
    "id": "decktopus",
@@ -700,7 +712,7 @@
    "honest_limit": "Free credits do not refill, the badge cannot be removed without Plus, the agent flow is slower than a one-shot prompt, and the AI illustrations are generic."
   }
  ],
- "_updated": "2026-11-30 14:35 — Decktopus vs Gamma Dev.to/Medium article (same prompt, free tiers: Decktopus 6-slide outline then paywall; Gamma 400 credits, deck + PPTX/PDF exported free, 14 credits) | Decktopus prices re-read 30 Nov (Pro $9.99/mo yearly, Business $19.99/seat/mo, BF26 66% to 11 Dec) | Gamma added as a comparison-only entry",
+ "_updated": "2026-11-30 23:00 — quso.ai en-hub Hero (22:30 global short, Before/After, 11.54s): global free card re-read (75 credits ≈ 75 min, 720p + watermark, 7 days); fresh KR Google signup got '0 credits' and every generation (even ~1 credit) needs a purchase — no paid step taken",
  "_published_articles": [
   {
    "date": "2026-11-26 KST",
