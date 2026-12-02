@@ -390,7 +390,18 @@
     "Every plan includes: Meeting Assistant (transcribes in real time, generates summaries with action items, searchable archive), multi-model AI chat, NLP analytics, speaker identification",
     "Case-study numbers on their site: 33,000+ calls transcribed, 20,000+ recordings processed, healthcare firm '8 hours to 0.3'"
    ],
-   "video": "downloads/cheatkey-global-short-2026-11-26-2230-speakai.mp4 (26 Nov 2026 22:30, 13.98s)"
+   "video": "downloads/cheatkey-global-short-2026-11-26-2230-speakai.mp4 (26 Nov 2026 22:30, 13.98s)",
+  "measured_run_2026_12_02": {
+   "test": "New trial account created 2026-12-02 14:08-14:12 KST via Google (phappyj@gmail.com, no card; survey: work / meetings / internal / English US / calendar skipped). Uploaded downloads/interview-slice-2026-12-02.mp3 — a 12:00 mono 16 kHz slice (10:00-22:00) of Nature's Past episode 73 (archive.org/details/naturespast73, CC BY-NC-ND 4.0).",
+   "quote": "Upload screen: 12:00 audio, 'standard', cost 0.20 credits ($0.20), 'you pay Free' (trial). Workspace read 0.8 credits after the run — i.e. about 1 credit per hour of standard transcription, half the 2 credits/hour the pricing page's credit table lists.",
+   "timing": "Transcript ready ~2 min after upload; 3 speakers found (Speaker 0/1/2), 1,731 words, 21 timed blocks, speaker talk times 4m19s (169 WPM) / 54s (199 WPM) / 6m01s (137 WPM), 54% talk / 46% listen.",
+   "confidence": "'1 of 69 sentences below 75%' — the single 72% sentence was 'That was... This this has been pretty depressing work.'",
+   "accuracy_notes": "Andrew Nikiforuk -> 'Andrew Nicarfor'; James C. Scott -> 'James Cut'; Stéphane Castonguay -> 'Stephane'; 'spatial practices' -> 'special practices'; 'turn ideas into policies' -> 'turn IDs into policies'; 'written from' -> 'returned from'; 'provincial settings' -> 'province show settings'. 'for Angela' correct. Numbers spelled out ('two thousand five to twenty fifteen'). .txt export joins sentences without a space ('oil sands.So my doctoral').",
+   "limits_seen": "Renaming a speaker is gated ('Upgrade to rename speakers'); Insights panel only gives five statistic lines (12:00 of conversation / 1,731 words / 1 of 69 sentences lower confidence / 'This recording covers a range of topics' / 'A 3-person conversation'), no summary paragraph. Export offers Original, Word, PDF, Text, SRT, VTT, CSV, JSON on the trial.",
+   "files": "downloads/interview-slice-2026-12-02.mp3 (input), downloads/interview-slice-2026-12-02.txt (Speak AI export)"
+  },
+  "pricing_checked_2026_12_02": "2026-12-02 14:06 KST, speakai.co/pricing (last updated 25 Nov 2026): PAYG $0 + credits at $1 each (top up from 10); Pro $20/user/mo billed annually ($240/user/yr, 20% off), 25 credits/user/mo described as 'about 25 hours of standard transcription' — at the page's own 2 credits/hour rate that is 12.5 h (6 h 15 m for meeting transcription at 4/hr). Credit table: 2/hr standard, 3/hr premium languages, 4/hr meeting transcription, 12 per 100K characters translation, AI chat from ~0.08/chat. 7-day trial, no card. MCP server, API/CLI, Zapier listed.",
+  "placed_on_2026_12_02": "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'Same 12-Minute Recording, Three AI Note-Takers: What Otter, Fireflies and Speak AI Really Cost' (2026-12-02): https://dev.to/workcheatkeyai/same-12-minute-recording-three-ai-note-takers-what-otter-fireflies-and-speak-ai-really-cost-2f5n · https://medium.com/@workcheatkeyai/same-12-minute-recording-three-ai-note-takers-what-otter-fireflies-and-speak-ai-really-cost-597d6bf67970"
   },
   {
    "id": "taja",
@@ -716,7 +727,7 @@
    "honest_limit": "Free credits do not refill, the badge cannot be removed without Plus, the agent flow is slower than a one-shot prompt, and the AI illustrations are generic."
   }
  ],
- "_updated": "2026-11-30 23:00 — quso.ai en-hub Hero (22:30 global short, Before/After, 11.54s): global free card re-read (75 credits ≈ 75 min, 720p + watermark, 7 days); fresh KR Google signup got '0 credits' and every generation (even ~1 credit) needs a purchase — no paid step taken",
+ "_updated": "2026-12-02 14:50 — Dev.to/Medium article 'Same 12-Minute Recording, Three AI Note-Takers' published: first measured Speak AI run (0.20 credits for 12 min on a new trial, 0.8 left), Otter 7-day Pro trial on signup + 3 lifetime imports on Basic re-read, Fireflies Free = 400 min/team storage, Fireflies not run because its Google sign-in asks for calendar.readonly. Medium imported from phappyj.github.io/cheatkey/en/tmp/meeting-notes-2026-12-02-v2.html (three tables as PNG); canonical set to the Dev.to URL; the earlier 2026-11-30 quso note below is kept for history",
  "_published_articles": [
   {
    "date": "2026-11-26 KST",
@@ -759,6 +770,13 @@
    "devto": "https://dev.to/workcheatkeyai/decktopus-vs-gamma-one-monday-status-deck-and-only-one-tool-let-me-download-it-1jc6",
    "medium": "https://medium.com/@workcheatkeyai/decktopus-vs-gamma-one-monday-status-deck-and-only-one-tool-let-me-download-it-4dfd3d04effc",
    "notes": "Same 124-character prompt on free accounts, no card, 30 Nov 2026. Decktopus: 6-slide outline in ~30 s, then 'Upgrade to keep creating' with a 0 balance (no free plan); Gamma: 400 signup credits, asked clarifying questions, 6-slide deck, PPTX + PDF exported on free with a badge, 14 credits used. Dev.to AI label: 'Some AI (AI-assisted)', tags ai/productivity/tooling, cover = two real screenshots (downloads/cheatkey-article-cover-decktopus-vs-gamma-2026-11-30.png). Medium imported from a temporary noindex page (phappyj.github.io/cheatkey/en/tmp/decktopus-vs-gamma-2026-11-30-v2.html) with the three tables rendered to PNG; canonical set to the Dev.to URL and verified on the published page; topics Artificial Intelligence + Productivity; SEO description 142 chars. A first import (older draft) was deleted after the body was re-aligned with the published Dev.to text. Temp pages now meta-refresh to the Dev.to article. Checks: Dev.to curl 200; Medium serves logged-out visitors (curl is blocked by Cloudflare). Screens: downloads/devto-decktopus-vs-gamma-2026-11-30.png, downloads/medium-decktopus-vs-gamma-2026-11-30.png"
+  },
+  {
+   "date": "2026-12-02 KST",
+   "title": "Same 12-Minute Recording, Three AI Note-Takers: What Otter, Fireflies and Speak AI Really Cost",
+   "devto": "https://dev.to/workcheatkeyai/same-12-minute-recording-three-ai-note-takers-what-otter-fireflies-and-speak-ai-really-cost-2f5n",
+   "medium": "https://medium.com/@workcheatkeyai/same-12-minute-recording-three-ai-note-takers-what-otter-fireflies-and-speak-ai-really-cost-597d6bf67970",
+   "notes": "First measured three-way meeting-notes test: the same 12:00 slice (10:00-22:00) of Nature's Past ep. 73 (CC BY-NC-ND 4.0) uploaded to a new Speak AI trial (0.20 credits quoted, 0.8 left, 3 speakers, 1,731 words, 21 timed blocks, 1 of 69 sentences under 75%) and to a new Otter account (signup lands on a 7-day Pro trial with 10 imports; Basic afterwards = 300 min/mo shared, 30 min/file, 3 lifetime imports, mp3/txt only). Fireflies priced from its page only (Free = 400 min/team storage, 2 h limit, 30 AI credits) and NOT run, because its Google sign-in asks for calendar.readonly. Prices on all three pricing pages read 2026-12-02. Dev.to AI label 'Some AI (AI-assisted)', tags ai/saas/productivity/tools, cover downloads/cheatkey-article-cover-meeting-notes-2026-12-02.png. Medium imported from phappyj.github.io/cheatkey/en/tmp/meeting-notes-2026-12-02-v2.html with the three tables as PNG (en/tmp/meeting-notes-table-1..3.png); canonical set to the Dev.to URL ('Canonical link successfully updated'); topics Artificial Intelligence / Productivity / Tools; subtitle 131 chars; SEO description 149 chars; a first import whose body lost a few words in a cleanup was deleted. Both temp pages now meta-refresh to the Dev.to article. Checks: Dev.to curl 200; Medium curl 403 (Cloudflare bot filter) but the story is listed in the public RSS feed medium.com/feed/@workcheatkeyai fetched anonymously (200). Screens: downloads/devto-2026-12-02.png, downloads/medium-2026-12-02.png"
   }
  ]
 }
