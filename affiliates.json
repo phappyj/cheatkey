@@ -354,9 +354,11 @@
    "dashboard": "https://speak-ai-inc.getrewardful.com",
    "platform": "Rewardful (instant approval)",
    "partner_since": "2026-11-19",
-   "status": "active — link issued; en hub Hero Pick 2026-11-26 22:30 (site repositioned to conversation intelligence / custom AI applications; pages re-read 2026-11-26 22:33-22:36 KST)",
+   "status": "active — link issued; en hub Hero Pick 2026-12-02 22:30 global short (first-person 12-min run, dark sound-studio format); was in the collapsed tested-tools list from 2026-12-02 07:30 (after Taja took the hero 12-01) until it took the hero itself",
    "rules": "No brand-term bidding, no self-referral, no coupon sites without written agreement",
    "placed_on": [
+    "en/index.html (Hero Pick — 2026-12-02 22:30 global short, data-loc=hero_pick: 'Hero pick · 12 min in, 1,731 words out' / 'Speak AI · 12-min audio → speaker-split transcript')",
+    "en/index.html (section 03 'Try today's pick, free' — data-loc=hero_card, 2026-12-02 22:30)",
     "en/index.html (Hero Pick, 2026-11-26 22:30 global short — replaced Decktopus; moved out of verified stack #2, LoopCV took that slot)",
     "en/index.html (section 03 'Try today's pick, free' card, 2026-11-26 22:30)",
     "en/tools/speak-ai.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
@@ -390,18 +392,19 @@
     "Every plan includes: Meeting Assistant (transcribes in real time, generates summaries with action items, searchable archive), multi-model AI chat, NLP analytics, speaker identification",
     "Case-study numbers on their site: 33,000+ calls transcribed, 20,000+ recordings processed, healthcare firm '8 hours to 0.3'"
    ],
-   "video": "downloads/cheatkey-global-short-2026-11-26-2230-speakai.mp4 (26 Nov 2026 22:30, 13.98s)",
-  "measured_run_2026_12_02": {
-   "test": "New trial account created 2026-12-02 14:08-14:12 KST via Google (phappyj@gmail.com, no card; survey: work / meetings / internal / English US / calendar skipped). Uploaded downloads/interview-slice-2026-12-02.mp3 — a 12:00 mono 16 kHz slice (10:00-22:00) of Nature's Past episode 73 (archive.org/details/naturespast73, CC BY-NC-ND 4.0).",
-   "quote": "Upload screen: 12:00 audio, 'standard', cost 0.20 credits ($0.20), 'you pay Free' (trial). Workspace read 0.8 credits after the run — i.e. about 1 credit per hour of standard transcription, half the 2 credits/hour the pricing page's credit table lists.",
-   "timing": "Transcript ready ~2 min after upload; 3 speakers found (Speaker 0/1/2), 1,731 words, 21 timed blocks, speaker talk times 4m19s (169 WPM) / 54s (199 WPM) / 6m01s (137 WPM), 54% talk / 46% listen.",
-   "confidence": "'1 of 69 sentences below 75%' — the single 72% sentence was 'That was... This this has been pretty depressing work.'",
-   "accuracy_notes": "Andrew Nikiforuk -> 'Andrew Nicarfor'; James C. Scott -> 'James Cut'; Stéphane Castonguay -> 'Stephane'; 'spatial practices' -> 'special practices'; 'turn ideas into policies' -> 'turn IDs into policies'; 'written from' -> 'returned from'; 'provincial settings' -> 'province show settings'. 'for Angela' correct. Numbers spelled out ('two thousand five to twenty fifteen'). .txt export joins sentences without a space ('oil sands.So my doctoral').",
-   "limits_seen": "Renaming a speaker is gated ('Upgrade to rename speakers'); Insights panel only gives five statistic lines (12:00 of conversation / 1,731 words / 1 of 69 sentences lower confidence / 'This recording covers a range of topics' / 'A 3-person conversation'), no summary paragraph. Export offers Original, Word, PDF, Text, SRT, VTT, CSV, JSON on the trial.",
-   "files": "downloads/interview-slice-2026-12-02.mp3 (input), downloads/interview-slice-2026-12-02.txt (Speak AI export)"
-  },
-  "pricing_checked_2026_12_02": "2026-12-02 14:06 KST, speakai.co/pricing (last updated 25 Nov 2026): PAYG $0 + credits at $1 each (top up from 10); Pro $20/user/mo billed annually ($240/user/yr, 20% off), 25 credits/user/mo described as 'about 25 hours of standard transcription' — at the page's own 2 credits/hour rate that is 12.5 h (6 h 15 m for meeting transcription at 4/hr). Credit table: 2/hr standard, 3/hr premium languages, 4/hr meeting transcription, 12 per 100K characters translation, AI chat from ~0.08/chat. 7-day trial, no card. MCP server, API/CLI, Zapier listed.",
-  "placed_on_2026_12_02": "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'Same 12-Minute Recording, Three AI Note-Takers: What Otter, Fireflies and Speak AI Really Cost' (2026-12-02): https://dev.to/workcheatkeyai/same-12-minute-recording-three-ai-note-takers-what-otter-fireflies-and-speak-ai-really-cost-2f5n · https://medium.com/@workcheatkeyai/same-12-minute-recording-three-ai-note-takers-what-otter-fireflies-and-speak-ai-really-cost-597d6bf67970"
+   "video": "downloads/cheatkey-global-short-2026-12-02-2230-speakai.mp4 (22:30 global short, 13.84s, 6 cuts, Before/After, dark sound-studio) — YouTube https://youtube.com/shorts/96SRy0sGaqA · TikTok https://www.tiktok.com/@workcheatkeyai/video/771404059040253649",
+   "measured_run_2026_12_02": {
+    "test": "New trial account created 2026-12-02 14:08-14:12 KST via Google (phappyj@gmail.com, no card; survey: work / meetings / internal / English US / calendar skipped). Uploaded downloads/interview-slice-2026-12-02.mp3 — a 12:00 mono 16 kHz slice (10:00-22:00) of Nature's Past episode 73 (archive.org/details/naturespast73, CC BY-NC-ND 4.0).",
+    "quote": "Upload screen: 12:00 audio, 'standard', cost 0.20 credits ($0.20), 'you pay Free' (trial). Workspace read 0.8 credits after the run — i.e. about 1 credit per hour of standard transcription, half the 2 credits/hour the pricing page's credit table lists.",
+    "timing": "Transcript ready ~2 min after upload; 3 speakers found (Speaker 0/1/2), 1,731 words, 21 timed blocks, speaker talk times 4m19s (169 WPM) / 54s (199 WPM) / 6m01s (137 WPM), 54% talk / 46% listen.",
+    "confidence": "'1 of 69 sentences below 75%' — the single 72% sentence was 'That was... This this has been pretty depressing work.'",
+    "accuracy_notes": "Andrew Nikiforuk -> 'Andrew Nicarfor'; James C. Scott -> 'James Cut'; Stéphane Castonguay -> 'Stephane'; 'spatial practices' -> 'special practices'; 'turn ideas into policies' -> 'turn IDs into policies'; 'written from' -> 'returned from'; 'provincial settings' -> 'province show settings'. 'for Angela' correct. Numbers spelled out ('two thousand five to twenty fifteen'). .txt export joins sentences without a space ('oil sands.So my doctoral').",
+    "limits_seen": "Renaming a speaker is gated ('Upgrade to rename speakers'); Insights panel only gives five statistic lines (12:00 of conversation / 1,731 words / 1 of 69 sentences lower confidence / 'This recording covers a range of topics' / 'A 3-person conversation'), no summary paragraph. Export offers Original, Word, PDF, Text, SRT, VTT, CSV, JSON on the trial.",
+    "files": "downloads/interview-slice-2026-12-02.mp3 (input), downloads/interview-slice-2026-12-02.txt (Speak AI export)"
+   },
+   "pricing_checked_2026_12_02": "2026-12-02 14:06 KST, speakai.co/pricing (last updated 25 Nov 2026): PAYG $0 + credits at $1 each (top up from 10); Pro $20/user/mo billed annually ($240/user/yr, 20% off), 25 credits/user/mo described as 'about 25 hours of standard transcription' — at the page's own 2 credits/hour rate that is 12.5 h (6 h 15 m for meeting transcription at 4/hr). Credit table: 2/hr standard, 3/hr premium languages, 4/hr meeting transcription, 12 per 100K characters translation, AI chat from ~0.08/chat. 7-day trial, no card. MCP server, API/CLI, Zapier listed.",
+   "placed_on_2026_12_02": "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'Same 12-Minute Recording, Three AI Note-Takers: What Otter, Fireflies and Speak AI Really Cost' (2026-12-02): https://dev.to/workcheatkeyai/same-12-minute-recording-three-ai-note-takers-what-otter-fireflies-and-speak-ai-really-cost-2f5n · https://medium.com/@workcheatkeyai/same-12-minute-recording-three-ai-note-takers-what-otter-fireflies-and-speak-ai-really-cost-597d6bf67970",
+   "material_2026_12_02": "All product pixels are OUR OWN Speak AI screens, captured 2026-12-02 22:35-22:38 KST on the trial account created 14:08 that day: transcript of interview-slice-2026-12-02 (12:00, English US, S0 chips, 00:00/01:08/02:05), Speakers panel (S0 4m19s / S1 54s / S2 6m1s, talk-to-listen 54%/46%, 'Rename speakers to identify who said what. [Upgrade]'), transcription-confidence popover ('1 of 69 sentences'), speakai.co/pricing PAYG card, and the real waveform of the 12:00 MP3 we uploaded. The video's name exhibit quotes the two real misses ('Andrew Nicarfor', 'James Cut')."
   },
   {
    "id": "taja",
@@ -413,8 +416,9 @@
    "dashboard": "https://taja-ai.getrewardful.com",
    "platform": "Rewardful (instant approval)",
    "partner_since": "2026-11-19",
-   "status": "active — link issued; real pages re-read 2026-12-01 07:32-07:35 KST; en hub Hero Pick 2026-12-01 07:30 global short (Before/After, paper/editorial format); Hero Pick 2026-11-23 22:30, collapsed list 2026-11-24 07:30, back to the hero 2026-12-01 07:30",
+   "status": "active — link issued; en hub Hero Pick 2026-12-01 07:30 → returned to the collapsed 'View all tested tools' list 2026-12-02 22:30 when Speak AI took the hero",
    "placed_on": [
+    "en/index.html (collapsed 'View all tested tools' list — badge 'Dec 1 pick · 7 shorts', 2026-12-02 22:30, after Speak AI took the hero)",
     "en/index.html (Hero Pick — 2026-12-01 07:30 global short, data-loc=hero_pick: 'Hero pick · 1 video in, 7 shorts out' / 'Taja AI · one upload → 7 shorts + titles')",
     "en/index.html (section 03 'Try today's pick, free' — data-loc=hero_card, 2026-12-01 07:30)",
     "en/index.html (collapsed 'View all tested tools' list — removed 2026-12-01 07:30 when it took the hero; quso.ai took its place at the top of the list)",
@@ -727,7 +731,7 @@
    "honest_limit": "Free credits do not refill, the badge cannot be removed without Plus, the agent flow is slower than a one-shot prompt, and the AI illustrations are generic."
   }
  ],
- "_updated": "2026-12-02 14:50 — Dev.to/Medium article 'Same 12-Minute Recording, Three AI Note-Takers' published: first measured Speak AI run (0.20 credits for 12 min on a new trial, 0.8 left), Otter 7-day Pro trial on signup + 3 lifetime imports on Basic re-read, Fireflies Free = 400 min/team storage, Fireflies not run because its Google sign-in asks for calendar.readonly. Medium imported from phappyj.github.io/cheatkey/en/tmp/meeting-notes-2026-12-02-v2.html (three tables as PNG); canonical set to the Dev.to URL; the earlier 2026-11-30 quso note below is kept for history",
+ "_updated": "2026-12-02 23:00 — Speak AI took the en hub hero for the 22:30 global short (first-person 12-min run: 3 speakers, 1,731 words, 1 of 69 sentences under 75%, 0.20 credits ≈ 20¢, names mis-heard and renaming gated); Taja returned to the collapsed list; the earlier 2026-12-02 14:50 Dev.to/Medium note is kept below",
  "_published_articles": [
   {
    "date": "2026-11-26 KST",
