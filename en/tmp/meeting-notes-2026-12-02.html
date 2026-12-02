@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Same 12-Minute Recording, Three AI Note-Takers: What Otter, Fireflies and Speak AI Really Cost</title>
+<meta name="description" content="One 12-minute podcast slice through Otter, Fireflies and Speak AI: what each charged, the free-tier traps, and the names every transcript got wrong.">
+<meta name="robots" content="noindex, nofollow">
+<style>body{font-family:Georgia,serif;max-width:740px;margin:40px auto;line-height:1.6;color:#1b1b1b}img{max-width:100%}</style>
+</head>
+<body>
+<h1>Same 12-Minute Recording, Three AI Note-Takers: What Otter, Fireflies and Speak AI Really Cost</h1>
+
+<p>Every meeting-notes comparison lists features. Features are free to list. So I took one recording, put the same MP3 through three of them on their free or trial accounts, and wrote down what each one charged, what it got wrong, and what it quietly refused to do. Prices and limits below were read on the vendors' own pricing pages on 2 December 2026.</p>
+
+<p><em>Some links in this article are affiliate links. If you sign up through them, I may earn a commission at no extra cost to you. Every number here comes from my own test or from the vendor's page that day.</em></p>
+
+<h2>The test</h2>
+
+<p>One 12-minute slice (10:00–22:00) of Episode 73 of <em>Nature's Past</em>, a Canadian environmental history podcast hosted by Sean Kheraj. It is published under a CC BY-NC-ND 4.0 licence, so I can name it and quote it. Three academics discuss their books — Angela Carter, Stéphane Castonguay and the host — which is a fair proxy for a real meeting: three voices, book titles, place names, and people interrupting themselves.</p>
+
+<p>Same file for every tool: 12:00, mono, 16 kHz MP3. Uploaded to each on 2 December 2026. One thing I did not do: grant calendar access. That decision shaped the test, as you will see.</p>
+
+<h2>What each one quoted before I uploaded</h2>
+
+<p><img src="meeting-notes-table-1.png" alt="Table: free tier, cost of a 12-minute upload, and cheapest paid plan for Otter.ai, Fireflies.ai and Speak AI"></p>
+
+<p>Three things on that table deserve more than a row.</p>
+
+<p><strong>1. Otter's free plan is a seven-day Pro trial in disguise.</strong> Signing up with Google dropped me on "Pro Trial — 7 days left" with "10 of 10 imports left". On day eight that becomes Basic: 300 minutes a month shared between live recording and imports, a 30-minute ceiling per file, <strong>three lifetime imports</strong>, 25 conversations visible, and export cut back to mp3/txt. My 12-minute file used 4% of the monthly pool and 33% of every import I will ever get on Basic. A year of weekly 30-minute meetings does not fit through three imports.</p>
+
+<p><strong>2. Fireflies' free plan counts storage, not minutes.</strong> 400 minutes per team, a 2-hour recording cap, 30 AI credits, and upload/transcription included. 400 minutes is about 13 hours of meetings for the entire team before something has to be deleted. I did not run Fireflies, because its Google sign-in asks for calendar read access as part of creating the account, and I was not going to hand a notetaker a real work calendar for an article. Otter has the same instinct: its onboarding pushes an "assistant" step that requests Google Calendar read-only. You can skip it (I did), but it is the default path, and it is worth knowing before you click through onboarding on autopilot.</p>
+
+<p><strong>3. Speak AI's Pro card does not add up.</strong> The plan card sells 25 credits per user per month as "about 25 hours of standard transcription". The credit table a few centimetres lower on the same page says standard transcription is 2 credits per hour — which is 12.5 hours. For meeting transcription at 4 credits/hour, 25 credits is <strong>6 hours 15 minutes</strong> a month. My own upload quoted 0.20 credits for 12 minutes, i.e. 1 credit per hour, which matches neither number. So the honest range for a $20 seat is 6 to 25 hours depending on which line of the pricing page you trust. Budget from the per-hour rate, not the headline.</p>
+
+<h2>Cost per meeting hour</h2>
+
+<p>Assume four people, ten hours of meetings each per month:</p>
+
+<p><img src="meeting-notes-table-2.png" alt="Table: monthly cost, included hours, cost per meeting hour, file caps and export formats for the three plans"></p>
+
+<p>This is the part that decides the purchase. Otter and Fireflies sell meeting hours by the flat month; Speak AI sells credits by the hour. For one recording you need transcribed today, Speak AI is the cheapest thing on the page and it exports in every format a data person wants, including an API and MCP server. For a team's recurring meetings, the same tool costs four to forty times more per hour than a flat seat.</p>
+
+<h2>The transcripts themselves</h2>
+
+<p>Both finished the 12-minute file in about two minutes. Word counts landed within a rounding error of each other: Otter's export 1,733 words, Speak AI's own insight card 1,731. Both found three speakers, and both split them the same way — Otter's 54/38/8% against Speak AI's 6m01s / 4m19s / 54s over twelve minutes. Nobody merged the host into the guest.</p>
+
+<p>Formatting is where they part:</p>
+
+<ul>
+<li><strong>Otter</strong> writes one block per speaker turn (four blocks for the whole file), punctuates properly, and keeps numbers as digits: "2005 to 2015", the "1960s", "20th century". It ends with "Transcribed by https://otter.ai".</li>
+<li><strong>Speak AI</strong> writes 21 blocks with a timestamp every 30–60 seconds, which is far better for jumping around a long recording. Its .txt export, though, joins sentences without a space ("oil sands.So my doctoral work…"), and it spells numbers out ("two thousand five to twenty fifteen", "eighteen sixty seven to 1939"). Try grepping that export for a year.</li>
+</ul>
+
+<p>Then the part nobody benchmarks: names.</p>
+
+<p><img src="meeting-notes-table-3.png" alt="Table: six names and phrases, as Otter.ai and Speak AI transcribed them"></p>
+
+<p>Neither tool gets a pass. Both missed the two names a reader would search for later, and that is the whole point of keeping a transcript. Otter reads more like prose; Speak AI drops more content words ("written from" became "returned from", "provincial settings" became "province show settings"). If a project name or a person's name matters, both need a human pass before anything goes in the wiki.</p>
+
+<p>The most useful single feature I found is Speak AI's confidence filter: 1 of 69 sentences came back below 75%, and it highlighted exactly that line (at 72% — "That was… This this has been pretty depressing work.") so you can check the weak spots without re-reading twelve minutes. Otter has a thumbs-up/down accuracy slider instead, with no score to give you.</p>
+
+<h2>The summary is where they stop being comparable</h2>
+
+<p>Otter's Summary tab produced an Overview, three themed sections, an "Outline", and an "Action Items" section that honestly said: <em>"The meeting produced no assigned action items."</em> It named the host (Sean) and the second guest, reproduced both book titles correctly — including <em>The Government of Natural Resources: Science, Territory, and State Power in Quebec, 1867 to 1939</em> — and noted that the transcript ends mid-discussion. That is a recap I could paste into a project note with a light edit.</p>
+
+<p>Speak AI's Insights panel produced five lines: "12:00 of conversation, 1,731 words", "1 of 69 sentences were transcribed with lower confidence", "This recording covers a range of topics", "A 3-person conversation", "A balanced, matter-of-fact conversation". No summary paragraph. Its AI Chat and automations are where actual summarising lives, but out of the box the "Insights" panel is metadata, not notes. If the reason you want a notetaker is the recap you send afterwards, that gap is the whole decision.</p>
+
+<p>Two smaller things worth knowing before you pay: on Speak AI's trial, renaming a speaker is gated behind "Upgrade", so you live with "Speaker 0/1/2"; and the speaker panel does give real numbers (169, 199 and 137 words per minute, 54% talk / 46% listen), which is genuinely useful for coaching a call.</p>
+
+<h2>What I would actually pick</h2>
+
+<ul>
+<li><strong>Occasional uploads, transcript as data:</strong> Speak AI on pay-as-you-go. Twenty cents for my twelve minutes, exports in SRT/VTT/CSV/JSON/DOCX, API and MCP included, and it will not hold a meeting hour hostage to a seat minimum. Start on the <a href="https://speakai.co/?via=heejae">7-day trial</a> — no card — and keep the per-hour table next to you.</li>
+<li><strong>Your own weekly meetings, notes you send to people:</strong> Otter Pro at $8.33/user/month billed annually ($16.99 monthly). The summary is the reason. Know that the 51% is for first-time subscribers and that Basic's three lifetime imports are a trap for anyone who uploads recordings rather than joining calls.</li>
+<li><strong>A team storing 40+ hours a month:</strong> Fireflies Pro at $10/seat/month billed annually. It is the cheapest per hour here by a wide margin, as long as you go in knowing that Free is 400 minutes of storage for the whole team and that signup asks for calendar access up front.</li>
+</ul>
+
+<p>Whichever you pick, check four things that are never on the comparison table: whether it joins your calls or only takes uploads, what the maximum length per file is (Otter: 30 minutes on Basic, 90 on Pro, 4 hours on Business), which export formats your plan actually unlocks, and whether "unlimited" means minutes or storage.</p>
+
+<p>Every tool I test and every price I read goes into one page: <a href="https://phappyj.github.io/cheatkey/en/">phappyj.github.io/cheatkey/en</a>. If you want to hear the source material, it is twelve minutes of <a href="https://archive.org/details/naturespast73">Nature's Past episode 73</a> (CC BY-NC-ND 4.0) — go run your own comparison on it.</p>
+
+<p><em>Prices, free-tier limits and caps verified on otter.ai/pricing, fireflies.ai/pricing and speakai.co/pricing on 2 December 2026. No paid plan was purchased for this test; the Otter account ran on its 7-day Pro trial and the Speak AI account on its 7-day trial with a 0.20-credit charge. Affiliate links: Speak AI. Otter.ai and Fireflies.ai are plain links.</em></p>
+
+</body>
+</html>
