@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>tables</title>
+<style>
+  body{margin:0;padding:24px;background:#ffffff;font-family:Inter,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#1b1b1b}
+  .wrap{width:1080px}
+  table{border-collapse:collapse;width:100%;margin:0 0 64px;font-size:15px;line-height:1.45}
+  th,td{border:1px solid #dcdad2;padding:10px 12px;vertical-align:top;text-align:left}
+  thead th{background:#f4f2ec;font-weight:700}
+  td:first-child,th:first-child{background:#fbfaf6;font-weight:600;width:150px}
+  tbody tr:nth-child(even) td{background:#fdfdfb}
+  caption{caption-side:top;text-align:left;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8a877d;padding:0 0 8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<table id="t1">
+  <caption>Table 1 — What each one quoted before I uploaded (2 December 2026)</caption>
+  <thead>
+    <tr><th></th><th>Otter.ai</th><th>Fireflies.ai</th><th>Speak AI</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Free tier</td>
+        <td>Basic: 300 min/month (one shared pool for live recording and uploaded files), 30 min max per conversation, <strong>3 lifetime file imports</strong>, 25 recent conversations, export mp3/txt only</td>
+        <td>Free forever: 400 min of team <strong>storage</strong>, 2-hour recording limit, 720p, 30 AI credits, audio/video upload, API 30 req/min</td>
+        <td>7-day trial, no card; then pay-as-you-go credits at $1 each</td></tr>
+    <tr><td>What my 12 minutes cost</td>
+        <td>$0 — it counted as 1 of 10 imports on the signup trial</td>
+        <td>not run (see below)</td>
+        <td><strong>0.20 credits ($0.20)</strong>; balance showed 0.8 credits afterwards</td></tr>
+    <tr><td>Cheapest paid plan</td>
+        <td>Pro $16.99/user/month monthly, $8.33/user/month billed annually</td>
+        <td>Pro $18/seat/month monthly, $10/seat/month billed annually</td>
+        <td>$2/hour standard transcription, $4/hour meeting transcription</td></tr>
+  </tbody>
+</table>
+
+<table id="t2">
+  <caption>Table 2 — Cost per meeting hour (four people, ten meeting hours each per month)</caption>
+  <thead>
+    <tr><th></th><th>Otter Pro (annual)</th><th>Fireflies Pro (annual)</th><th>Speak AI Pro (annual)</th><th>Speak AI PAYG</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Monthly cost</td><td>4 × $8.33 = $33.32</td><td>4 × $10 = $40</td><td>4 × $20 = $80</td><td>per hour</td></tr>
+    <tr><td>Hours included</td><td>1,200 min/user = 20 h each</td><td>8,000 min/seat = 133 h each</td><td>25 credits ≈ 6.25 h meeting / 12.5 h standard</td><td>—</td></tr>
+    <tr><td>Cost per meeting hour</td><td>$0.42</td><td>$0.08</td><td>$3.20 (meeting) / $1.60 (standard)</td><td>$4 (meeting) / $2 (standard)</td></tr>
+    <tr><td>Max length per file</td><td>90 min</td><td>2 hours</td><td>no cap shown on the trial upload screen</td><td>—</td></tr>
+    <tr><td>Export formats</td><td>mp3, txt (Basic) / +pdf, docx, srt (Pro)</td><td>not tested</td><td>txt, SRT, VTT, CSV, JSON, DOCX, PDF</td><td>same</td></tr>
+  </tbody>
+</table>
+
+<table id="t3">
+  <caption>Table 3 — The same sentences, as each tool transcribed them</caption>
+  <thead>
+    <tr><th>What was said</th><th>Otter.ai</th><th>Speak AI</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Andrew Nikiforuk (journalist)</td><td>“Andrew Nikafor”</td><td>“Andrew Nicarfor”</td></tr>
+    <tr><td>James C. Scott (anthropologist, <em>Seeing Like a State</em>)</td><td>“James Cutt”</td><td>“James Cut”</td></tr>
+    <tr><td>Angela Carter</td><td>“For Angelex, this is an area I do research in”</td><td>“questions for Angela”</td></tr>
+    <tr><td>Stéphane Castonguay</td><td>“Stefan”</td><td>“Stephane”</td></tr>
+    <tr><td>“spatial practices”</td><td>“spatial practices”</td><td>“special practices”</td></tr>
+    <tr><td>“turn ideas into policies”</td><td>“turn ideas into policies”</td><td>“turn IDs into policies”</td></tr>
+  </tbody>
+</table>
+
+</div>
+</body>
+</html>
