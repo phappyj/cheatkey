@@ -1,786 +1,820 @@
 {
- "_note": "자체(Rewardful/FirstPromoter/tolt/직접) 제휴 링크 — 2026-11-19 발급분 포함. 비밀번호는 포함하지 않음.",
- "_account": {
-  "name": "Park HeeJae",
-  "email": "phappyj@gmail.com"
- },
- "_disclosure": "Some links on this page are affiliate links. If you sign up through them, I may earn a commission at no extra cost to you.",
- "tools": [
-  {
-   "id": "make",
-   "name": "Make.com",
-   "url": "https://www.make.com/en/register?pc=cheatkey",
-   "offer": "1 month Core plan free for new accounts",
-   "status": "active — en hub Hero Pick 2026-11-30 07:30 (Before/After global short) + section 03 card; make.com/pricing and the compare table read live 2026-11-30, sign-up page itself was 'sign-ups temporarily disabled' that morning",
-   "source": "PartnerStack (approved before network decline; dash.partnerstack.com shows '참여 중인 프로그램 없음' until 2026-12-02 reapply)",
-   "placed_on": [
-    "en/index.html (Hero Pick + section 03 'Try today's pick, free', 2026-11-30 07:30 global short — replaced Klap; Klap moved to the collapsed list)",
-    "KR hub tips card #10 + tips/tip-010.html — tip-010 Korean short (2026-11-26 08:30, https://youtube.com/shorts/f9Nsar_CzTc), data-loc tips",
-    "en/tools/make-com.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
-    "en/index.html (verified stack #1 'Automate', 2026-11-25 07:30 — returned when LoopCV moved up to the hero)",
-    "en/index.html (collapsed list, 2026-11-23 11:30 — moved down from hero pick)"
-   ],
-   "pricing_checked": "2026-11-30 07:34-07:37 KST on make.com/pricing — Annual billing toggle: Free $0, Core $9/mo (Save 15%), Pro $16/mo, Teams $29/mo; Monthly toggle: Core $10.59, Pro $18.82, Teams $34.12. Compare table read the same morning.",
-   "pricing": {
-    "free": "$0 — 1,000 credits/month, 2 active scenarios, 15-minute minimum interval between runs, 5-minute max execution, 512MB transfer, 7-day logs, 3,500+ apps",
-    "core": "$9/mo billed yearly (Save 15%, $0.90 per 1,000 credits) or $10.59/mo monthly — 10,000 credits, unlimited active scenarios, scheduled runs down to 1 minute, 40-minute max execution, 30-day logs",
-    "pro": "$16/mo yearly / $18.82 monthly — 1,600 per 1,000 credits",
-    "teams": "$29/mo yearly / $34.12 monthly",
-    "billing_unit": "credits (renamed from operations on 27 Aug 2025)"
-   },
-   "honest_limit": "Free keeps only 2 scenarios running and cannot check more often than every 15 minutes, with 5-minute runs and 7-day logs — fine for a 3-module email sorter, not for anything near real time. Every app still has to be connected by you once, and each module run spends credits.",
-   "offer_terms": "1 month Core plan free for new accounts (affiliate-program offer; shown on the hub and in the video as '1 month Core free', register page itself was behind a Cloudflare check when re-read 2026-11-23 07:32 KST)",
-   "video": "downloads/cheatkey-global-short-2026-11-30-0730-make.mp4 (07:30 global short, 13.46s, 7 cuts) — YouTube https://youtube.com/shorts/GD4O2-Abz18 · TikTok https://www.tiktok.com/@workcheatkeyai/video/7713732345974639892",
-   "free_plan_live_2026_11_30": {
-    "price": "$0",
-    "credits": "1,000 credits/month",
-    "active_scenarios": "2",
-    "min_interval": "15 minutes (minimum time between scheduled executions)",
-    "max_execution": "5 minutes",
-    "max_file": "5 MB",
-    "data_transfer": "512 MB",
-    "log_storage": "7 days",
-    "card": "no credit card required; no time limit on the free plan (make.com home, 2026-11-30)",
-    "apps": "3,500+ apps (pricing page)"
-   },
-   "core_live_2026_11_30": {
-    "price": "$9/month billed yearly (Save 15%); $10.59 billed monthly",
-    "credits": "10,000 credits/month at $0.90-$0.91 per 1,000",
-    "active_scenarios": "unlimited",
-    "min_interval": "1 minute",
-    "max_execution": "40 minutes",
-    "log_storage": "30 days"
-   },
-   "signup_note": "2026-11-30 07:37 KST: make.com/en/register returned 'Due to platform maintenance, new sign-ups are temporarily disabled.' So no new free account was created for a measured run this round; the video uses Make's own published guide screens (Gmail inbox + Client Mail pane, 3-module scenario) and no self-referral signup was attempted.",
-   "source_screens": "make.com/how-to-guides/create-gmail-ticketing-system (real Gmail inbox 68 unread + Client Mail pane + 3-module scenario, captured as published) and make.com/product ('Log new emails to a spreadsheet' card)"
+  "_note": "자체(Rewardful/FirstPromoter/tolt/직접) 제휴 링크 — 2026-11-19 발급분 포함. 비밀번호는 포함하지 않음.",
+  "_account": {
+    "name": "Park HeeJae",
+    "email": "phappyj@gmail.com"
   },
-  {
-   "id": "quso",
-   "name": "quso.ai (formerly vidyo.ai)",
-   "url": "https://quso.ai?via=2xv5cz",
-   "what": "Turns long videos and podcasts into short captioned clips",
-   "commission": "30% recurring, for the life of the subscription",
-   "cookie_days": 30,
-   "payout": "PayPal on the 15th, $20 minimum; PayPal email + W-8BEN required before first payout",
-   "dashboard": "https://quso.firstpromoter.com/home",
-   "status": "active — link issued; en hub Hero Pick + section 03 2026-11-30 22:30 → replaced by Taja AI 2026-12-01 07:30 and moved to the top of the collapsed 'View all tested tools' list (badge 'Nov 30 pick · 6 scored clips'); Black Friday kit (yearly 50% off) still shown as the standing 'Save 50% every year' yearly price on 2026-12-01",
-   "placed_on": [
-    "en/index.html (collapsed 'View all tested tools' list, 2026-12-01 07:30 — back in the list when Taja AI took the hero; sits top of the list)",
-    "en/index.html (Hero Pick — 2026-11-30 22:30 global short, data-loc=hero_pick: 'Hero pick · 52 min in, 6 clips out' / 'quso.ai · 52:47 → 6 scored clips')",
-    "en/index.html (section 03 'Try today's pick, free' — data-loc=hero_card, 2026-11-30 22:30)",
-    "en/index.html (collapsed 'View all tested tools' list, 2026-11-25 22:30 → removed 2026-11-30 22:30 when it took the hero; Make.com took its place in the list)",
-    "en/tools/quso-ai.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
-    "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — same 2026-11-26 article, quso.ai priced in the comparison and linked in the closing list"
-   ],
-   "black_friday": {
-    "offer": "50% off yearly plans, discount kept at every renewal while subscribed",
-    "no_code_needed": true,
-    "valid_until": "2026-12-01 23:59 IST",
-    "verified_on": "2026-11-21 11:32 KST on quso.ai/pricing (US plan cards) + affiliate kit mail from vedant@news.quso.ai",
-    "prices_usd": {
-     "lite": "$174/yr (was $348), $29 monthly",
-     "essential": "$234/yr (was $468), $39 monthly",
-     "growth": "$294/yr (was $588), $49 monthly"
+  "_disclosure": "Some links on this page are affiliate links. If you sign up through them, I may earn a commission at no extra cost to you.",
+  "tools": [
+    {
+      "id": "make",
+      "name": "Make.com",
+      "url": "https://www.make.com/en/register?pc=cheatkey",
+      "offer": "1 month Core plan free for new accounts",
+      "status": "active — en hub Hero Pick 2026-11-30 07:30 (Before/After global short) + section 03 card; make.com/pricing and the compare table read live 2026-11-30, sign-up page itself was 'sign-ups temporarily disabled' that morning",
+      "source": "PartnerStack (approved before network decline; dash.partnerstack.com shows '참여 중인 프로그램 없음' until 2026-12-02 reapply)",
+      "placed_on": [
+        "en/index.html (Hero Pick + section 03 'Try today's pick, free', 2026-11-30 07:30 global short — replaced Klap; Klap moved to the collapsed list)",
+        "KR hub tips card #10 + tips/tip-010.html — tip-010 Korean short (2026-11-26 08:30, https://youtube.com/shorts/f9Nsar_CzTc), data-loc tips",
+        "en/tools/make-com.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
+        "en/index.html (verified stack #1 'Automate', 2026-11-25 07:30 — returned when LoopCV moved up to the hero)",
+        "en/index.html (collapsed list, 2026-11-23 11:30 — moved down from hero pick)"
+      ],
+      "pricing_checked": "2026-11-30 07:34-07:37 KST on make.com/pricing — Annual billing toggle: Free $0, Core $9/mo (Save 15%), Pro $16/mo, Teams $29/mo; Monthly toggle: Core $10.59, Pro $18.82, Teams $34.12. Compare table read the same morning.",
+      "pricing": {
+        "free": "$0 — 1,000 credits/month, 2 active scenarios, 15-minute minimum interval between runs, 5-minute max execution, 512MB transfer, 7-day logs, 3,500+ apps",
+        "core": "$9/mo billed yearly (Save 15%, $0.90 per 1,000 credits) or $10.59/mo monthly — 10,000 credits, unlimited active scenarios, scheduled runs down to 1 minute, 40-minute max execution, 30-day logs",
+        "pro": "$16/mo yearly / $18.82 monthly — 1,600 per 1,000 credits",
+        "teams": "$29/mo yearly / $34.12 monthly",
+        "billing_unit": "credits (renamed from operations on 27 Aug 2025)"
+      },
+      "honest_limit": "Free keeps only 2 scenarios running and cannot check more often than every 15 minutes, with 5-minute runs and 7-day logs — fine for a 3-module email sorter, not for anything near real time. Every app still has to be connected by you once, and each module run spends credits.",
+      "offer_terms": "1 month Core plan free for new accounts (affiliate-program offer; shown on the hub and in the video as '1 month Core free', register page itself was behind a Cloudflare check when re-read 2026-11-23 07:32 KST)",
+      "video": "downloads/cheatkey-global-short-2026-11-30-0730-make.mp4 (07:30 global short, 13.46s, 7 cuts) — YouTube https://youtube.com/shorts/GD4O2-Abz18 · TikTok https://www.tiktok.com/@workcheatkeyai/video/7713732345974639892",
+      "free_plan_live_2026_11_30": {
+        "price": "$0",
+        "credits": "1,000 credits/month",
+        "active_scenarios": "2",
+        "min_interval": "15 minutes (minimum time between scheduled executions)",
+        "max_execution": "5 minutes",
+        "max_file": "5 MB",
+        "data_transfer": "512 MB",
+        "log_storage": "7 days",
+        "card": "no credit card required; no time limit on the free plan (make.com home, 2026-11-30)",
+        "apps": "3,500+ apps (pricing page)"
+      },
+      "core_live_2026_11_30": {
+        "price": "$9/month billed yearly (Save 15%); $10.59 billed monthly",
+        "credits": "10,000 credits/month at $0.90-$0.91 per 1,000",
+        "active_scenarios": "unlimited",
+        "min_interval": "1 minute",
+        "max_execution": "40 minutes",
+        "log_storage": "30 days"
+      },
+      "signup_note": "2026-11-30 07:37 KST: make.com/en/register returned 'Due to platform maintenance, new sign-ups are temporarily disabled.' So no new free account was created for a measured run this round; the video uses Make's own published guide screens (Gmail inbox + Client Mail pane, 3-module scenario) and no self-referral signup was attempted.",
+      "source_screens": "make.com/how-to-guides/create-gmail-ticketing-system (real Gmail inbox 68 unread + Client Mail pane + 3-module scenario, captured as published) and make.com/product ('Log new emails to a spreadsheet' card)"
     },
-    "free_plan": "75 credits/month (~75 min processed), 720p with quso.ai watermark, 7-day data retention, CutMagic on first 3 videos",
-    "note": "KR pricing shown to Korean IPs is credit packs only (100 credits ₩3,290); the subscription plans above are the US/global page."
-   },
-   "pricing_checked": "2026-11-30 22:35-22:37 KST — quso.ai/pricing read logged-out (US/global plan cards): Free $0/mo — 75 credits/month, 720p with quso.ai watermark, 7 days data retention, 16:9/9:16/1:1 clips, TikTok publishing, CutMagic on first 3 videos, 'Get started free'; Lite $174/year (list $348, 'Save 50% every year with yearly billing') or $29/month billed monthly, 100 credits/month. A banner on the same page read 'Your plan works inside Claude and ChatGPT' (Free included). Logged in, the same URL served a KR page of one-time KRW credit packs with no free plan — the $0/75-credit card is the global card.",
-   "free_plan": "$0/mo: 75 credits/month (about 75 min of video), 720p exports with a quso.ai watermark, chapters & short videos, 16:9/9:16/1:1 clips, TikTok publishing, CutMagic on the first 3 videos, 7 days data retention, 'Get started free'",
-   "paid_plans": {
-    "lite": "$174/year (list $348) or $29/month billed monthly — 100 credits/month, unlimited 1080p clips, desktop editor, 10GB",
-    "essential": "$234/year (list $468) or $39/month — 300 credits/month, schedule to 7 platforms, AI filler & silence removal, 25GB",
-    "growth": "$294/year (list $588) or $49/month — 600 credits/month, custom brand kit, Vidyo AI assistant",
-    "lite_today": "$174/year billed yearly (list $348, 50% off yearly) or $29/month billed monthly — 100 credits/month, unlimited 1080p clips, desktop editor, 10GB"
-   },
-   "honest_limit": "free is 720p with a quso.ai watermark and clips are kept 7 days; 1 credit is about 1 minute of processed video",
-   "note": "Black Friday: the 11-21 affiliate kit (vedant@news.quso.ai) said yearly 50% off until 2026-12-01 23:59 IST with the 50% kept at renewal. On 2026-11-25 the pricing page shows the same $174/year vs $348 list without a dated BF banner, and it re-served Korean visitors a credit-pack page (100 credits KRW 3,290) whose FAQ says 'there is no free plan' — so free-plan and $174 claims are US/global plan cards only. KR pricing shown to Korean IPs is credit packs only.",
-   "video": "downloads/cheatkey-global-short-2026-11-30-2230-quso.mp4 (22:30 global short, 11.54s, 6 cuts, Before/After) — YouTube https://youtube.com/shorts/OUHT6GNVJSM · TikTok https://www.tiktok.com/@workcheatkeyai/video/7713963081981873428",
-   "free_plan_today": {
-    "card": "$0/mo — 75 credits/month, 720p with quso.ai watermark, 7 days data retention, CutMagic on the first 3 videos, TikTok publishing, no card required",
-    "credit_rule": "1 credit ≈ 1 minute of source video (upload screen 2026-11-30: 'A credit is about a minute of video'; pricing FAQ: '1 credit = 1 minute of video processed') → 75 credits ≈ 75 minutes of source a month",
-    "checked_on": "2026-11-30 22:35-22:37 KST on quso.ai/pricing (logged out)"
-   },
-   "measured_run_2026_11_30": {
-    "what": "Fresh free account created via Google (phappyj@gmail.com) on 2026-11-30 22:38-22:41 KST to run a real clip test on the 11:42 interview (YouTube G5CAAY-unN4).",
-    "result": "The account landed on 'Pay as you go · 0 credits'. Uploading a 48.5 s MP4 ('1 min · needs ~1 credits') was refused: 'This video is longer than your plan covers — You have 0 credits left. This video: ~1'. 'Buy credits' opened KRW one-time packs (from ₩3,290) and 'Not now' was pressed. No paid step was taken and no credit pack was bought.",
-    "why_it_matters": "The $0 / 75-credit free card is the US/global one. A signup from this KR session got no free credits at all, matching the earlier note that KR visitors are served credit packs. A viewer outside the US may therefore land on a pay-as-you-go account with 0 credits and no way to try it free.",
-    "screen": "downloads/quso-0credits-2026-11-30.png"
-   },
-   "material_2026_11_30": "All product pixels are quso.ai's own published output captured 2026-11-30 22:39-22:40 KST: hero demo card (52:47 podcast → 6 platform clips, SCORE 99/97/98/94/97/98, burned-in captions 'I COULD' / 'NOT STOP' / 'LAUGHING') and the Claude/ChatGPT card (Found 13 clips in 'How to Measure the Health of Your Business' 29:51 → 99 34s, 98 59s, 95 34s, 91 46s). No first-person run claim is made in the video or on the hub."
-  },
-  {
-   "id": "decktopus",
-   "name": "Decktopus",
-   "url": "https://www.decktopus.com?via=heejae",
-   "what": "Generates a full slide deck from a prompt",
-   "commission": "50% of the first 3 payments within the first 12 months",
-   "cookie_days": 60,
-   "payout": "PayPal, payout email phappyj@gmail.com; verification form after first commission",
-   "dashboard": "https://affiliate.decktopus.com",
-   "status": "active — link issued; live pages re-read 2026-11-29 08:34-08:40 KST with a real Korean generation run (new free account via Google phappyj@gmail.com, no card). KR hub tip-013 (2026-11-29 08:30) is its first Korean placement.",
-   "placed_on": [
-    "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — same 2026-11-30 article, Decktopus priced and linked (BF26) in a comparison against Gamma: https://dev.to/workcheatkeyai/decktopus-vs-gamma-one-monday-status-deck-and-only-one-tool-let-me-download-it-1jc6 · https://medium.com/@workcheatkeyai/decktopus-vs-gamma-one-monday-status-deck-and-only-one-tool-let-me-download-it-4dfd3d04effc",
-    "KR hub tips card #13 + tips/tip-013.html — tip-013 Korean short (2026-11-29 08:30, https://youtube.com/shorts/i87PFwufFx8), data-loc tips",
-    "en/index.html (Hero Pick, 2026-11-26 07:30 global short — replaced quso.ai)",
-    "en/index.html (section 03 'Try today's pick, free' card, 2026-11-26 07:30)",
-    "en/tools/decktopus.html — tool test page, affiliate CTA data-loc=en_tool_page (prices re-checked 2026-11-26)",
-    "en/index.html (verified stack #3 'Slides' — 2026-11-23 22:30 → left the stack 2026-11-26 07:30 when it took the hero; Originality.ai took stack #3)",
-    "en/index.html (hero pick, 2026-11-23 11:30 global short)",
-    "en/index.html (verified stack #3, 2026-11-20 11:30 -> hero again 2026-11-23)",
-    "en/index.html (collapsed 'View all tested tools' list, 2026-11-23 17:00, after Pictory took the hero)",
-    "en/index.html (collapsed 'View all tested tools' list — badge 'Today 07:30 pick · 3 slides free', 2026-11-26 22:30, after Speak AI took the hero)"
-   ],
-   "pricing_checked": "2026-11-30 14:07-14:12 KST — decktopus.com/pricing (Pro + Business tabs) read live in the browser: Pro annual $9.99/mo ($119.88/yr, list $24.99), 3-month $19.99/mo ($59.97), monthly $24.99, 750 credits/mo (~150 slides); Business $19.99/seat/mo annual ($239.88/seat/yr), $39.99/seat/mo 3-month ($119.97), $44.99/seat/mo monthly, 1,000 credits/seat/mo. BF banner on every page: 66% off annual, code BF26, ends 11 Dec 2026; the in-app upgrade modal said 'BF26 applied automatically'. The same modal showed a localized KRW price series (₩52.70/mo annual, ₩310/mo 3-month, ₩389/mo monthly) that does not correspond to the USD page — not quoted anywhere, and the checkout total was not verified (no purchase). Pricing page FAQ adds Loop (rehearsal, 4 sequential AI agents, Pro and above), Brand Kit from a website URL, MCP server and ChatGPT app.",
-   "free_plan": "No free plan. FAQ: 'Decktopus AI doesn't offer a free plan, but new users get free credits at signup to create a 3 slide presentation'. Each slide costs 5 credits after the signup allowance; credits can be topped up without a subscription.",
-   "paid_plans": {
-    "pro_yearly": "$9.99/mo billed yearly = $119.88/year (card strikes $24.99/mo, 'Save $180/yr') — 750 AI credits/month (~150 slides), 1080p, PPT/PDF/PNG export",
-    "pro_3month": "$19.99/mo billed $59.97 for 3 months",
-    "pro_monthly": "$24.99/mo",
-    "business_yearly": "$19.99/seat/mo billed yearly = $239.88/seat/year — 1,000 AI credits/seat/month",
-    "business_3month": "$39.99/seat/mo",
-    "business_monthly": "$44.99/seat/mo",
-    "enterprise": "Let's Talk",
-    "black_friday": "Banner on every page: 66% off annual plans, code BF26 at checkout, ends 11 Dec 2026. The Pro card itself shows $9.99/mo yearly vs $24.99 monthly, so the checkout price with BF26 should be checked at payment — do not quote a combined number."
-   },
-   "honest_limit": "no free plan at all: signup credits cover a 3-slide deck only, and every further slide (including regenerations) costs 5 credits; the signup allowance is one-time, not a monthly free tier",
-   "note": "Output is a starting draft — outline and structure carry the value, the layout still needs a human pass before a client sees it. Their site marks the deck images used in the 07:30 short as 'AI Generated' and counted 2,267 decks generated that morning.",
-   "video": "downloads/cheatkey-global-short-2026-11-26-0730-decktopus.mp4 — https://youtube.com/shorts/qmnR-7moLLQ + https://www.tiktok.com/@workcheatkeyai/video/7712245380297067797 (2026-11-26 07:30, 13.09s)",
-   "measured_run_2026_11_29": "Prompt in Korean ('월요일 아침 주간 업무 보고를 10분 만에 끝내는 방법 - 팀장님 보고용 6장 구성…'), Language: 한국어, Slides: Auto → 15-slide Korean outline in ~1 min, deck preview + editor at ~2.5 min. Only slides 1-3 unlocked; 4-15 showed 'Upgrade to unlock' and PDF/PPT/PNG download opened the upgrade modal. Generated copy was natural Korean (cover '주간 보고는 핵심이 전부다', 6-step plan slide, 1건/정상/3가지/2건 summary). Slide count is not controllable while Slides=Auto.",
-   "video_kr": "downloads/cheatkey-tip-reel-2026-11-29-0830.mp4 (08:30 KR short, 10.1s, BGM only) — https://youtube.com/shorts/i87PFwufFx8 · KR TikTok cut downloads/cheatkey-tiktok-2026-11-29-0830.mp4 (8.2s) — https://www.tiktok.com/@cheatkeywork/video/7713376996436331796",
-   "posts": {
-    "naver": "https://blog.naver.com/yecheukpan/224496631057 (category 직장인 치트키, 2026-11-29 09:16, 태그 4개)",
-    "tistory": "https://cheatkeywork.tistory.com/5 (category AI 업무 자동화, 2026-11-29 09:22, 공개, 태그 5개)"
-   },
-   "measured_run_2026_11_30": "English prompt, same 124 characters as the Gamma run: 'Monday morning status update for my manager: what we shipped last week, what slipped, and the two decisions I need from you.' Slides=Auto, saved style reused. 14:08 KST: a 6-slide outline appeared in ~30 s (Weekly Status Update / Executive Summary / What We Shipped / What Slipped / Risks and Watchouts / Two Decisions Needed), with literal ** around the first title. Pressing 'Generate Presentation' opened the upgrade modal ('Upgrade to keep creating — 3x more AI decks, unlimited carousels, longer Loop sessions'): the account credit balance read 0, so no deck was generated. The 29 Nov signup allowance had been spent on the 15-slide Korean deck (slides 1-3 unlocked, 4-15 locked, download blocked). Screens: downloads/decktopus-paywall-2026-11-30.png",
-   "free_plan_today": "No free plan. The one-time signup allowance is what stands in for a trial; at 5 credits a slide (750 credits ~ 150 slides) it covered one 15-slide deck with only 3 slides unlocked, and the next deck was refused at Generate with a 0 balance."
-  },
-  {
-   "id": "submagic",
-   "name": "Submagic",
-   "url": "https://submagic.co/?via=heejae-e35f5b",
-   "alt_urls": [
-    "https://www.submagic.co/auto-subtitle-generator?via=heejae-e35f5b"
-   ],
-   "what": "AI editor for short-form video: captions, cuts, zooms",
-   "commission": "30% recurring lifetime + 10% second-tier",
-   "cookie_days": 30,
-   "payout": "$50 minimum, PayPal (FAQ says the 7th, dashboard says the 15th — confirm); dashboard currency shown as EUR",
-   "dashboard": "https://affiliate.submagic.co/home",
-   "status": "active — en hub Hero Pick 2026-11-28 07:30 → demoted to the collapsed \"View all tested tools\" list 2026-11-28 22:30 when Revid took the hero",
-   "placed_on": [
-    "en/index.html (collapsed 'View all tested tools' list, 2026-11-28 22:30, after Revid took the hero)",
-    "en/index.html (Hero Pick — 2026-11-28 07:30 global short, data-loc=hero_pick)",
-    "en/index.html (section 03 'Try today's pick, free' — data-loc=hero_card)",
-    "en/tools/submagic.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
-    "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'Klap vs Submagic' article (2026-11-29): https://dev.to/workcheatkeyai/klap-vs-submagic-the-same-11-minute-interview-6-clips-vs-22-1co · https://medium.com/@workcheatkeyai/klap-vs-submagic-the-same-11-minute-interview-6-clips-vs-22-edf7bc6a7262"
-   ],
-   "free_plan": {
-    "plan": "Free plan — 15 credits a month",
-    "limits": "15 credits/month = about 5 video uploads with captions (a captioned upload costs 3 credits; extras such as auto zooms or clean audio cost more, so fewer videos). Credits reset monthly; unused credits do not roll over. No credit card needed. Exports on the free plan carry a Submagic watermark.",
-    "card_required": "no — pricing page 'No credit card required' and signup 'Free trial. No credit card required'",
-    "faq_quote": "Help centre (updated 15/11/2026): 'Yes. Submagic has a free plan that gives you 15 credits a month, enough for 5 video uploads with captions. No credit card is needed to start. Videos exported on the free plan carry a Submagic watermark.'",
-    "checked_on": "2026-11-28 07:44 KST on submagic.co/pricing and care.submagic.co/en/article/does-submagic-have-a-free-trial-7opyg3/ (help centre updated 15/11/2026)"
-   },
-   "paid_plans": {
-    "starter": "USD 19/month, or $12/month billed yearly ($144 a year, save $84) — 45 credits/month: 15 captioned videos, 2 videos edited by Iris, 5 long videos clipped; 2-minute video duration; export 1080p & 30 FPS; no watermark; free b-rolls & audio; text-based trimming",
-    "pro": "USD 39/month, or $23/month billed yearly ($276 a year) — 120 credits: 40 captioned videos, 6 Iris edits, 15 long videos clipped; 5-minute duration; 2K export; AI remove bad takes & silences, clean audio, publish & analytics, Storyblocks b-rolls, brand kit",
-    "business": "USD 69/month, or $41/month billed yearly ($492 a year) — 300 credits: 100 captioned videos, 15 Iris edits, 37 long videos clipped; 30-minute duration; 4K 60fps; API 100 min/mo; 3 social accounts per platform",
-    "annual_note": "Pricing page opens on the Yearly toggle (cards show $12 / $23 / $41 a month, billed $144 / $276 / $492 a year); the Monthly toggle shows $19 / $39 / $69 a month. Custom plan on request.",
-    "checked_on": "2026-11-28 07:44 KST on submagic.co/pricing — Monthly toggle: Starter $19, Pro $39, Business $69; the Yearly tab was running a Black Friday −35/−50/−60% ($12/$19/$27) that is NOT used in any copy because it is time-limited"
-   },
-   "honest_limit": "The free plan's exports carry a Submagic watermark (removing it needs a paid plan), and 15 credits is only about 5 captioned videos a month — extras like auto zooms eat credits faster. Starter ($19/mo, $12/mo billed yearly) then caps each video at 2 minutes, so longer source clips need Pro.",
-   "claims_seen": [
-    "Homepage: 'Turn your raw videos into viral shorts' — 'Drop your files. AI agents edit them in proven viral styles and publish them for you. No editing skills needed.'",
-    "Homepage feature tour: '123+ languages', '99% accuracy', '30+ caption styles'",
-    "Homepage footer claims list: '10× faster editing speed', '+40% average views increase', '80% reduction in editing cost'",
-    "Homepage: 'Loved by 4M+ creators'; Trustpilot 4.5 (864 reviews) in the embedded widget",
-    "Magic Clips tab: one long video with 3 markers -> 3 vertical shorts"
-   ],
-   "video": "downloads/cheatkey-global-short-2026-11-28-0730-submagic.mp4 (07:30 global short, 13.35s, youtube.com/shorts/DDgf4iOvgfA · tiktok.com/@workcheatkeyai/video/7712618741640547605)",
-   "pricing_checked": "2026-11-29 17:03 KST — submagic.co/pricing, Monthly toggle: Starter $19/mo (45 credits, 15 captioned videos, 5 Magic Clips long videos, 2-min videos, 1080p), Pro $39 (120 credits, 15 long videos, 5-min), Business $69 (300 credits, 37 long videos, 30-min); Yearly toggle was running Black Friday (-60%, $12/$19/$27) that is NOT used in any copy",
-   "rules_note": "submagic.co/affiliate FAQ: paid ads on the affiliate link are prohibited and unpaid commissions follow a breach. No coupon-promotion ban stated, but the Black Friday discount was left out of all copy anyway.",
-   "measured_run_2026_11_29": {
-    "test": "Same 11:42 interview (Blender Foundation 'Interview: Ton Roosendaal introducing Project Gooseberry', CC BY 3.0) pasted as a YouTube link into Magic Clips on a new no-card account, 2026-11-29 17:00-17:10 KST. Speech language switched by hand from Korean (account locale default) to English; clip length Auto, caption theme Leon, face tracking on.",
-    "result": "22 clips, 0:45-0:58 each, all auto-framed; virality percentages 92% down to 89% (a 3-point band across all 22); auto titles ('NOT DISNEY BUT AMBITIOUS'), auto-added emoji in captions; editor reports 'Captions accuracy: 96.7%'; approve/reject/export/publish workflow.",
-    "limit_found": "Export is blocked on the trial: 'Your video is ready. Choose a plan to export it.' The help centre still describes a 15-credit free plan with a watermark on exports; the new account got a trial that cannot export at all.",
-    "credits": "Generate Clips button quoted 8 credits for this run (balance still showed 15 after generation)",
-    "timing": "Quoted ETA 13 minutes; clips were ready in about 10",
-    "clips_start": "Most clips open mid-sentence ('So you have…', 'Because that's the…')",
-    "source_footage": "https://www.youtube.com/watch?v=G5CAAY-unN4"
-   }
-  },
-  {
-   "id": "pixa",
-   "name": "Pixa",
-   "url": "https://getpixa.link/park-hee-jae",
-   "what": "AI creative agent for images, video edits and 3D scenes (linked from the Pixelcut affiliate page)",
-   "commission": "30% per sale for 1 year",
-   "payout": "Via Dub: local bank account or USDC; payout method not connected yet",
-   "dashboard": "https://partners.dub.co/programs/pixa",
-   "status": "link issued (program active)",
-   "caveat": "Link destination is pixa.com, not pixelcut.ai — confirm the brand relationship before promoting as Pixelcut",
-   "placed_on": [
-    "en/index.html (collapsed 'View all tested tools' list, 2026-11-19)"
-   ]
-  },
-  {
-   "id": "fliki",
-   "name": "Fliki",
-   "url": "https://fliki.ai?via=heejae",
-   "what": "Text, script, blog post or PPT to a finished video: AI script split into scenes, stock/AI visuals, 2,000+ AI voices in 80+ languages, burned-in captions",
-   "commission": "30% on all payments, for the life of the subscription",
-   "cookie_days": 30,
-   "payout": "$50 minimum, Wise on the 1st (payout email phappyj@gmail.com registered); PayPal on request above $50",
-   "dashboard": "https://affiliates.fliki.ai",
-   "partner_since": "2026-11-18",
-   "status": "active — en hub Hero Pick 2026-11-27 22:30 → demoted to the collapsed \"View all tested tools\" list 2026-11-28 07:30 (Submagic took the hero)",
-   "rules": "No ads or promo/discount sites",
-   "placed_on_2026_11_27": "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'Same Script, Two AI Video Tools: Fliki Exported While Pictory Was Still Rendering' (2026-11-27, free-plan test + Standard pricing; Fliki's BF code deliberately NOT used): https://dev.to/workcheatkeyai/same-script-two-ai-video-tools-fliki-exported-while-pictory-was-still-rendering-4c4f · https://medium.com/@workcheatkeyai/same-script-two-ai-video-tools-fliki-exported-while-pictory-was-still-rendering-bf90a01ef033",
-   "test_2026_11_27": "Free plan, 792-char English script -> 11 scenes, 48.5 s, 'Jonah' multilingual English voice, auto headlines + burned-in subtitles; export 720p 1280x720 MP4 5.9 MB (downloads/uk-four-day-workweek-trial-results-revenue-stable-quit-rates-halved.mp4), watermark on free. Default voice was 'auto voice · Korean' from the KR account locale; longest sentence was split mid-clause across scenes 6-7. New free account created 2026-11-27 via Google phappyj@gmail.com (no card).",
-   "pricing_checked_2026_11_27": "2026-11-27 14:12-14:14 KST on fliki.ai/pricing + the in-app plan picker: Free $0 3 credits/mo, 300 voices, 80+ languages, 720p, watermark, no card; Standard $28/user/mo (1,000 voices incl. 500 ultra-realistic, 1080p, videos to 15 min, no watermark, commercial rights); Premium $88/user/mo (600 credits, 2,000+ voices, 40-min videos, AI video clips, API); yearly billing halves the monthly rate and the in-app picker quoted Standard $14/mo = $168 first year then $336/yr; FAQ says 5 minutes of free audio/video per month while the calculator prices stock video at 0.5 credits/min",
-   "placed_on": [
-    "en/index.html (collapsed 'View all tested tools' list — badge \"Yesterday's pick · 3 free credits\", 2026-11-28 07:30)",
-    "en/index.html (section 03 'Try today's pick, free' card, 2026-11-27 22:30)",
-    "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 2026-11-27 article 'I Ran Fliki and Pictory on the Same 700-Word Script'"
-   ],
-   "free_plan": {
-    "plan": "Free forever, $0, no credit card required",
-    "limits": "3 credits per month (credits are charged per minute of audio generated or video exported, so about 3 minutes of finished video), 300 voices across 80+ languages, 720p export with Fliki watermark, export length 5 minutes, 100 scenes, workflows marked 'Limited', email-only support",
-    "faq_note": "The pricing FAQ still answers 'You can generate 5 minutes of free audio and video content per month', which does not match the 3-credit plan card; copy quotes the card (3 credits) and the credit rule (per minute).",
-    "checked_on": "2026-11-27 22:41 KST on fliki.ai/pricing (plan card + compare table + FAQ)"
-   },
-   "paid_plans": {
-    "standard": "USD 28/user/month billed monthly — 180 credits, 1,000 voices (500 ultra-realistic), 1080p, videos up to 15 minutes, 1 voice clone, 1 brand kit, 50 publications/month, 1 series, no watermark, commercial rights",
-    "premium": "USD 88/user/month — 600 credits, 2,000+ voices (1,000+ ultra-realistic), 40-minute videos, AI video clips, photo avatars, 3 voice clones, 3 brand kits, API access",
-    "enterprise": "custom pricing, billed yearly, dedicated account manager",
-    "yearly_note": "The yearly toggle advertises 50% off Standard & Premium and a Black Friday bar ('code FLIKIBFCM50, applied at checkout') was on the page on 2026-11-27 — deliberately NOT used in the video, the hub or the caption, per Fliki's no-discount-promotion affiliate rule.",
-    "checked_on": "2026-11-27 22:41 KST on fliki.ai/pricing"
-   },
-   "pricing_checked": "2026-11-27 22:41-22:43 KST on fliki.ai/pricing (Monthly toggle: plan cards + compare table + pricing FAQ) and fliki.ai home",
-   "honest_limit": "Free is 3 credits a month, which is about 3 minutes of finished video, exported at 720p with a Fliki watermark and capped at 5 minutes; credits are re-charged whenever you edit the text and re-generate, so a first pass you rewrite twice can eat the month. Said on camera in the 2026-11-27 22:30 short ('free = 3 credits a month, 720p, and their watermark on it').",
-   "real_assets": {
-    "demo": "assets/demo_6.0.png — their own script->video demo card (cdn 10bb0ee2-de29-4b76-a68e-7dcf8250bd5b/play_720p.mp4, 720x720), script panel left, rendered video right",
-    "shorts": "assets/short1.jpg 'ROME'S STRANGEST EMPEROR', assets/short2.jpg 'YOU'VE NEVER SEEN THIS', assets/short3.jpg 'OUTFIT OF THE DAY · Episode 10' — the vertical outputs in their TikTok & Shorts showcase",
-    "captured": "2026-11-27 22:38-22:43 KST on fliki.ai"
-   },
-   "video": "downloads/cheatkey-global-short-2026-11-27-2230-fliki.mp4 (22:30 global short, 13.44s, new Before/After format)",
-   "bundle": {}
-  },
-  {
-   "id": "rytr",
-   "name": "Rytr",
-   "url": "https://rytr.me?via=heejae",
-   "what": "AI writing assistant + relationship memory: emails, replies, posts, short copy (Create), plus Gmail/Slack follow-up drafts (Engage)",
-   "commission": "30% of direct conversions",
-   "payout": "$100 minimum; payments become due at T+30 and are attempted on the first business day of the following month",
-   "dashboard": "https://affiliates.rytr.me",
-   "partner_since": "2026-11-19",
-   "status": "active — email confirmed 2026-11-19; en hub Hero Pick 2026-11-22 07:30, moved to collapsed list 2026-11-22 11:30",
-   "rules": "No self-referrals; no Google/other platform ads that break their policy",
-   "placed_on": [
-    "KR hub tips card #12 + tips/tip-012.html — tip-012 Korean short (2026-11-28 08:30, https://youtube.com/shorts/s4jfrejG37E), data-loc tips",
-    "en/index.html (collapsed 'View all tested tools' list — demoted from hero 2026-11-22 11:30 when Originality.ai took the hero; kept with 'Yesterday's pick' badge)",
-    "en/index.html (hero pick, 2026-11-22 07:30 global short — replaced Fliki; Fliki kept in collapsed list)",
-    "en/index.html (collapsed 'View all tested tools' list, 2026-11-19)"
-   ],
-   "free_plan": {
-    "plan": "Free forever",
-    "limits": "10,000 characters per month; 1 connected source; 25 active relationships; 25 Engage actions/month; 3 person research runs; daily briefing; 40+ writing use cases; 30+ languages",
-    "checked_on": "2026-11-22 07:32 KST on rytr.me (pricing section) and rytr.me/pricing (plan cards)"
-   },
-   "paid_plans": {
-    "lite": "USD 9/month — unlimited characters per month, everything in Free; yearly billing $7.50/mo",
-    "personal": "USD 19/month — everything in Lite, 2 connected sources, 250 active relationships, 250 Engage actions/month, 10 person research runs; yearly $15/mo",
-    "pro": "USD 49/month — everything in Personal, all connected sources, 1,000 active relationships, 2,000 Engage actions/month, 50 research runs, morning+evening briefings, custom use cases; yearly $39/mo",
-    "yearly_note": "Yearly billing is advertised as 'Save 20%'; the yearly toggle showed $7.50 / $15 / $39 per month, billed annually",
-    "checked_on": "2026-11-22 07:32 KST on rytr.me/pricing (Monthly and Yearly toggles both read)"
-   },
-   "positioning": "Pivoted from a pure writing tool: the site now leads with an AI relationship manager (Engage) and keeps Create (writing) — the video and hub copy point at the writing side plus the Gmail extension.",
-   "pricing_checked": "2026-11-28 08:37-08:41 KST — rytr.me home, /pricing, /use-cases/reply-response-generator read live: Free $0 (10,000 characters/mo, 1 connected source, 25 active relationships, 25 Engage actions/mo, 3 person-research runs, 40+ writing use cases, 30+ languages), Lite $9/mo (unlimited characters, 20% off yearly toggle), Personal $19, Pro $49. Help centre (updated 2025-08-28) says freemium users pick one language and can change it once a month.",
-   "honest_limit": "Free is 10,000 characters a month and one language (changeable once a month); UI is English-first and Korean drafts need a human pass; no auto-send. Product repositioned in Nov 2026 to an AI relationship manager (Engage) with Create for writing.",
-   "video": "KR @cheatkeywork tip-012 short https://youtube.com/shorts/s4jfrejG37E (2026-11-28 08:30, 10.70s, downloads/cheatkey-tip-reel-2026-11-28-0830.mp4) · KR TikTok https://www.tiktok.com/@cheatkeywork/video/7713003872083545364"
-  },
-  {
-   "id": "originality",
-   "name": "Originality.ai",
-   "url": "https://originality.ai/?via=heejae",
-   "what": "AI-content detector and plagiarism checker for anything you publish or receive",
-   "commission": "25% recurring commission on every referral for 12 months",
-   "cookie_days": 90,
-   "payout": "PayPal, monthly once the balance passes the program minimum; payout email phappyj@gmail.com registered",
-   "dashboard": "https://originality-ai-1.getrewardful.com",
-   "platform": "Rewardful (instant approval)",
-   "partner_since": "2026-11-19",
-   "status": "active — link issued; live scan run 2026-11-22 11:36 KST; moved from en hub Hero to collapsed list 2026-11-22 17:00",
-   "placed_on": [
-    "en/tools/originality-ai.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
-    "kr/index.html (phappyj.github.io/cheatkey) — tip-008 card, 2026-11-24 08:30",
-    "en/index.html (collapsed 'View all tested tools' list — badge 'Yesterday's pick · 98% AI found'; demoted from hero 2026-11-22 17:00 when Lunacal took the hero)",
-    "en/index.html (hero pick, 2026-11-22 11:30 global short — replaced Rytr; Rytr kept in collapsed list)",
-    "en/index.html (collapsed 'View all tested tools' list, 2026-11-19)"
-   ],
-   "free_plan": {
-    "plan": "Free — one-time allowance, not a monthly refill",
-    "limits": "100 credits, once (10,000 words total); 1 credit = 100 words. Plagiarism checking and longer documents consume credits, so a single long scan can use several.",
-    "observed_scan": "2026-11-22 11:36 KST: a 159-word sample cost 2 credits (98/100 left), returned 98% Likely AI / 2% Likely Original, AI score shown per sentence (detector version 5.0).",
-    "checked_on": "2026-11-22 11:37 KST on originality.ai/pricing (plan cards) and app.originality.ai (credit balance)"
-   },
-   "paid_plans": {
-    "pro": "USD 14.95/month — 200,000 words/month",
-    "enterprise": "USD 179/month — custom volume, team seats, API",
-    "yearly_note": "Pricing page also offers annual billing; only the monthly figures were read today and are the ones used in copy.",
-    "checked_on": "2026-11-22 11:37 KST on originality.ai/pricing (monthly toggle)"
-   },
-   "honest_limit": "Originality's own score guide: \"As AI detectors can make mistakes, the score should be considered as a signal for review, not proof of authorship or misconduct.\" — quoted in the hub copy and the 11:30 short.",
-   "video_kr": "downloads/cheatkey-tip-reel-2026-11-24-0830.mp4 (08:30 KR short, 13.47s, https://youtube.com/shorts/w3N7-43ChYY)",
-   "korean_scan_2026_11_24": {
-    "ai_text": "104 Korean words, formal report style -> 97% Likely AI (2 credits)",
-    "memo_rewrite": "120 Korean words, same content as a work memo -> 95% Likely Original / 5% Likely AI (2 credits)",
-    "first_rewrite_try": "100 words, half-formal rewrite -> 86% Likely AI (1 credit) - the formal register, not the topic, is what the 5.0 model flags",
-    "credits_after": "93 / 100 free credits left",
-    "checked_on": "2026-11-24 08:37-08:42 KST on app.originality.ai (Free plan, AI Score only)"
-   },
-   "pricing_checked": "2026-11-24 08:36 KST — originality.ai/pricing (annual toggle default): Free card '10K words (100 credits one time)', Pro $14.95/mo monthly ($12.95/mo yearly, save $24) 200k words, Enterprise $179/mo ($136.58 yearly). The same page's compare table lists Free '60 credits (3 scans/day)' renewing daily — the two labels disagree, so copy says 'plan card 기준'."
-  },
-  {
-   "id": "speakai",
-   "name": "Speak AI",
-   "url": "https://speakai.co/?via=heejae",
-   "what": "Records, transcribes and summarises meetings in 100+ languages, with AI chat over the transcript",
-   "commission": "25% of every payment for the first 12 months",
-   "cookie_days": 90,
-   "payout": "PayPal monthly at month end once $50 CAD is reached; a commission becomes payable 31 days after it is earned",
-   "dashboard": "https://speak-ai-inc.getrewardful.com",
-   "platform": "Rewardful (instant approval)",
-   "partner_since": "2026-11-19",
-   "status": "active — link issued; en hub Hero Pick 2026-12-02 22:30 global short (first-person 12-min run, dark sound-studio format); was in the collapsed tested-tools list from 2026-12-02 07:30 (after Taja took the hero 12-01) until it took the hero itself",
-   "rules": "No brand-term bidding, no self-referral, no coupon sites without written agreement",
-   "placed_on": [
-    "en/index.html (Hero Pick — 2026-12-02 22:30 global short, data-loc=hero_pick: 'Hero pick · 12 min in, 1,731 words out' / 'Speak AI · 12-min audio → speaker-split transcript')",
-    "en/index.html (section 03 'Try today's pick, free' — data-loc=hero_card, 2026-12-02 22:30)",
-    "en/index.html (Hero Pick, 2026-11-26 22:30 global short — replaced Decktopus; moved out of verified stack #2, LoopCV took that slot)",
-    "en/index.html (section 03 'Try today's pick, free' card, 2026-11-26 22:30)",
-    "en/tools/speak-ai.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
-    "en/index.html (verified stack #2, 2026-11-19 → moved to hero 2026-11-21)",
-    "en/index.html (verified stack #2 — meetings, 2026-11-21 11:30, after quso.ai took the hero)"
-   ],
-   "note": "Verified stack #2 (meetings) from 2026-11-21 11:30. Hero 2026-11-21 07:30 → moved down 2026-11-21 11:30. Granola's Dub application was declined on 2026-11-20.",
-   "pricing_checked": "2026-11-26 22:33-22:36 KST on speakai.co (home hero + unified capture) and speakai.co/pricing (last updated 25 Nov 2026): 7-day trial · no credit card required · cancel anytime; PAYG $0/mo + credits (1 credit = US$1, card needed after the trial, top up from 10 credits); Pro $20/user/mo billed annually ($240/user/yr, annual saves $60/user/yr) with 25 credits ≈ 25 hours standard transcription and 10GB",
-   "credit_rates": {
-    "meeting_transcription": "4 credits/hr (= US$4 per meeting hour)",
-    "standard_transcription": "2 credits/hr",
-    "premium_languages": "3 credits/hr",
-    "translation": "12 credits/100K characters",
-    "ai_chat": "from about 0.08 credits/chat"
-   },
-   "free_plan": {
-    "plan": "7-day free trial, no credit card required (pricing FAQ: 'No card is required to sign up. Every new account starts with a free 7-day trial.')",
-    "limits": "After 7 days: PAYG needs a card and a top-up (from 10 credits, 1 credit = US$1) or a Pro plan. Credit rates: 2/hr standard transcription, 3/hr premium languages, 4/hr meeting transcription, 12/100K characters translation.",
-    "checked_on": "2026-11-26 22:34 KST on speakai.co/pricing"
-   },
-   "paid_plans": {
-    "payg": "$0/mo base — credits at US$1 each; meeting transcription 4 credits per hour",
-    "pro": "$20/user/mo billed annually ($240/user/yr, 'annual saves $60/user/yr'; monthly toggle not read) — up to 5 users, 25 credits/user/mo ≈ 25 hours standard transcription, 10GB storage, unlimited retention, shared team library, automations, priority email support",
-    "enterprise": "custom builds / white-label, demo-led"
-   },
-   "honest_limit": "The free part is a 7-day trial, not a free tier: after it you add a card, and on pay-as-you-go an hour of meeting transcription costs 4 credits (about US$4). Pro ($20/user/mo annual) includes 25 credits a seat, so heavy meeting weeks burn through it. Call scoring against your own scorecard starts with a demo rather than a self-serve plan.",
-   "claims_seen": [
-    "95%+ transcription accuracy · 100+ supported languages (home stat strip)",
-    "4.9 on G2 · 300,000+ individuals and teams · since 2018",
-    "Meeting Assistant: 'Auto-joins Zoom, Microsoft Teams, Google Meet, and Webex.'",
-    "Every plan includes: Meeting Assistant (transcribes in real time, generates summaries with action items, searchable archive), multi-model AI chat, NLP analytics, speaker identification",
-    "Case-study numbers on their site: 33,000+ calls transcribed, 20,000+ recordings processed, healthcare firm '8 hours to 0.3'"
-   ],
-   "video": "downloads/cheatkey-global-short-2026-12-02-2230-speakai.mp4 (22:30 global short, 13.84s, 6 cuts, Before/After, dark sound-studio) — YouTube https://youtube.com/shorts/96SRy0sGaqA · TikTok https://www.tiktok.com/@workcheatkeyai/video/771404059040253649",
-   "measured_run_2026_12_02": {
-    "test": "New trial account created 2026-12-02 14:08-14:12 KST via Google (phappyj@gmail.com, no card; survey: work / meetings / internal / English US / calendar skipped). Uploaded downloads/interview-slice-2026-12-02.mp3 — a 12:00 mono 16 kHz slice (10:00-22:00) of Nature's Past episode 73 (archive.org/details/naturespast73, CC BY-NC-ND 4.0).",
-    "quote": "Upload screen: 12:00 audio, 'standard', cost 0.20 credits ($0.20), 'you pay Free' (trial). Workspace read 0.8 credits after the run — i.e. about 1 credit per hour of standard transcription, half the 2 credits/hour the pricing page's credit table lists.",
-    "timing": "Transcript ready ~2 min after upload; 3 speakers found (Speaker 0/1/2), 1,731 words, 21 timed blocks, speaker talk times 4m19s (169 WPM) / 54s (199 WPM) / 6m01s (137 WPM), 54% talk / 46% listen.",
-    "confidence": "'1 of 69 sentences below 75%' — the single 72% sentence was 'That was... This this has been pretty depressing work.'",
-    "accuracy_notes": "Andrew Nikiforuk -> 'Andrew Nicarfor'; James C. Scott -> 'James Cut'; Stéphane Castonguay -> 'Stephane'; 'spatial practices' -> 'special practices'; 'turn ideas into policies' -> 'turn IDs into policies'; 'written from' -> 'returned from'; 'provincial settings' -> 'province show settings'. 'for Angela' correct. Numbers spelled out ('two thousand five to twenty fifteen'). .txt export joins sentences without a space ('oil sands.So my doctoral').",
-    "limits_seen": "Renaming a speaker is gated ('Upgrade to rename speakers'); Insights panel only gives five statistic lines (12:00 of conversation / 1,731 words / 1 of 69 sentences lower confidence / 'This recording covers a range of topics' / 'A 3-person conversation'), no summary paragraph. Export offers Original, Word, PDF, Text, SRT, VTT, CSV, JSON on the trial.",
-    "files": "downloads/interview-slice-2026-12-02.mp3 (input), downloads/interview-slice-2026-12-02.txt (Speak AI export)"
-   },
-   "pricing_checked_2026_12_02": "2026-12-02 14:06 KST, speakai.co/pricing (last updated 25 Nov 2026): PAYG $0 + credits at $1 each (top up from 10); Pro $20/user/mo billed annually ($240/user/yr, 20% off), 25 credits/user/mo described as 'about 25 hours of standard transcription' — at the page's own 2 credits/hour rate that is 12.5 h (6 h 15 m for meeting transcription at 4/hr). Credit table: 2/hr standard, 3/hr premium languages, 4/hr meeting transcription, 12 per 100K characters translation, AI chat from ~0.08/chat. 7-day trial, no card. MCP server, API/CLI, Zapier listed.",
-   "placed_on_2026_12_02": "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'Same 12-Minute Recording, Three AI Note-Takers: What Otter, Fireflies and Speak AI Really Cost' (2026-12-02): https://dev.to/workcheatkeyai/same-12-minute-recording-three-ai-note-takers-what-otter-fireflies-and-speak-ai-really-cost-2f5n · https://medium.com/@workcheatkeyai/same-12-minute-recording-three-ai-note-takers-what-otter-fireflies-and-speak-ai-really-cost-597d6bf67970",
-   "material_2026_12_02": "All product pixels are OUR OWN Speak AI screens, captured 2026-12-02 22:35-22:38 KST on the trial account created 14:08 that day: transcript of interview-slice-2026-12-02 (12:00, English US, S0 chips, 00:00/01:08/02:05), Speakers panel (S0 4m19s / S1 54s / S2 6m1s, talk-to-listen 54%/46%, 'Rename speakers to identify who said what. [Upgrade]'), transcription-confidence popover ('1 of 69 sentences'), speakai.co/pricing PAYG card, and the real waveform of the 12:00 MP3 we uploaded. The video's name exhibit quotes the two real misses ('Andrew Nicarfor', 'James Cut')."
-  },
-  {
-   "id": "taja",
-   "name": "Taja AI",
-   "url": "https://www.taja.ai/?via=heejae",
-   "what": "Turns one long video into shorts, clips, blogs, titles, tags and thumbnails",
-   "commission": "50% commission on all payments",
-   "payout": "PayPal, payout email phappyj@gmail.com registered; minimum and cadence not published on the program page",
-   "dashboard": "https://taja-ai.getrewardful.com",
-   "platform": "Rewardful (instant approval)",
-   "partner_since": "2026-11-19",
-   "status": "active — link issued; en hub Hero Pick 2026-12-01 07:30 → returned to the collapsed 'View all tested tools' list 2026-12-02 22:30 when Speak AI took the hero",
-   "placed_on": [
-    "en/index.html (collapsed 'View all tested tools' list — badge 'Dec 1 pick · 7 shorts', 2026-12-02 22:30, after Speak AI took the hero)",
-    "en/index.html (Hero Pick — 2026-12-01 07:30 global short, data-loc=hero_pick: 'Hero pick · 1 video in, 7 shorts out' / 'Taja AI · one upload → 7 shorts + titles')",
-    "en/index.html (section 03 'Try today's pick, free' — data-loc=hero_card, 2026-12-01 07:30)",
-    "en/index.html (collapsed 'View all tested tools' list — removed 2026-12-01 07:30 when it took the hero; quso.ai took its place at the top of the list)",
-    "en/tools/taja-ai.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
-    "en/index.html (hero pick, 2026-11-23 22:30 global short — replaced Pictory; moved to the collapsed list 2026-11-24 07:30)"
-   ],
-   "free_plan": {
-    "plan": "No free plan — 7-day free trial only",
-    "limits": "Trial optimises and repurposes up to 4 long-form videos (free-trial column: '4'), up to 2 hours each, video import up to 5 GB, up to 5 shorts per video. Watermark removal and Download Shorts are NOT included in the trial (pricing compare table shows '-' for both).",
-    "card_required": "no — homepage 'No credit card required' and 'Get Started Free'",
-    "faq_quote": "Pricing FAQ (23 Nov 2026): 'No—Taja AI offers a free 7 day trial. In the trial you can optimize and repurpose up to 4 long form videos.'",
-    "checked_on": "2026-12-01 07:32-07:35 KST on taja.ai and taja.ai/pricing (plan cards + full compare table + pricing FAQ) — trial still 4 videos, watermark removal and downloads still excluded"
-   },
-   "paid_plans": {
-    "starter": "USD 19/month (or $15.99/month billed annually, 'save 20%') — 1 user, 1 social set, 4 videos a month, up to 10 shorts per video, watermark removal + short downloads, blog/LinkedIn/Threads posts, scheduling to all platforms, thumbnail generation, premium support",
-    "professional": "USD 49/month ($39.99/month billed annually) — 5 social sets, 10 videos a month, up to 20 shorts per video, Nitro processing",
-    "teams": "USD 99/month ($79.99/month billed annually) — 5 users, 10 social sets, unlimited videos and shorts, Rocket processing",
-    "annual_note": "Annual toggle is selected by default on the pricing page and shows $15.99 / $39.99 / $79.99 a month billed annually; monthly prices $19 / $49 / $99 were read from the compare table below the cards.",
-    "checked_on": "2026-12-01 07:32-07:35 KST on taja.ai/pricing (plan cards + compare table)"
-   },
-   "honest_limit": "No free plan: a 7-day trial that takes only 4 long-form videos, and the trial blocks watermark removal and short downloads — you have to pay (from $19/mo, $15.99/mo billed yearly) to export. Auto-written titles and captions also come back as drafts that need a human pass for your channel's tone.",
-   "claims_seen": [
-    "Homepage: 'Generates 27 shorts, clips, & text outputs for a typical video'",
-    "Homepage: '3.8 weeks of content on average generated in 1-click'",
-    "Homepage: 'saving up to 2.3 hours per video optimized and repurposed'",
-    "Homepage: '2,652,887+ total hours saved'",
-    "Homepage: auto-schedule to YouTube, X, Instagram & Facebook, TikTok and LinkedIn"
-   ],
-   "video": "downloads/cheatkey-global-short-2026-12-01-0730-taja.mp4 (07:30 global short, 13.82s, 6 cuts, Before/After, paper/editorial) + contact sheet downloads/cheatkey-global-short-2026-12-01-0730-contact.png",
-   "pricing_checked": "2026-12-01 07:32-07:35 KST — taja.ai/pricing read logged out (KR exit, same global cards). Annual tab selected by default: Starter $15.99/month billed annually, Professional $39.99, Teams/Agency $79.99; compare table monthly prices Starter $19, Professional $49, Teams/Agency $99. Free Trial column: 7 Days Free Use, Number of Videos 4, up to 2 hours, shorts up to 5/video, Watermark Removal '-', Download Shorts '-'. FAQ: 'No—Taja AI offers a free 7 day trial. In the trial you can optimize and repurpose up to 4 long form videos.' Unchanged from 2026-11-23 except confirmation.",
-   "material_2026_12_01": "All product pixels are Taja's own published screens, captured 2026-12-01 07:32-07:35 KST (logged out, KR exit): features/shorts-clips… page 'We found 7 shorts' (7 vertical shorts, 00:23/00:35/00:58/00:33, captions burned in); same page title 'AI Hack: Generate 100+ Content Ideas in 10 Minutes', Moment 00:00-06:35, generated description + hashtags, '96 SCORE'; same page 'LinkedIn Post' with Publish Now / Schedule; features/thumbnail-generator 'Generated Thumbnails' grid (6); pricing compare table (Free Trial 4 videos, Watermark Removal '-', Starter $19/mo); plan cards (Starter $15.99/mo billed annually). No first-person run claim in the video or on the hub — no Taja trial account was created."
-  },
-  {
-   "id": "lunacal",
-   "name": "Lunacal",
-   "url": "https://lunacal.ai/?ref=heejae",
-   "what": "Scheduling and booking pages (Calendly alternative) with branding and payments",
-   "commission": "30% recurring, no expiry",
-   "cookie_days": 90,
-   "payout": "Via tolt partner dashboard — payout details not set up yet",
-   "dashboard": "https://lunacal.tolt.io",
-   "platform": "tolt (instant approval)",
-   "partner_since": "2026-11-19",
-   "status": "active — link issued; KR hub tip-011 (2026-11-27 08:30 short + tips/tip-011.html) is its first placement in Korean content",
-   "rules": "Coupon code must not be posted on coupon sites",
-   "placed_on": [
-    "KR hub tips card #11 + tips/tip-011.html — tip-011 Korean short (2026-11-27 08:30, https://youtube.com/shorts/dx1HVNZdw70), data-loc tips",
-    "en/index.html (collapsed 'View all tested tools' list — badge 'Yesterday's pick · 7-day trial'; demoted from hero 2026-11-22 22:30 when Revid took the hero)",
-    "en/index.html (hero pick, 2026-11-22 17:00 global short — replaced Originality.ai)"
-   ],
-   "free_plan": {
-    "plan": "No free plan — 7-day free trial only (pricing page also lists Cancel Anytime, Free 1:1 Support)",
-    "limits": "Trial is 7 days; after it a paid subscription is required. No free tier was listed on lunacal.ai/pricing on 2026-11-22.",
-    "checked_on": "2026-11-22 17:03 KST on lunacal.ai and lunacal.ai/pricing (monthly toggle)"
-   },
-   "paid_plans": {
-    "standard": "USD 9 / user / month — unlimited calendars & services, Stripe/PayPal payments, text/email reminders, custom booking page",
-    "teams": "USD 15 / user / month (list USD 20, 25% off) — team scheduling, multi-session packages, round-robin, webhooks",
-    "enterprise": "USD 25 / user / month — AI voice agent, account manager, complete branding, MCP server (beta), SSO",
-    "annual_note": "Annually toggle advertises Save 10%; only the monthly figures were read and are the ones used in copy.",
-    "extras": "Own domain for booking pages is a paid add-on (comparison table). SMTP from your own domain is Enterprise-only.",
-    "checked_on": "2026-11-22 17:03 KST on lunacal.ai/pricing"
-   },
-   "honest_limit": "No free plan: the three plan cards all offer a 7-day free trial and then charge per user (from $9). The guest-facing booking page language list (12+ languages) has no Korean, so Korean invitees see an English booking page. We have not run a booking through an account of our own; the screens used in the video and posts are lunacal.ai's public booking-page captures.",
-   "features_seen": [
-    "Branded booking page: profile photo, services, open slots, testimonials, video, FAQ (founder/doctor/sales/coaching templates on lunacal.ai)",
-    "Paid sessions: 'Charge for this event' toggle → guest pays before booking via Stripe or PayPal, price set in USD",
-    "0% booking commission (site claim), 12+ languages for guests, GDPR compliant, Google/Outlook/Apple 2-way sync"
-   ],
-   "pricing_checked": "2026-11-27 08:36-08:43 KST on lunacal.ai (home hero carousel booking pages) and lunacal.ai/pricing — Annual toggle on (Save 10%), Standard $9/user/month, Teams $15/user/month (list $20, 25% off), Enterprise $25/user/month; every plan button reads 'Start 7-Day Free Trial'; header badges 'Cancel Anytime' and 'Free 1:1 Support'; comparison row '12+ languages for guests (English, Spanish, French, German, Italian, Polish, Dutch, Portuguese, Russian, Arabic, Hebrew, Vietnamese, Swedish)' has no Korean; Stripe/PayPal payments, 0% booking commission, Google/Outlook/Apple two-way sync",
-   "video": "downloads/cheatkey-tip-reel-2026-11-27-0830.mp4 — https://youtube.com/shorts/dx1HVNZdw70 (2026-11-27 08:30, 12.80s, BGM only, no TTS) + TikTok KR https://www.tiktok.com/@cheatkeywork/video/7712636755630968084",
-   "posts": {
-    "naver": "https://blog.naver.com/yecheukpan/224494161593 (category 직장인 치트키, 2026-11-27 09:26)",
-    "tistory": "https://cheatkeywork.tistory.com/2 (category AI 업무 자동화, 2026-11-27 09:46, 공개)"
-   }
-  },
-  {
-   "id": "revid",
-   "name": "Revid",
-   "url": "https://www.revid.ai/?via=workcheatkey",
-   "what": "Prompt-to-video, remix and UGC ad generator with auto-publishing to TikTok, YouTube, Instagram and X",
-   "commission": "20% of every payment, for the life of the subscription",
-   "cookie_days": 60,
-   "payout": "$100 minimum, monthly via Wise (or bank); payout details not set up yet",
-   "dashboard": "https://www.revid.ai/affiliate",
-   "platform": "In-app affiliate page (one-click join, no approval)",
-   "partner_since": "2026-11-19",
-   "status": "active — link issued; moved from en hub Hero Pick to the collapsed tested-tools list 2026-11-29 07:30 (Klap took the hero); pricing re-read live 2026-11-28 22:37-22:44 KST",
-   "rules": "No coupon/deal sites, no brand-keyword ads, no self-referral, no ads-driven commissions",
-   "placed_on": [
-    "en/index.html (collapsed 'View all tested tools' list — badge 'Last night's pick · a few free credits', 2026-11-29 07:30)",
-    "en/index.html (Hero Pick, 2026-11-28 22:30 global short — replaced Submagic)",
-    "en/index.html (section 03 'Try today's pick, free' card, 2026-11-28 22:30)",
-    "en/index.html (hero pick, 2026-11-22 22:30 global short — replaced by Fliki later that night)"
-   ],
-   "free_plan": {
-    "plan": "No free plan; sign-up without a card gives a few free credits",
-    "limits": "FAQ 28 Nov 2026: 'You can sign up without a credit card, and new accounts get free credits to try video generation. A free account can also search viral videos. Regular creation uses the monthly credits that come with a paid plan.'",
-    "checked_on": "2026-11-28 22:42 KST on revid.ai/pricing (FAQ expanded)"
-   },
-   "paid_plans": {
-    "hobby": "USD 39 / month — create videos from text or links, 3M+ viral videos to remix, editable short-form videos, for occasional hands-on creation",
-    "growth": "USD 39 / month (list USD 99, 'Discount locked in forever', Best Value) — 2,000 AI credits / month, publish to TikTok/IG/YouTube/X, post stats & one-click remix, 5 channels watched, 100+ tools, 70+ language voiceovers, 3 Auto-Mode workers, API/MCP/CLI",
-    "ultra": "USD 199 / month (12,000 credits; scale 30k/$459, 50k/$749, 100k/$1,459, 200k/$2,799) — 10 Auto-Mode workers, clone your own voices, 50 channels",
-    "elite": "USD 89 / month or $74 yearly — 5,000 credits (listed in the pricing FAQ, not on the cards)",
-    "annual_note": "Annually toggle: Growth $32/mo, Ultra $166/mo. Only monthly figures were used in copy.",
-    "credits": "A typical 30-second video with Pro moving images + voiceover costs about 40-80 credits, so 2,000 credits cover roughly 25-50 a month; full AI video models cost more per second; the editor shows an estimate before every render. Credit Boost packs never expire (1,000/$49, 4,000/$99, 10,000/$199, 100,000/$1,900).",
-    "checked_on": "2026-11-22 22:32 KST on revid.ai/pricing"
-   },
-   "honest_limit": "No free plan: a few free credits at sign-up only, regular creation needs a paid plan. Credits refill at renewal and do not stack (an idle month is still paid), a 30s video is 40-80 credits, and the editor only shows the estimated cost before each render.",
-   "features_seen": [
-    "Create your version screen (real UI): viral video on the left, 'Analysis - generated from the video' in the middle (visual hook gauge, scroll-stopper 0:04, structure with 0:00 Hook / 0:04 Payoff and why-it-works text), 'Your Version' phone on the right",
-    "Viral search (real UI): search any topic across YouTube, TikTok and Instagram, sort by engagement rate instead of raw plays, platform + duration filters, cards with views/likes/comments",
-    "Publishing to TikTok, IG, YouTube and X with post stats and one-click remix; Auto-Mode workers; API/MCP/CLI",
-    "Showcase claims: 30,000+ videos published a month, 100,000+ rendered, 14,258+ creators, 32 languages in 68 countries"
-   ],
-   "pricing_checked": "2026-11-28 22:37-22:44 KST on revid.ai/pricing — Monthly toggle: Hobby $39/mo, Growth $99 struck to $39/mo ('Discount locked in forever') with 2,000 AI credits/mo, Ultra $199/mo 12,000 credits; yearly tab was showing a Black Friday 30%-off-first-year banner (ends in 2d 9h) that is NOT used in the video or hub copy",
-   "pricing": {
-    "hobby_monthly": "$39/month — create videos from text or links, 3M+ viral videos to remix, editable short-form",
-    "growth_monthly": "$39/month (list $99, 'Discount locked in forever') — 2,000 AI credits/month, publish to TikTok/IG/YouTube/X, watch 5 channels, 100+ tools, 70+ language voiceovers, 3 Auto-Mode workers",
-    "ultra_monthly": "$199/month — 12,000 AI credits/month (scales 30k/50k/100k/200k at $459/$749/$1,459/$2,799)",
-    "credits": "a typical 30-second video with Pro moving images and a voiceover costs 40-80 credits, so 2,000 credits ≈ 25-50 videos; credits refill at renewal and do not stack"
-   },
-   "video": "downloads/cheatkey-global-short-2026-11-28-2230-revid.mp4 (22:30 global short, 13.07s) — https://youtube.com/shorts/4OzHqgS9DLs + https://www.tiktok.com/@workcheatkeyai/video/7713222101968129301",
-   "asr_note": "YouTube auto-captions (ASR) generated for the 28 Nov 22:30 short; the Studio 자막 page errored ('오류가 발생했습니다') and saving a cleared track failed ('자막 트랙을 업데이트할 수 없습니다'), so the track could not be deleted this round — retry on a later run."
-  },
-  {
-   "id": "loopcv",
-   "name": "LoopCV",
-   "url": "https://loopcv.pro?via=heejae",
-   "what": "AI job-search automation: upload the CV once, then each 'loop' (one job title + one place) searches the job boards and sends applications every day",
-   "commission": "25% commission on all payments (Rewardful dashboard wording)",
-   "payout": "PayPal, payout email phappyj@gmail.com registered 2026-11-19",
-   "dashboard": "https://loopcv.getrewardful.com",
-   "platform": "Rewardful (instant, no manual review)",
-   "partner_since": "2026-11-19",
-   "status": "active — email confirmed, link issued; en hub verified stack #2 'Job hunt' from 2026-11-26 22:30 (was hero 2026-11-25 07:30)",
-   "placed_on": [
-    "en/index.html (verified stack #2 'Job hunt', 2026-11-26 22:30 — moved up from the collapsed list when Speak AI took the hero)",
-    "en/tools/loopcv.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
-    "en/index.html (collapsed 'View all tested tools' list — badge 'Last night's pick · 10 apps free', 2026-11-25 22:30, after quso.ai took the hero)",
-    "en/index.html (Hero Pick, 2026-11-25 07:30 global short — replaced by quso.ai at 22:30)",
-    "en/index.html (verified stack #1 'Automate', 2026-11-23 07:30 — left the stack 2026-11-25 07:30; Make.com returned to that slot)",
-    "en/index.html (hero pick, 2026-11-21 17:00-22:30 global short)"
-   ],
-   "free_plan": {
-    "plan": "Basic Looper (free forever, no card, 'no time limit' per the pricing FAQ)",
-    "limits": "1 job title search (loop) per month, up to 10 applications or emails per month, 3 job boards, low application priority, chrome extension, up to 2 AI-powered CV Checks",
-    "checked_on": "2026-11-25 07:34 KST on loopcv.pro/pricing (plan card + FAQ 'Do I need a credit card to use LoopCV?' = no card required)"
-   },
-   "paid_plans": {
-    "standard": "EUR 8.99/mo (Monthly toggle) - 20 job title searches (loops), 100 applications or emails, 20 job boards, medium priority, remote anywhere, custom email, chrome extension, 10 AI CV checks, AI CV Builder; 3 Months billing = EUR 7.33/mo (EUR 22.00 every 3 months, 'Save up to 25%')",
-    "premium": "EUR 29.99/mo - 50 loops, 300 applications or emails, 20 job boards, high priority, AI auto-fill of screening questions, job sourcing from career pages, 30 AI CV checks; 3 Months = EUR 22.49/mo (EUR 67.47)",
-    "done_for_you": "EUR 87.99/mo - 3 Months = EUR 65.99/mo (EUR 197.97)",
-    "billing": "Monthly and 3-month billing toggles read live 2026-11-25 07:37 KST",
-    "discrepancy": "The page <title> and the FAQ 'How much does LoopCV cost per month?' still say 'from EUR 9.99/month' while the Standard plan card reads EUR 8.99/month (Monthly). Copy on the hub and the video uses the card value and notes the FAQ line.",
-    "black_friday_2026": "15% off plans with code BLACKFRIDAY2026, countdown on the homepage read 4 days 08 hours on 2026-11-25 07:33 KST (i.e. ending ~2026-11-29). Used in the video description and pinned comment only, not in the evergreen copy or hub.",
-    "note": "Homepage FAQ says '30+ job boards'; the pricing table caps free at 3 and paid at 20 - copy uses the table numbers."
-   },
-   "pricing_checked": "2026-11-25 07:31-07:37 KST — loopcv.pro and loopcv.pro/pricing read in the browser (Monthly toggle, then 3 Months), plus the 'Do I need a credit card?', 'What does the LoopCV free plan include?', 'How many jobs can LoopCV apply to per week?' and 'How much does LoopCV cost per month?' FAQ items expanded",
-   "honest_limit": "Free is a monthly cap, not a trial: one job-title loop, 10 applications or emails and 3 job boards a month, and free applications sit at low priority in their queue. Standard (EUR 8.99/mo) is where 100 applications and 20 boards start.",
-   "product_screens": "Dashboard ('Statistics': Active Loops 5, Total Matches 10,803, Emails Sent 26, Applications Submitted 6), 'My Loops' (one card per job title with jobs found / matched / emails sent) and 'Create New Loop' (1 Search Info - 2 Email Template - 3 Preferences - 4 Review) are LoopCV's own published product shots on loopcv.pro. No LoopCV product account is used by us, so no in-app numbers of our own exist yet.",
-   "video": "downloads/cheatkey-global-short-2026-11-25-0730-loopcv.mp4 (07:30 global short, 13.52s) — https://youtube.com/shorts/lVprdb9DkgQ"
-  },
-  {
-   "id": "granola",
-   "name": "Granola",
-   "url": null,
-   "what": "AI meeting notes: joins nothing, records the call locally and returns structured notes and action items",
-   "commission": "$20 bounty for every lead that completes a valid meeting (Dub)",
-   "payout": "Via Dub: local bank account or USDC; payout method not connected yet",
-   "dashboard": "https://partners.dub.co/programs/granola",
-   "platform": "Dub Partners (application review)",
-   "applied": "2026-11-19",
-   "application_ids": [
-    "pga_1M7S4ABF0RZG31ZJFJTTG49TS",
-    "pge_1M7S4ABF0J7SMATHZAC4Z0KN7"
-   ],
-   "status": "declined 2026-11-20 16:44 — Dub application rejected; no link. Meetings slot stays with Speak AI.",
-   "placed_on": []
-  },
-  {
-   "id": "writesonic",
-   "name": "Writesonic",
-   "url": null,
-   "what": "AI writing and AI-search visibility platform",
-   "commission": "20% of every payment for 12 months, 60-day cookie",
-   "payout": "Monthly via FirstPromoter; W-9/W-8BEN before first payout; 30-day hold",
-   "dashboard": "https://affiliates.writesonic.com",
-   "platform": "FirstPromoter",
-   "applied": "2026-11-19",
-   "status": "application submitted — pending approval (program says most are reviewed within 24 hours), no link yet",
-   "placed_on": []
-  },
-  {
-   "id": "pictory",
-   "name": "Pictory",
-   "url": "https://pictory.ai?fpr=heejae-b015a9",
-   "what": "Text, URL or PPT to video with AI avatars and voice",
-   "commission": "40% on the first transaction from every new customer",
-   "payout": "PayPal (starts after 2nd paid subscriber, $10 minimum, 30-day clear, paid ~1st working day of month; 1 paid sale every 90 days to stay active)",
-   "dashboard": "https://partners.pictory.ai/login",
-   "platform": "FirstPromoter",
-   "applied": "2026-11-19",
-   "partner_since": "2026-11-20",
-   "status": "active — approved 2026-11-20 17:09; en hub Hero Pick 2026-11-27 07:30, moved into the collapsed list 2026-11-27 22:30 (Fliki took the hero)",
-   "rules": "No PPC or paid ads targeting Pictory brand name/misspellings",
-   "placed_on": [
-    "en/tools/pictory.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
-    "en/index.html (collapsed 'View all tested tools' list — badge 'MCP on every plan', 2026-11-27 22:30, after Fliki took the hero)",
-    "en/index.html (Hero Pick, 2026-11-27 07:30 global short — replaced by Fliki at 22:30)",
-    "en/index.html (collapsed list, 2026-11-23 11:30 — moved up to the hero 2026-11-27 07:30)"
-   ],
-   "test_2026_11_27": "Existing account (trial had expired); the app offered a one-click '14-day extension', signed back in with Google phappyj@gmail.com, no card. Same 792-char script, default AI voice 'Tom', 11 scenes, 50.6 s timeline; export via 'Generate with watermark (Free)'. Actual file: 1920x1080, 10.6 MB, 56.8 s (downloads/the_four-day_workweek_started_as_a_headline_not_a_.mp4) with a 'Created with PICTORY' mark — the pricing page says the trial caps at 720p, so that cap was not enforced. It also inserted a title card ('A bold workplace experiment that changed how the world thinks about time') and an end card that pushed 50.6 s to 56.8 s. Crafting the scenes took ~5 min plus render; Fliki's MP4 was already downloaded by then. MCP server listed as included on every plan (Claude, ChatGPT, Perplexity, Cursor, VS Code) — not exercised.",
-   "promo_code": "CHEATKEY",
-   "promo_code_note": "Dedicated code active on the affiliate dashboard (Ash, 2026-11-20 16:53 IST). Does NOT stack with Black Friday offers — the Black Friday price needs no code, so use that instead until Dec 2.",
-   "black_friday": {
-    "offer": "Black Friday Offer on the plan cards (per month, billed annually)",
-    "banner": "BLACK FRIDAY SALE · 50% off all plans · live countdown 01 : 09 : 21 : 24 on 2026-11-27 07:41 KST",
-    "no_code_needed": true,
-    "valid_until": "countdown read \"Ends in 1d 09h\" on 2026-11-27 07:41 KST → ends 2026-11-28 evening KST (the 2026-12-02 date in our 11-20 notes is not on the page any more)",
-    "verified_on": "2026-11-27 07:35-07:41 KST on pictory.ai/pricing",
-    "prices": {
-     "starter": "$12.50/mo (was $29)",
-     "professional": "$17.50/mo (was $59)",
-     "teams": "$59.50/mo (was $199)"
+    {
+      "id": "quso",
+      "name": "quso.ai (formerly vidyo.ai)",
+      "url": "https://quso.ai?via=2xv5cz",
+      "what": "Turns long videos and podcasts into short captioned clips",
+      "commission": "30% recurring, for the life of the subscription",
+      "cookie_days": 30,
+      "payout": "PayPal on the 15th, $20 minimum; PayPal email + W-8BEN required before first payout",
+      "dashboard": "https://quso.firstpromoter.com/home",
+      "status": "active — link issued; en hub Hero Pick + section 03 2026-11-30 22:30 → replaced by Taja AI 2026-12-01 07:30 and moved to the top of the collapsed 'View all tested tools' list (badge 'Nov 30 pick · 6 scored clips'); Black Friday kit (yearly 50% off) still shown as the standing 'Save 50% every year' yearly price on 2026-12-01",
+      "placed_on": [
+        "en/index.html (collapsed 'View all tested tools' list, 2026-12-01 07:30 — back in the list when Taja AI took the hero; sits top of the list)",
+        "en/index.html (Hero Pick — 2026-11-30 22:30 global short, data-loc=hero_pick: 'Hero pick · 52 min in, 6 clips out' / 'quso.ai · 52:47 → 6 scored clips')",
+        "en/index.html (section 03 'Try today's pick, free' — data-loc=hero_card, 2026-11-30 22:30)",
+        "en/index.html (collapsed 'View all tested tools' list, 2026-11-25 22:30 → removed 2026-11-30 22:30 when it took the hero; Make.com took its place in the list)",
+        "en/tools/quso-ai.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
+        "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — same 2026-11-26 article, quso.ai priced in the comparison and linked in the closing list"
+      ],
+      "black_friday": {
+        "offer": "50% off yearly plans, discount kept at every renewal while subscribed",
+        "no_code_needed": true,
+        "valid_until": "2026-12-01 23:59 IST",
+        "verified_on": "2026-11-21 11:32 KST on quso.ai/pricing (US plan cards) + affiliate kit mail from vedant@news.quso.ai",
+        "prices_usd": {
+          "lite": "$174/yr (was $348), $29 monthly",
+          "essential": "$234/yr (was $468), $39 monthly",
+          "growth": "$294/yr (was $588), $49 monthly"
+        },
+        "free_plan": "75 credits/month (~75 min processed), 720p with quso.ai watermark, 7-day data retention, CutMagic on first 3 videos",
+        "note": "KR pricing shown to Korean IPs is credit packs only (100 credits ₩3,290); the subscription plans above are the US/global page."
+      },
+      "pricing_checked": "2026-11-30 22:35-22:37 KST — quso.ai/pricing read logged-out (US/global plan cards): Free $0/mo — 75 credits/month, 720p with quso.ai watermark, 7 days data retention, 16:9/9:16/1:1 clips, TikTok publishing, CutMagic on first 3 videos, 'Get started free'; Lite $174/year (list $348, 'Save 50% every year with yearly billing') or $29/month billed monthly, 100 credits/month. A banner on the same page read 'Your plan works inside Claude and ChatGPT' (Free included). Logged in, the same URL served a KR page of one-time KRW credit packs with no free plan — the $0/75-credit card is the global card.",
+      "free_plan": "$0/mo: 75 credits/month (about 75 min of video), 720p exports with a quso.ai watermark, chapters & short videos, 16:9/9:16/1:1 clips, TikTok publishing, CutMagic on the first 3 videos, 7 days data retention, 'Get started free'",
+      "paid_plans": {
+        "lite": "$174/year (list $348) or $29/month billed monthly — 100 credits/month, unlimited 1080p clips, desktop editor, 10GB",
+        "essential": "$234/year (list $468) or $39/month — 300 credits/month, schedule to 7 platforms, AI filler & silence removal, 25GB",
+        "growth": "$294/year (list $588) or $49/month — 600 credits/month, custom brand kit, Vidyo AI assistant",
+        "lite_today": "$174/year billed yearly (list $348, 50% off yearly) or $29/month billed monthly — 100 credits/month, unlimited 1080p clips, desktop editor, 10GB"
+      },
+      "honest_limit": "free is 720p with a quso.ai watermark and clips are kept 7 days; 1 credit is about 1 minute of processed video",
+      "note": "Black Friday: the 11-21 affiliate kit (vedant@news.quso.ai) said yearly 50% off until 2026-12-01 23:59 IST with the 50% kept at renewal. On 2026-11-25 the pricing page shows the same $174/year vs $348 list without a dated BF banner, and it re-served Korean visitors a credit-pack page (100 credits KRW 3,290) whose FAQ says 'there is no free plan' — so free-plan and $174 claims are US/global plan cards only. KR pricing shown to Korean IPs is credit packs only.",
+      "video": "downloads/cheatkey-global-short-2026-11-30-2230-quso.mp4 (22:30 global short, 11.54s, 6 cuts, Before/After) — YouTube https://youtube.com/shorts/OUHT6GNVJSM · TikTok https://www.tiktok.com/@workcheatkeyai/video/7713963081981873428",
+      "free_plan_today": {
+        "card": "$0/mo — 75 credits/month, 720p with quso.ai watermark, 7 days data retention, CutMagic on the first 3 videos, TikTok publishing, no card required",
+        "credit_rule": "1 credit ≈ 1 minute of source video (upload screen 2026-11-30: 'A credit is about a minute of video'; pricing FAQ: '1 credit = 1 minute of video processed') → 75 credits ≈ 75 minutes of source a month",
+        "checked_on": "2026-11-30 22:35-22:37 KST on quso.ai/pricing (logged out)"
+      },
+      "measured_run_2026_11_30": {
+        "what": "Fresh free account created via Google (phappyj@gmail.com) on 2026-11-30 22:38-22:41 KST to run a real clip test on the 11:42 interview (YouTube G5CAAY-unN4).",
+        "result": "The account landed on 'Pay as you go · 0 credits'. Uploading a 48.5 s MP4 ('1 min · needs ~1 credits') was refused: 'This video is longer than your plan covers — You have 0 credits left. This video: ~1'. 'Buy credits' opened KRW one-time packs (from ₩3,290) and 'Not now' was pressed. No paid step was taken and no credit pack was bought.",
+        "why_it_matters": "The $0 / 75-credit free card is the US/global one. A signup from this KR session got no free credits at all, matching the earlier note that KR visitors are served credit packs. A viewer outside the US may therefore land on a pay-as-you-go account with 0 credits and no way to try it free.",
+        "screen": "downloads/quso-0credits-2026-11-30.png"
+      },
+      "material_2026_11_30": "All product pixels are quso.ai's own published output captured 2026-11-30 22:39-22:40 KST: hero demo card (52:47 podcast → 6 platform clips, SCORE 99/97/98/94/97/98, burned-in captions 'I COULD' / 'NOT STOP' / 'LAUGHING') and the Claude/ChatGPT card (Found 13 clips in 'How to Measure the Health of Your Business' 29:51 → 99 34s, 98 59s, 95 34s, 91 46s). No first-person run claim is made in the video or on the hub."
+    },
+    {
+      "id": "decktopus",
+      "name": "Decktopus",
+      "url": "https://www.decktopus.com?via=heejae",
+      "what": "Generates a full slide deck from a prompt",
+      "commission": "50% of the first 3 payments within the first 12 months",
+      "cookie_days": 60,
+      "payout": "PayPal, payout email phappyj@gmail.com; verification form after first commission",
+      "dashboard": "https://affiliate.decktopus.com",
+      "status": "active — link issued; live pages re-read 2026-11-29 08:34-08:40 KST with a real Korean generation run (new free account via Google phappyj@gmail.com, no card). KR hub tip-013 (2026-11-29 08:30) is its first Korean placement.",
+      "placed_on": [
+        "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — same 2026-11-30 article, Decktopus priced and linked (BF26) in a comparison against Gamma: https://dev.to/workcheatkeyai/decktopus-vs-gamma-one-monday-status-deck-and-only-one-tool-let-me-download-it-1jc6 · https://medium.com/@workcheatkeyai/decktopus-vs-gamma-one-monday-status-deck-and-only-one-tool-let-me-download-it-4dfd3d04effc",
+        "KR hub tips card #13 + tips/tip-013.html — tip-013 Korean short (2026-11-29 08:30, https://youtube.com/shorts/i87PFwufFx8), data-loc tips",
+        "en/index.html (Hero Pick, 2026-11-26 07:30 global short — replaced quso.ai)",
+        "en/index.html (section 03 'Try today's pick, free' card, 2026-11-26 07:30)",
+        "en/tools/decktopus.html — tool test page, affiliate CTA data-loc=en_tool_page (prices re-checked 2026-11-26)",
+        "en/index.html (verified stack #3 'Slides' — 2026-11-23 22:30 → left the stack 2026-11-26 07:30 when it took the hero; Originality.ai took stack #3)",
+        "en/index.html (hero pick, 2026-11-23 11:30 global short)",
+        "en/index.html (verified stack #3, 2026-11-20 11:30 -> hero again 2026-11-23)",
+        "en/index.html (collapsed 'View all tested tools' list, 2026-11-23 17:00, after Pictory took the hero)",
+        "en/index.html (collapsed 'View all tested tools' list — badge 'Today 07:30 pick · 3 slides free', 2026-11-26 22:30, after Speak AI took the hero)"
+      ],
+      "pricing_checked": "2026-11-30 14:07-14:12 KST — decktopus.com/pricing (Pro + Business tabs) read live in the browser: Pro annual $9.99/mo ($119.88/yr, list $24.99), 3-month $19.99/mo ($59.97), monthly $24.99, 750 credits/mo (~150 slides); Business $19.99/seat/mo annual ($239.88/seat/yr), $39.99/seat/mo 3-month ($119.97), $44.99/seat/mo monthly, 1,000 credits/seat/mo. BF banner on every page: 66% off annual, code BF26, ends 11 Dec 2026; the in-app upgrade modal said 'BF26 applied automatically'. The same modal showed a localized KRW price series (₩52.70/mo annual, ₩310/mo 3-month, ₩389/mo monthly) that does not correspond to the USD page — not quoted anywhere, and the checkout total was not verified (no purchase). Pricing page FAQ adds Loop (rehearsal, 4 sequential AI agents, Pro and above), Brand Kit from a website URL, MCP server and ChatGPT app.",
+      "free_plan": "No free plan. FAQ: 'Decktopus AI doesn't offer a free plan, but new users get free credits at signup to create a 3 slide presentation'. Each slide costs 5 credits after the signup allowance; credits can be topped up without a subscription.",
+      "paid_plans": {
+        "pro_yearly": "$9.99/mo billed yearly = $119.88/year (card strikes $24.99/mo, 'Save $180/yr') — 750 AI credits/month (~150 slides), 1080p, PPT/PDF/PNG export",
+        "pro_3month": "$19.99/mo billed $59.97 for 3 months",
+        "pro_monthly": "$24.99/mo",
+        "business_yearly": "$19.99/seat/mo billed yearly = $239.88/seat/year — 1,000 AI credits/seat/month",
+        "business_3month": "$39.99/seat/mo",
+        "business_monthly": "$44.99/seat/mo",
+        "enterprise": "Let's Talk",
+        "black_friday": "Banner on every page: 66% off annual plans, code BF26 at checkout, ends 11 Dec 2026. The Pro card itself shows $9.99/mo yearly vs $24.99 monthly, so the checkout price with BF26 should be checked at payment — do not quote a combined number."
+      },
+      "honest_limit": "no free plan at all: signup credits cover a 3-slide deck only, and every further slide (including regenerations) costs 5 credits; the signup allowance is one-time, not a monthly free tier",
+      "note": "Output is a starting draft — outline and structure carry the value, the layout still needs a human pass before a client sees it. Their site marks the deck images used in the 07:30 short as 'AI Generated' and counted 2,267 decks generated that morning.",
+      "video": "downloads/cheatkey-global-short-2026-11-26-0730-decktopus.mp4 — https://youtube.com/shorts/qmnR-7moLLQ + https://www.tiktok.com/@workcheatkeyai/video/7712245380297067797 (2026-11-26 07:30, 13.09s)",
+      "measured_run_2026_11_29": "Prompt in Korean ('월요일 아침 주간 업무 보고를 10분 만에 끝내는 방법 - 팀장님 보고용 6장 구성…'), Language: 한국어, Slides: Auto → 15-slide Korean outline in ~1 min, deck preview + editor at ~2.5 min. Only slides 1-3 unlocked; 4-15 showed 'Upgrade to unlock' and PDF/PPT/PNG download opened the upgrade modal. Generated copy was natural Korean (cover '주간 보고는 핵심이 전부다', 6-step plan slide, 1건/정상/3가지/2건 summary). Slide count is not controllable while Slides=Auto.",
+      "video_kr": "downloads/cheatkey-tip-reel-2026-11-29-0830.mp4 (08:30 KR short, 10.1s, BGM only) — https://youtube.com/shorts/i87PFwufFx8 · KR TikTok cut downloads/cheatkey-tiktok-2026-11-29-0830.mp4 (8.2s) — https://www.tiktok.com/@cheatkeywork/video/7713376996436331796",
+      "posts": {
+        "naver": "https://blog.naver.com/yecheukpan/224496631057 (category 직장인 치트키, 2026-11-29 09:16, 태그 4개)",
+        "tistory": "https://cheatkeywork.tistory.com/5 (category AI 업무 자동화, 2026-11-29 09:22, 공개, 태그 5개)"
+      },
+      "measured_run_2026_11_30": "English prompt, same 124 characters as the Gamma run: 'Monday morning status update for my manager: what we shipped last week, what slipped, and the two decisions I need from you.' Slides=Auto, saved style reused. 14:08 KST: a 6-slide outline appeared in ~30 s (Weekly Status Update / Executive Summary / What We Shipped / What Slipped / Risks and Watchouts / Two Decisions Needed), with literal ** around the first title. Pressing 'Generate Presentation' opened the upgrade modal ('Upgrade to keep creating — 3x more AI decks, unlimited carousels, longer Loop sessions'): the account credit balance read 0, so no deck was generated. The 29 Nov signup allowance had been spent on the 15-slide Korean deck (slides 1-3 unlocked, 4-15 locked, download blocked). Screens: downloads/decktopus-paywall-2026-11-30.png",
+      "free_plan_today": "No free plan. The one-time signup allowance is what stands in for a trial; at 5 credits a slide (750 credits ~ 150 slides) it covered one 15-slide deck with only 3 slides unlocked, and the next deck was refused at Generate with a 0 balance."
+    },
+    {
+      "id": "submagic",
+      "name": "Submagic",
+      "url": "https://submagic.co/?via=heejae-e35f5b",
+      "alt_urls": [
+        "https://www.submagic.co/auto-subtitle-generator?via=heejae-e35f5b"
+      ],
+      "what": "AI editor for short-form video: captions, cuts, zooms",
+      "commission": "30% recurring lifetime + 10% second-tier",
+      "cookie_days": 30,
+      "payout": "$50 minimum, PayPal (FAQ says the 7th, dashboard says the 15th — confirm); dashboard currency shown as EUR",
+      "dashboard": "https://affiliate.submagic.co/home",
+      "status": "active — en hub Hero Pick 2026-11-28 07:30 → demoted to the collapsed \"View all tested tools\" list 2026-11-28 22:30 when Revid took the hero",
+      "placed_on": [
+        "en/index.html (collapsed 'View all tested tools' list, 2026-11-28 22:30, after Revid took the hero)",
+        "en/index.html (Hero Pick — 2026-11-28 07:30 global short, data-loc=hero_pick)",
+        "en/index.html (section 03 'Try today's pick, free' — data-loc=hero_card)",
+        "en/tools/submagic.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
+        "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'Klap vs Submagic' article (2026-11-29): https://dev.to/workcheatkeyai/klap-vs-submagic-the-same-11-minute-interview-6-clips-vs-22-1co · https://medium.com/@workcheatkeyai/klap-vs-submagic-the-same-11-minute-interview-6-clips-vs-22-edf7bc6a7262"
+      ],
+      "free_plan": {
+        "plan": "Free plan — 15 credits a month",
+        "limits": "15 credits/month = about 5 video uploads with captions (a captioned upload costs 3 credits; extras such as auto zooms or clean audio cost more, so fewer videos). Credits reset monthly; unused credits do not roll over. No credit card needed. Exports on the free plan carry a Submagic watermark.",
+        "card_required": "no — pricing page 'No credit card required' and signup 'Free trial. No credit card required'",
+        "faq_quote": "Help centre (updated 15/11/2026): 'Yes. Submagic has a free plan that gives you 15 credits a month, enough for 5 video uploads with captions. No credit card is needed to start. Videos exported on the free plan carry a Submagic watermark.'",
+        "checked_on": "2026-11-28 07:44 KST on submagic.co/pricing and care.submagic.co/en/article/does-submagic-have-a-free-trial-7opyg3/ (help centre updated 15/11/2026)"
+      },
+      "paid_plans": {
+        "starter": "USD 19/month, or $12/month billed yearly ($144 a year, save $84) — 45 credits/month: 15 captioned videos, 2 videos edited by Iris, 5 long videos clipped; 2-minute video duration; export 1080p & 30 FPS; no watermark; free b-rolls & audio; text-based trimming",
+        "pro": "USD 39/month, or $23/month billed yearly ($276 a year) — 120 credits: 40 captioned videos, 6 Iris edits, 15 long videos clipped; 5-minute duration; 2K export; AI remove bad takes & silences, clean audio, publish & analytics, Storyblocks b-rolls, brand kit",
+        "business": "USD 69/month, or $41/month billed yearly ($492 a year) — 300 credits: 100 captioned videos, 15 Iris edits, 37 long videos clipped; 30-minute duration; 4K 60fps; API 100 min/mo; 3 social accounts per platform",
+        "annual_note": "Pricing page opens on the Yearly toggle (cards show $12 / $23 / $41 a month, billed $144 / $276 / $492 a year); the Monthly toggle shows $19 / $39 / $69 a month. Custom plan on request.",
+        "checked_on": "2026-11-28 07:44 KST on submagic.co/pricing — Monthly toggle: Starter $19, Pro $39, Business $69; the Yearly tab was running a Black Friday −35/−50/−60% ($12/$19/$27) that is NOT used in any copy because it is time-limited"
+      },
+      "honest_limit": "The free plan's exports carry a Submagic watermark (removing it needs a paid plan), and 15 credits is only about 5 captioned videos a month — extras like auto zooms eat credits faster. Starter ($19/mo, $12/mo billed yearly) then caps each video at 2 minutes, so longer source clips need Pro.",
+      "claims_seen": [
+        "Homepage: 'Turn your raw videos into viral shorts' — 'Drop your files. AI agents edit them in proven viral styles and publish them for you. No editing skills needed.'",
+        "Homepage feature tour: '123+ languages', '99% accuracy', '30+ caption styles'",
+        "Homepage footer claims list: '10× faster editing speed', '+40% average views increase', '80% reduction in editing cost'",
+        "Homepage: 'Loved by 4M+ creators'; Trustpilot 4.5 (864 reviews) in the embedded widget",
+        "Magic Clips tab: one long video with 3 markers -> 3 vertical shorts"
+      ],
+      "video": "downloads/cheatkey-global-short-2026-11-28-0730-submagic.mp4 (07:30 global short, 13.35s, youtube.com/shorts/DDgf4iOvgfA · tiktok.com/@workcheatkeyai/video/7712618741640547605)",
+      "pricing_checked": "2026-11-29 17:03 KST — submagic.co/pricing, Monthly toggle: Starter $19/mo (45 credits, 15 captioned videos, 5 Magic Clips long videos, 2-min videos, 1080p), Pro $39 (120 credits, 15 long videos, 5-min), Business $69 (300 credits, 37 long videos, 30-min); Yearly toggle was running Black Friday (-60%, $12/$19/$27) that is NOT used in any copy",
+      "rules_note": "submagic.co/affiliate FAQ: paid ads on the affiliate link are prohibited and unpaid commissions follow a breach. No coupon-promotion ban stated, but the Black Friday discount was left out of all copy anyway.",
+      "measured_run_2026_11_29": {
+        "test": "Same 11:42 interview (Blender Foundation 'Interview: Ton Roosendaal introducing Project Gooseberry', CC BY 3.0) pasted as a YouTube link into Magic Clips on a new no-card account, 2026-11-29 17:00-17:10 KST. Speech language switched by hand from Korean (account locale default) to English; clip length Auto, caption theme Leon, face tracking on.",
+        "result": "22 clips, 0:45-0:58 each, all auto-framed; virality percentages 92% down to 89% (a 3-point band across all 22); auto titles ('NOT DISNEY BUT AMBITIOUS'), auto-added emoji in captions; editor reports 'Captions accuracy: 96.7%'; approve/reject/export/publish workflow.",
+        "limit_found": "Export is blocked on the trial: 'Your video is ready. Choose a plan to export it.' The help centre still describes a 15-credit free plan with a watermark on exports; the new account got a trial that cannot export at all.",
+        "credits": "Generate Clips button quoted 8 credits for this run (balance still showed 15 after generation)",
+        "timing": "Quoted ETA 13 minutes; clips were ready in about 10",
+        "clips_start": "Most clips open mid-sentence ('So you have…', 'Because that's the…')",
+        "source_footage": "https://www.youtube.com/watch?v=G5CAAY-unN4"
+      }
+    },
+    {
+      "id": "pixa",
+      "name": "Pixa",
+      "url": "https://getpixa.link/park-hee-jae",
+      "what": "AI creative agent for images, video edits and 3D scenes (linked from the Pixelcut affiliate page)",
+      "commission": "30% per sale for 1 year",
+      "payout": "Via Dub: local bank account or USDC; payout method not connected yet",
+      "dashboard": "https://partners.dub.co/programs/pixa",
+      "status": "link issued (program active)",
+      "caveat": "Link destination is pixa.com, not pixelcut.ai — confirm the brand relationship before promoting as Pixelcut",
+      "placed_on": [
+        "en/index.html (collapsed 'View all tested tools' list, 2026-11-19)"
+      ]
+    },
+    {
+      "id": "fliki",
+      "name": "Fliki",
+      "url": "https://fliki.ai?via=heejae",
+      "what": "Text, script, blog post or PPT to a finished video: AI script split into scenes, stock/AI visuals, 2,000+ AI voices in 80+ languages, burned-in captions",
+      "commission": "30% on all payments, for the life of the subscription",
+      "cookie_days": 30,
+      "payout": "$50 minimum, Wise on the 1st (payout email phappyj@gmail.com registered); PayPal on request above $50",
+      "dashboard": "https://affiliates.fliki.ai",
+      "partner_since": "2026-11-18",
+      "status": "active — en hub Hero Pick 2026-11-27 22:30 → demoted to the collapsed \"View all tested tools\" list 2026-11-28 07:30 (Submagic took the hero)",
+      "rules": "No ads or promo/discount sites",
+      "placed_on_2026_11_27": "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'Same Script, Two AI Video Tools: Fliki Exported While Pictory Was Still Rendering' (2026-11-27, free-plan test + Standard pricing; Fliki's BF code deliberately NOT used): https://dev.to/workcheatkeyai/same-script-two-ai-video-tools-fliki-exported-while-pictory-was-still-rendering-4c4f · https://medium.com/@workcheatkeyai/same-script-two-ai-video-tools-fliki-exported-while-pictory-was-still-rendering-bf90a01ef033",
+      "test_2026_11_27": "Free plan, 792-char English script -> 11 scenes, 48.5 s, 'Jonah' multilingual English voice, auto headlines + burned-in subtitles; export 720p 1280x720 MP4 5.9 MB (downloads/uk-four-day-workweek-trial-results-revenue-stable-quit-rates-halved.mp4), watermark on free. Default voice was 'auto voice · Korean' from the KR account locale; longest sentence was split mid-clause across scenes 6-7. New free account created 2026-11-27 via Google phappyj@gmail.com (no card).",
+      "pricing_checked_2026_11_27": "2026-11-27 14:12-14:14 KST on fliki.ai/pricing + the in-app plan picker: Free $0 3 credits/mo, 300 voices, 80+ languages, 720p, watermark, no card; Standard $28/user/mo (1,000 voices incl. 500 ultra-realistic, 1080p, videos to 15 min, no watermark, commercial rights); Premium $88/user/mo (600 credits, 2,000+ voices, 40-min videos, AI video clips, API); yearly billing halves the monthly rate and the in-app picker quoted Standard $14/mo = $168 first year then $336/yr; FAQ says 5 minutes of free audio/video per month while the calculator prices stock video at 0.5 credits/min",
+      "placed_on": [
+        "en/index.html (collapsed 'View all tested tools' list — badge \"Yesterday's pick · 3 free credits\", 2026-11-28 07:30)",
+        "en/index.html (section 03 'Try today's pick, free' card, 2026-11-27 22:30)",
+        "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 2026-11-27 article 'I Ran Fliki and Pictory on the Same 700-Word Script'"
+      ],
+      "free_plan": {
+        "plan": "Free forever, $0, no credit card required",
+        "limits": "3 credits per month (credits are charged per minute of audio generated or video exported, so about 3 minutes of finished video), 300 voices across 80+ languages, 720p export with Fliki watermark, export length 5 minutes, 100 scenes, workflows marked 'Limited', email-only support",
+        "faq_note": "The pricing FAQ still answers 'You can generate 5 minutes of free audio and video content per month', which does not match the 3-credit plan card; copy quotes the card (3 credits) and the credit rule (per minute).",
+        "checked_on": "2026-11-27 22:41 KST on fliki.ai/pricing (plan card + compare table + FAQ)"
+      },
+      "paid_plans": {
+        "standard": "USD 28/user/month billed monthly — 180 credits, 1,000 voices (500 ultra-realistic), 1080p, videos up to 15 minutes, 1 voice clone, 1 brand kit, 50 publications/month, 1 series, no watermark, commercial rights",
+        "premium": "USD 88/user/month — 600 credits, 2,000+ voices (1,000+ ultra-realistic), 40-minute videos, AI video clips, photo avatars, 3 voice clones, 3 brand kits, API access",
+        "enterprise": "custom pricing, billed yearly, dedicated account manager",
+        "yearly_note": "The yearly toggle advertises 50% off Standard & Premium and a Black Friday bar ('code FLIKIBFCM50, applied at checkout') was on the page on 2026-11-27 — deliberately NOT used in the video, the hub or the caption, per Fliki's no-discount-promotion affiliate rule.",
+        "checked_on": "2026-11-27 22:41 KST on fliki.ai/pricing"
+      },
+      "pricing_checked": "2026-11-27 22:41-22:43 KST on fliki.ai/pricing (Monthly toggle: plan cards + compare table + pricing FAQ) and fliki.ai home",
+      "honest_limit": "Free is 3 credits a month, which is about 3 minutes of finished video, exported at 720p with a Fliki watermark and capped at 5 minutes; credits are re-charged whenever you edit the text and re-generate, so a first pass you rewrite twice can eat the month. Said on camera in the 2026-11-27 22:30 short ('free = 3 credits a month, 720p, and their watermark on it').",
+      "real_assets": {
+        "demo": "assets/demo_6.0.png — their own script->video demo card (cdn 10bb0ee2-de29-4b76-a68e-7dcf8250bd5b/play_720p.mp4, 720x720), script panel left, rendered video right",
+        "shorts": "assets/short1.jpg 'ROME'S STRANGEST EMPEROR', assets/short2.jpg 'YOU'VE NEVER SEEN THIS', assets/short3.jpg 'OUTFIT OF THE DAY · Episode 10' — the vertical outputs in their TikTok & Shorts showcase",
+        "captured": "2026-11-27 22:38-22:43 KST on fliki.ai"
+      },
+      "video": "downloads/cheatkey-global-short-2026-11-27-2230-fliki.mp4 (22:30 global short, 13.44s, new Before/After format)",
+      "bundle": {}
+    },
+    {
+      "id": "rytr",
+      "name": "Rytr",
+      "url": "https://rytr.me?via=heejae",
+      "what": "AI writing assistant + relationship memory: emails, replies, posts, short copy (Create), plus Gmail/Slack follow-up drafts (Engage)",
+      "commission": "30% of direct conversions",
+      "payout": "$100 minimum; payments become due at T+30 and are attempted on the first business day of the following month",
+      "dashboard": "https://affiliates.rytr.me",
+      "partner_since": "2026-11-19",
+      "status": "active — email confirmed 2026-11-19; en hub Hero Pick 2026-11-22 07:30, moved to collapsed list 2026-11-22 11:30",
+      "rules": "No self-referrals; no Google/other platform ads that break their policy",
+      "placed_on": [
+        "KR hub tips card #12 + tips/tip-012.html — tip-012 Korean short (2026-11-28 08:30, https://youtube.com/shorts/s4jfrejG37E), data-loc tips",
+        "en/index.html (collapsed 'View all tested tools' list — demoted from hero 2026-11-22 11:30 when Originality.ai took the hero; kept with 'Yesterday's pick' badge)",
+        "en/index.html (hero pick, 2026-11-22 07:30 global short — replaced Fliki; Fliki kept in collapsed list)",
+        "en/index.html (collapsed 'View all tested tools' list, 2026-11-19)"
+      ],
+      "free_plan": {
+        "plan": "Free forever",
+        "limits": "10,000 characters per month; 1 connected source; 25 active relationships; 25 Engage actions/month; 3 person research runs; daily briefing; 40+ writing use cases; 30+ languages",
+        "checked_on": "2026-11-22 07:32 KST on rytr.me (pricing section) and rytr.me/pricing (plan cards)"
+      },
+      "paid_plans": {
+        "lite": "USD 9/month — unlimited characters per month, everything in Free; yearly billing $7.50/mo",
+        "personal": "USD 19/month — everything in Lite, 2 connected sources, 250 active relationships, 250 Engage actions/month, 10 person research runs; yearly $15/mo",
+        "pro": "USD 49/month — everything in Personal, all connected sources, 1,000 active relationships, 2,000 Engage actions/month, 50 research runs, morning+evening briefings, custom use cases; yearly $39/mo",
+        "yearly_note": "Yearly billing is advertised as 'Save 20%'; the yearly toggle showed $7.50 / $15 / $39 per month, billed annually",
+        "checked_on": "2026-11-22 07:32 KST on rytr.me/pricing (Monthly and Yearly toggles both read)"
+      },
+      "positioning": "Pivoted from a pure writing tool: the site now leads with an AI relationship manager (Engage) and keeps Create (writing) — the video and hub copy point at the writing side plus the Gmail extension.",
+      "pricing_checked": "2026-11-28 08:37-08:41 KST — rytr.me home, /pricing, /use-cases/reply-response-generator read live: Free $0 (10,000 characters/mo, 1 connected source, 25 active relationships, 25 Engage actions/mo, 3 person-research runs, 40+ writing use cases, 30+ languages), Lite $9/mo (unlimited characters, 20% off yearly toggle), Personal $19, Pro $49. Help centre (updated 2025-08-28) says freemium users pick one language and can change it once a month.",
+      "honest_limit": "Free is 10,000 characters a month and one language (changeable once a month); UI is English-first and Korean drafts need a human pass; no auto-send. Product repositioned in Nov 2026 to an AI relationship manager (Engage) with Create for writing.",
+      "video": "KR @cheatkeywork tip-012 short https://youtube.com/shorts/s4jfrejG37E (2026-11-28 08:30, 10.70s, downloads/cheatkey-tip-reel-2026-11-28-0830.mp4) · KR TikTok https://www.tiktok.com/@cheatkeywork/video/7713003872083545364"
+    },
+    {
+      "id": "originality",
+      "name": "Originality.ai",
+      "url": "https://originality.ai/?via=heejae",
+      "what": "AI-content detector and plagiarism checker for anything you publish or receive",
+      "commission": "25% recurring commission on every referral for 12 months",
+      "cookie_days": 90,
+      "payout": "PayPal, monthly once the balance passes the program minimum; payout email phappyj@gmail.com registered",
+      "dashboard": "https://originality-ai-1.getrewardful.com",
+      "platform": "Rewardful (instant approval)",
+      "partner_since": "2026-11-19",
+      "status": "active — link issued; live scan run 2026-11-22 11:36 KST; moved from en hub Hero to collapsed list 2026-11-22 17:00",
+      "placed_on": [
+        "en/tools/originality-ai.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
+        "kr/index.html (phappyj.github.io/cheatkey) — tip-008 card, 2026-11-24 08:30",
+        "en/index.html (collapsed 'View all tested tools' list — badge 'Yesterday's pick · 98% AI found'; demoted from hero 2026-11-22 17:00 when Lunacal took the hero)",
+        "en/index.html (hero pick, 2026-11-22 11:30 global short — replaced Rytr; Rytr kept in collapsed list)",
+        "en/index.html (collapsed 'View all tested tools' list, 2026-11-19)"
+      ],
+      "free_plan": {
+        "plan": "Free — one-time allowance, not a monthly refill",
+        "limits": "100 credits, once (10,000 words total); 1 credit = 100 words. Plagiarism checking and longer documents consume credits, so a single long scan can use several.",
+        "observed_scan": "2026-11-22 11:36 KST: a 159-word sample cost 2 credits (98/100 left), returned 98% Likely AI / 2% Likely Original, AI score shown per sentence (detector version 5.0).",
+        "checked_on": "2026-11-22 11:37 KST on originality.ai/pricing (plan cards) and app.originality.ai (credit balance)"
+      },
+      "paid_plans": {
+        "pro": "USD 14.95/month — 200,000 words/month",
+        "enterprise": "USD 179/month — custom volume, team seats, API",
+        "yearly_note": "Pricing page also offers annual billing; only the monthly figures were read today and are the ones used in copy.",
+        "checked_on": "2026-11-22 11:37 KST on originality.ai/pricing (monthly toggle)"
+      },
+      "honest_limit": "Originality's own score guide: \"As AI detectors can make mistakes, the score should be considered as a signal for review, not proof of authorship or misconduct.\" — quoted in the hub copy and the 11:30 short.",
+      "video_kr": "downloads/cheatkey-tip-reel-2026-11-24-0830.mp4 (08:30 KR short, 13.47s, https://youtube.com/shorts/w3N7-43ChYY)",
+      "korean_scan_2026_11_24": {
+        "ai_text": "104 Korean words, formal report style -> 97% Likely AI (2 credits)",
+        "memo_rewrite": "120 Korean words, same content as a work memo -> 95% Likely Original / 5% Likely AI (2 credits)",
+        "first_rewrite_try": "100 words, half-formal rewrite -> 86% Likely AI (1 credit) - the formal register, not the topic, is what the 5.0 model flags",
+        "credits_after": "93 / 100 free credits left",
+        "checked_on": "2026-11-24 08:37-08:42 KST on app.originality.ai (Free plan, AI Score only)"
+      },
+      "pricing_checked": "2026-11-24 08:36 KST — originality.ai/pricing (annual toggle default): Free card '10K words (100 credits one time)', Pro $14.95/mo monthly ($12.95/mo yearly, save $24) 200k words, Enterprise $179/mo ($136.58 yearly). The same page's compare table lists Free '60 credits (3 scans/day)' renewing daily — the two labels disagree, so copy says 'plan card 기준'."
+    },
+    {
+      "id": "speakai",
+      "name": "Speak AI",
+      "url": "https://speakai.co/?via=heejae",
+      "what": "Records, transcribes and summarises meetings in 100+ languages, with AI chat over the transcript",
+      "commission": "25% of every payment for the first 12 months",
+      "cookie_days": 90,
+      "payout": "PayPal monthly at month end once $50 CAD is reached; a commission becomes payable 31 days after it is earned",
+      "dashboard": "https://speak-ai-inc.getrewardful.com",
+      "platform": "Rewardful (instant approval)",
+      "partner_since": "2026-11-19",
+      "status": "active — link issued; en hub Hero Pick 2026-12-02 22:30 global short (first-person 12-min run, dark sound-studio format); was in the collapsed tested-tools list from 2026-12-02 07:30 (after Taja took the hero 12-01) until it took the hero itself",
+      "rules": "No brand-term bidding, no self-referral, no coupon sites without written agreement",
+      "placed_on": [
+        "en/index.html (Hero Pick — 2026-12-02 22:30 global short, data-loc=hero_pick: 'Hero pick · 12 min in, 1,731 words out' / 'Speak AI · 12-min audio → speaker-split transcript')",
+        "en/index.html (section 03 'Try today's pick, free' — data-loc=hero_card, 2026-12-02 22:30)",
+        "en/index.html (Hero Pick, 2026-11-26 22:30 global short — replaced Decktopus; moved out of verified stack #2, LoopCV took that slot)",
+        "en/index.html (section 03 'Try today's pick, free' card, 2026-11-26 22:30)",
+        "en/tools/speak-ai.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
+        "en/index.html (verified stack #2, 2026-11-19 → moved to hero 2026-11-21)",
+        "en/index.html (verified stack #2 — meetings, 2026-11-21 11:30, after quso.ai took the hero)"
+      ],
+      "note": "Verified stack #2 (meetings) from 2026-11-21 11:30. Hero 2026-11-21 07:30 → moved down 2026-11-21 11:30. Granola's Dub application was declined on 2026-11-20.",
+      "pricing_checked": "2026-11-26 22:33-22:36 KST on speakai.co (home hero + unified capture) and speakai.co/pricing (last updated 25 Nov 2026): 7-day trial · no credit card required · cancel anytime; PAYG $0/mo + credits (1 credit = US$1, card needed after the trial, top up from 10 credits); Pro $20/user/mo billed annually ($240/user/yr, annual saves $60/user/yr) with 25 credits ≈ 25 hours standard transcription and 10GB",
+      "credit_rates": {
+        "meeting_transcription": "4 credits/hr (= US$4 per meeting hour)",
+        "standard_transcription": "2 credits/hr",
+        "premium_languages": "3 credits/hr",
+        "translation": "12 credits/100K characters",
+        "ai_chat": "from about 0.08 credits/chat"
+      },
+      "free_plan": {
+        "plan": "7-day free trial, no credit card required (pricing FAQ: 'No card is required to sign up. Every new account starts with a free 7-day trial.')",
+        "limits": "After 7 days: PAYG needs a card and a top-up (from 10 credits, 1 credit = US$1) or a Pro plan. Credit rates: 2/hr standard transcription, 3/hr premium languages, 4/hr meeting transcription, 12/100K characters translation.",
+        "checked_on": "2026-11-26 22:34 KST on speakai.co/pricing"
+      },
+      "paid_plans": {
+        "payg": "$0/mo base — credits at US$1 each; meeting transcription 4 credits per hour",
+        "pro": "$20/user/mo billed annually ($240/user/yr, 'annual saves $60/user/yr'; monthly toggle not read) — up to 5 users, 25 credits/user/mo ≈ 25 hours standard transcription, 10GB storage, unlimited retention, shared team library, automations, priority email support",
+        "enterprise": "custom builds / white-label, demo-led"
+      },
+      "honest_limit": "The free part is a 7-day trial, not a free tier: after it you add a card, and on pay-as-you-go an hour of meeting transcription costs 4 credits (about US$4). Pro ($20/user/mo annual) includes 25 credits a seat, so heavy meeting weeks burn through it. Call scoring against your own scorecard starts with a demo rather than a self-serve plan.",
+      "claims_seen": [
+        "95%+ transcription accuracy · 100+ supported languages (home stat strip)",
+        "4.9 on G2 · 300,000+ individuals and teams · since 2018",
+        "Meeting Assistant: 'Auto-joins Zoom, Microsoft Teams, Google Meet, and Webex.'",
+        "Every plan includes: Meeting Assistant (transcribes in real time, generates summaries with action items, searchable archive), multi-model AI chat, NLP analytics, speaker identification",
+        "Case-study numbers on their site: 33,000+ calls transcribed, 20,000+ recordings processed, healthcare firm '8 hours to 0.3'"
+      ],
+      "video": "downloads/cheatkey-global-short-2026-12-02-2230-speakai.mp4 (22:30 global short, 13.84s, 6 cuts, Before/After, dark sound-studio) — YouTube https://youtube.com/shorts/96SRy0sGaqA · TikTok https://www.tiktok.com/@workcheatkeyai/video/771404059040253649",
+      "measured_run_2026_12_02": {
+        "test": "New trial account created 2026-12-02 14:08-14:12 KST via Google (phappyj@gmail.com, no card; survey: work / meetings / internal / English US / calendar skipped). Uploaded downloads/interview-slice-2026-12-02.mp3 — a 12:00 mono 16 kHz slice (10:00-22:00) of Nature's Past episode 73 (archive.org/details/naturespast73, CC BY-NC-ND 4.0).",
+        "quote": "Upload screen: 12:00 audio, 'standard', cost 0.20 credits ($0.20), 'you pay Free' (trial). Workspace read 0.8 credits after the run — i.e. about 1 credit per hour of standard transcription, half the 2 credits/hour the pricing page's credit table lists.",
+        "timing": "Transcript ready ~2 min after upload; 3 speakers found (Speaker 0/1/2), 1,731 words, 21 timed blocks, speaker talk times 4m19s (169 WPM) / 54s (199 WPM) / 6m01s (137 WPM), 54% talk / 46% listen.",
+        "confidence": "'1 of 69 sentences below 75%' — the single 72% sentence was 'That was... This this has been pretty depressing work.'",
+        "accuracy_notes": "Andrew Nikiforuk -> 'Andrew Nicarfor'; James C. Scott -> 'James Cut'; Stéphane Castonguay -> 'Stephane'; 'spatial practices' -> 'special practices'; 'turn ideas into policies' -> 'turn IDs into policies'; 'written from' -> 'returned from'; 'provincial settings' -> 'province show settings'. 'for Angela' correct. Numbers spelled out ('two thousand five to twenty fifteen'). .txt export joins sentences without a space ('oil sands.So my doctoral').",
+        "limits_seen": "Renaming a speaker is gated ('Upgrade to rename speakers'); Insights panel only gives five statistic lines (12:00 of conversation / 1,731 words / 1 of 69 sentences lower confidence / 'This recording covers a range of topics' / 'A 3-person conversation'), no summary paragraph. Export offers Original, Word, PDF, Text, SRT, VTT, CSV, JSON on the trial.",
+        "files": "downloads/interview-slice-2026-12-02.mp3 (input), downloads/interview-slice-2026-12-02.txt (Speak AI export)"
+      },
+      "pricing_checked_2026_12_02": "2026-12-02 14:06 KST, speakai.co/pricing (last updated 25 Nov 2026): PAYG $0 + credits at $1 each (top up from 10); Pro $20/user/mo billed annually ($240/user/yr, 20% off), 25 credits/user/mo described as 'about 25 hours of standard transcription' — at the page's own 2 credits/hour rate that is 12.5 h (6 h 15 m for meeting transcription at 4/hr). Credit table: 2/hr standard, 3/hr premium languages, 4/hr meeting transcription, 12 per 100K characters translation, AI chat from ~0.08/chat. 7-day trial, no card. MCP server, API/CLI, Zapier listed.",
+      "placed_on_2026_12_02": "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'Same 12-Minute Recording, Three AI Note-Takers: What Otter, Fireflies and Speak AI Really Cost' (2026-12-02): https://dev.to/workcheatkeyai/same-12-minute-recording-three-ai-note-takers-what-otter-fireflies-and-speak-ai-really-cost-2f5n · https://medium.com/@workcheatkeyai/same-12-minute-recording-three-ai-note-takers-what-otter-fireflies-and-speak-ai-really-cost-597d6bf67970",
+      "material_2026_12_02": "All product pixels are OUR OWN Speak AI screens, captured 2026-12-02 22:35-22:38 KST on the trial account created 14:08 that day: transcript of interview-slice-2026-12-02 (12:00, English US, S0 chips, 00:00/01:08/02:05), Speakers panel (S0 4m19s / S1 54s / S2 6m1s, talk-to-listen 54%/46%, 'Rename speakers to identify who said what. [Upgrade]'), transcription-confidence popover ('1 of 69 sentences'), speakai.co/pricing PAYG card, and the real waveform of the 12:00 MP3 we uploaded. The video's name exhibit quotes the two real misses ('Andrew Nicarfor', 'James Cut')."
+    },
+    {
+      "id": "taja",
+      "name": "Taja AI",
+      "url": "https://www.taja.ai/?via=heejae",
+      "what": "Turns one long video into shorts, clips, blogs, titles, tags and thumbnails",
+      "commission": "50% commission on all payments",
+      "payout": "PayPal, payout email phappyj@gmail.com registered; minimum and cadence not published on the program page",
+      "dashboard": "https://taja-ai.getrewardful.com",
+      "platform": "Rewardful (instant approval)",
+      "partner_since": "2026-11-19",
+      "status": "active — link issued; en hub Hero Pick 2026-12-01 07:30 → returned to the collapsed 'View all tested tools' list 2026-12-02 22:30 when Speak AI took the hero",
+      "placed_on": [
+        "en/index.html (collapsed 'View all tested tools' list — badge 'Dec 1 pick · 7 shorts', 2026-12-02 22:30, after Speak AI took the hero)",
+        "en/index.html (Hero Pick — 2026-12-01 07:30 global short, data-loc=hero_pick: 'Hero pick · 1 video in, 7 shorts out' / 'Taja AI · one upload → 7 shorts + titles')",
+        "en/index.html (section 03 'Try today's pick, free' — data-loc=hero_card, 2026-12-01 07:30)",
+        "en/index.html (collapsed 'View all tested tools' list — removed 2026-12-01 07:30 when it took the hero; quso.ai took its place at the top of the list)",
+        "en/tools/taja-ai.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
+        "en/index.html (hero pick, 2026-11-23 22:30 global short — replaced Pictory; moved to the collapsed list 2026-11-24 07:30)"
+      ],
+      "free_plan": {
+        "plan": "No free plan — 7-day free trial only",
+        "limits": "Trial optimises and repurposes up to 4 long-form videos (free-trial column: '4'), up to 2 hours each, video import up to 5 GB, up to 5 shorts per video. Watermark removal and Download Shorts are NOT included in the trial (pricing compare table shows '-' for both).",
+        "card_required": "no — homepage 'No credit card required' and 'Get Started Free'",
+        "faq_quote": "Pricing FAQ (23 Nov 2026): 'No—Taja AI offers a free 7 day trial. In the trial you can optimize and repurpose up to 4 long form videos.'",
+        "checked_on": "2026-12-01 07:32-07:35 KST on taja.ai and taja.ai/pricing (plan cards + full compare table + pricing FAQ) — trial still 4 videos, watermark removal and downloads still excluded"
+      },
+      "paid_plans": {
+        "starter": "USD 19/month (or $15.99/month billed annually, 'save 20%') — 1 user, 1 social set, 4 videos a month, up to 10 shorts per video, watermark removal + short downloads, blog/LinkedIn/Threads posts, scheduling to all platforms, thumbnail generation, premium support",
+        "professional": "USD 49/month ($39.99/month billed annually) — 5 social sets, 10 videos a month, up to 20 shorts per video, Nitro processing",
+        "teams": "USD 99/month ($79.99/month billed annually) — 5 users, 10 social sets, unlimited videos and shorts, Rocket processing",
+        "annual_note": "Annual toggle is selected by default on the pricing page and shows $15.99 / $39.99 / $79.99 a month billed annually; monthly prices $19 / $49 / $99 were read from the compare table below the cards.",
+        "checked_on": "2026-12-01 07:32-07:35 KST on taja.ai/pricing (plan cards + compare table)"
+      },
+      "honest_limit": "No free plan: a 7-day trial that takes only 4 long-form videos, and the trial blocks watermark removal and short downloads — you have to pay (from $19/mo, $15.99/mo billed yearly) to export. Auto-written titles and captions also come back as drafts that need a human pass for your channel's tone.",
+      "claims_seen": [
+        "Homepage: 'Generates 27 shorts, clips, & text outputs for a typical video'",
+        "Homepage: '3.8 weeks of content on average generated in 1-click'",
+        "Homepage: 'saving up to 2.3 hours per video optimized and repurposed'",
+        "Homepage: '2,652,887+ total hours saved'",
+        "Homepage: auto-schedule to YouTube, X, Instagram & Facebook, TikTok and LinkedIn"
+      ],
+      "video": "downloads/cheatkey-global-short-2026-12-01-0730-taja.mp4 (07:30 global short, 13.82s, 6 cuts, Before/After, paper/editorial) + contact sheet downloads/cheatkey-global-short-2026-12-01-0730-contact.png",
+      "pricing_checked": "2026-12-01 07:32-07:35 KST — taja.ai/pricing read logged out (KR exit, same global cards). Annual tab selected by default: Starter $15.99/month billed annually, Professional $39.99, Teams/Agency $79.99; compare table monthly prices Starter $19, Professional $49, Teams/Agency $99. Free Trial column: 7 Days Free Use, Number of Videos 4, up to 2 hours, shorts up to 5/video, Watermark Removal '-', Download Shorts '-'. FAQ: 'No—Taja AI offers a free 7 day trial. In the trial you can optimize and repurpose up to 4 long form videos.' Unchanged from 2026-11-23 except confirmation.",
+      "material_2026_12_01": "All product pixels are Taja's own published screens, captured 2026-12-01 07:32-07:35 KST (logged out, KR exit): features/shorts-clips… page 'We found 7 shorts' (7 vertical shorts, 00:23/00:35/00:58/00:33, captions burned in); same page title 'AI Hack: Generate 100+ Content Ideas in 10 Minutes', Moment 00:00-06:35, generated description + hashtags, '96 SCORE'; same page 'LinkedIn Post' with Publish Now / Schedule; features/thumbnail-generator 'Generated Thumbnails' grid (6); pricing compare table (Free Trial 4 videos, Watermark Removal '-', Starter $19/mo); plan cards (Starter $15.99/mo billed annually). No first-person run claim in the video or on the hub — no Taja trial account was created."
+    },
+    {
+      "id": "lunacal",
+      "name": "Lunacal",
+      "url": "https://lunacal.ai/?ref=heejae",
+      "what": "Scheduling and booking pages (Calendly alternative) with branding and payments",
+      "commission": "30% recurring, no expiry",
+      "cookie_days": 90,
+      "payout": "Via tolt partner dashboard — payout details not set up yet",
+      "dashboard": "https://lunacal.tolt.io",
+      "platform": "tolt (instant approval)",
+      "partner_since": "2026-11-19",
+      "status": "active — link issued; KR hub tip-011 (2026-11-27 08:30 short + tips/tip-011.html) is its first placement in Korean content",
+      "rules": "Coupon code must not be posted on coupon sites",
+      "placed_on": [
+        "KR hub tips card #11 + tips/tip-011.html — tip-011 Korean short (2026-11-27 08:30, https://youtube.com/shorts/dx1HVNZdw70), data-loc tips",
+        "en/index.html (collapsed 'View all tested tools' list — badge 'Yesterday's pick · 7-day trial'; demoted from hero 2026-11-22 22:30 when Revid took the hero)",
+        "en/index.html (hero pick, 2026-11-22 17:00 global short — replaced Originality.ai)"
+      ],
+      "free_plan": {
+        "plan": "No free plan — 7-day free trial only (pricing page also lists Cancel Anytime, Free 1:1 Support)",
+        "limits": "Trial is 7 days; after it a paid subscription is required. No free tier was listed on lunacal.ai/pricing on 2026-11-22.",
+        "checked_on": "2026-11-22 17:03 KST on lunacal.ai and lunacal.ai/pricing (monthly toggle)"
+      },
+      "paid_plans": {
+        "standard": "USD 9 / user / month — unlimited calendars & services, Stripe/PayPal payments, text/email reminders, custom booking page",
+        "teams": "USD 15 / user / month (list USD 20, 25% off) — team scheduling, multi-session packages, round-robin, webhooks",
+        "enterprise": "USD 25 / user / month — AI voice agent, account manager, complete branding, MCP server (beta), SSO",
+        "annual_note": "Annually toggle advertises Save 10%; only the monthly figures were read and are the ones used in copy.",
+        "extras": "Own domain for booking pages is a paid add-on (comparison table). SMTP from your own domain is Enterprise-only.",
+        "checked_on": "2026-11-22 17:03 KST on lunacal.ai/pricing"
+      },
+      "honest_limit": "No free plan: the three plan cards all offer a 7-day free trial and then charge per user (from $9). The guest-facing booking page language list (12+ languages) has no Korean, so Korean invitees see an English booking page. We have not run a booking through an account of our own; the screens used in the video and posts are lunacal.ai's public booking-page captures.",
+      "features_seen": [
+        "Branded booking page: profile photo, services, open slots, testimonials, video, FAQ (founder/doctor/sales/coaching templates on lunacal.ai)",
+        "Paid sessions: 'Charge for this event' toggle → guest pays before booking via Stripe or PayPal, price set in USD",
+        "0% booking commission (site claim), 12+ languages for guests, GDPR compliant, Google/Outlook/Apple 2-way sync"
+      ],
+      "pricing_checked": "2026-11-27 08:36-08:43 KST on lunacal.ai (home hero carousel booking pages) and lunacal.ai/pricing — Annual toggle on (Save 10%), Standard $9/user/month, Teams $15/user/month (list $20, 25% off), Enterprise $25/user/month; every plan button reads 'Start 7-Day Free Trial'; header badges 'Cancel Anytime' and 'Free 1:1 Support'; comparison row '12+ languages for guests (English, Spanish, French, German, Italian, Polish, Dutch, Portuguese, Russian, Arabic, Hebrew, Vietnamese, Swedish)' has no Korean; Stripe/PayPal payments, 0% booking commission, Google/Outlook/Apple two-way sync",
+      "video": "downloads/cheatkey-tip-reel-2026-11-27-0830.mp4 — https://youtube.com/shorts/dx1HVNZdw70 (2026-11-27 08:30, 12.80s, BGM only, no TTS) + TikTok KR https://www.tiktok.com/@cheatkeywork/video/7712636755630968084",
+      "posts": {
+        "naver": "https://blog.naver.com/yecheukpan/224494161593 (category 직장인 치트키, 2026-11-27 09:26)",
+        "tistory": "https://cheatkeywork.tistory.com/2 (category AI 업무 자동화, 2026-11-27 09:46, 공개)"
+      }
+    },
+    {
+      "id": "revid",
+      "name": "Revid",
+      "url": "https://www.revid.ai/?via=workcheatkey",
+      "what": "Prompt-to-video, remix and UGC ad generator with auto-publishing to TikTok, YouTube, Instagram and X",
+      "commission": "20% of every payment, for the life of the subscription",
+      "cookie_days": 60,
+      "payout": "$100 minimum, monthly via Wise (or bank); payout details not set up yet",
+      "dashboard": "https://www.revid.ai/affiliate",
+      "platform": "In-app affiliate page (one-click join, no approval)",
+      "partner_since": "2026-11-19",
+      "status": "active — link issued; moved from en hub Hero Pick to the collapsed tested-tools list 2026-11-29 07:30 (Klap took the hero); pricing re-read live 2026-11-28 22:37-22:44 KST",
+      "rules": "No coupon/deal sites, no brand-keyword ads, no self-referral, no ads-driven commissions",
+      "placed_on": [
+        "en/index.html (collapsed 'View all tested tools' list — badge 'Last night's pick · a few free credits', 2026-11-29 07:30)",
+        "en/index.html (Hero Pick, 2026-11-28 22:30 global short — replaced Submagic)",
+        "en/index.html (section 03 'Try today's pick, free' card, 2026-11-28 22:30)",
+        "en/index.html (hero pick, 2026-11-22 22:30 global short — replaced by Fliki later that night)"
+      ],
+      "free_plan": {
+        "plan": "No free plan; sign-up without a card gives a few free credits",
+        "limits": "FAQ 28 Nov 2026: 'You can sign up without a credit card, and new accounts get free credits to try video generation. A free account can also search viral videos. Regular creation uses the monthly credits that come with a paid plan.'",
+        "checked_on": "2026-11-28 22:42 KST on revid.ai/pricing (FAQ expanded)"
+      },
+      "paid_plans": {
+        "hobby": "USD 39 / month — create videos from text or links, 3M+ viral videos to remix, editable short-form videos, for occasional hands-on creation",
+        "growth": "USD 39 / month (list USD 99, 'Discount locked in forever', Best Value) — 2,000 AI credits / month, publish to TikTok/IG/YouTube/X, post stats & one-click remix, 5 channels watched, 100+ tools, 70+ language voiceovers, 3 Auto-Mode workers, API/MCP/CLI",
+        "ultra": "USD 199 / month (12,000 credits; scale 30k/$459, 50k/$749, 100k/$1,459, 200k/$2,799) — 10 Auto-Mode workers, clone your own voices, 50 channels",
+        "elite": "USD 89 / month or $74 yearly — 5,000 credits (listed in the pricing FAQ, not on the cards)",
+        "annual_note": "Annually toggle: Growth $32/mo, Ultra $166/mo. Only monthly figures were used in copy.",
+        "credits": "A typical 30-second video with Pro moving images + voiceover costs about 40-80 credits, so 2,000 credits cover roughly 25-50 a month; full AI video models cost more per second; the editor shows an estimate before every render. Credit Boost packs never expire (1,000/$49, 4,000/$99, 10,000/$199, 100,000/$1,900).",
+        "checked_on": "2026-11-22 22:32 KST on revid.ai/pricing"
+      },
+      "honest_limit": "No free plan: a few free credits at sign-up only, regular creation needs a paid plan. Credits refill at renewal and do not stack (an idle month is still paid), a 30s video is 40-80 credits, and the editor only shows the estimated cost before each render.",
+      "features_seen": [
+        "Create your version screen (real UI): viral video on the left, 'Analysis - generated from the video' in the middle (visual hook gauge, scroll-stopper 0:04, structure with 0:00 Hook / 0:04 Payoff and why-it-works text), 'Your Version' phone on the right",
+        "Viral search (real UI): search any topic across YouTube, TikTok and Instagram, sort by engagement rate instead of raw plays, platform + duration filters, cards with views/likes/comments",
+        "Publishing to TikTok, IG, YouTube and X with post stats and one-click remix; Auto-Mode workers; API/MCP/CLI",
+        "Showcase claims: 30,000+ videos published a month, 100,000+ rendered, 14,258+ creators, 32 languages in 68 countries"
+      ],
+      "pricing_checked": "2026-11-28 22:37-22:44 KST on revid.ai/pricing — Monthly toggle: Hobby $39/mo, Growth $99 struck to $39/mo ('Discount locked in forever') with 2,000 AI credits/mo, Ultra $199/mo 12,000 credits; yearly tab was showing a Black Friday 30%-off-first-year banner (ends in 2d 9h) that is NOT used in the video or hub copy",
+      "pricing": {
+        "hobby_monthly": "$39/month — create videos from text or links, 3M+ viral videos to remix, editable short-form",
+        "growth_monthly": "$39/month (list $99, 'Discount locked in forever') — 2,000 AI credits/month, publish to TikTok/IG/YouTube/X, watch 5 channels, 100+ tools, 70+ language voiceovers, 3 Auto-Mode workers",
+        "ultra_monthly": "$199/month — 12,000 AI credits/month (scales 30k/50k/100k/200k at $459/$749/$1,459/$2,799)",
+        "credits": "a typical 30-second video with Pro moving images and a voiceover costs 40-80 credits, so 2,000 credits ≈ 25-50 videos; credits refill at renewal and do not stack"
+      },
+      "video": "downloads/cheatkey-global-short-2026-11-28-2230-revid.mp4 (22:30 global short, 13.07s) — https://youtube.com/shorts/4OzHqgS9DLs + https://www.tiktok.com/@workcheatkeyai/video/7713222101968129301",
+      "asr_note": "YouTube auto-captions (ASR) generated for the 28 Nov 22:30 short; the Studio 자막 page errored ('오류가 발생했습니다') and saving a cleared track failed ('자막 트랙을 업데이트할 수 없습니다'), so the track could not be deleted this round — retry on a later run."
+    },
+    {
+      "id": "loopcv",
+      "name": "LoopCV",
+      "url": "https://loopcv.pro?via=heejae",
+      "what": "AI job-search automation: upload the CV once, then each 'loop' (one job title + one place) searches the job boards and sends applications every day",
+      "commission": "25% commission on all payments (Rewardful dashboard wording)",
+      "payout": "PayPal, payout email phappyj@gmail.com registered 2026-11-19",
+      "dashboard": "https://loopcv.getrewardful.com",
+      "platform": "Rewardful (instant, no manual review)",
+      "partner_since": "2026-11-19",
+      "status": "active — email confirmed, link issued; en hub verified stack #2 'Job hunt' from 2026-11-26 22:30 (was hero 2026-11-25 07:30)",
+      "placed_on": [
+        "en/index.html (verified stack #2 'Job hunt', 2026-11-26 22:30 — moved up from the collapsed list when Speak AI took the hero)",
+        "en/tools/loopcv.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
+        "en/index.html (collapsed 'View all tested tools' list — badge 'Last night's pick · 10 apps free', 2026-11-25 22:30, after quso.ai took the hero)",
+        "en/index.html (Hero Pick, 2026-11-25 07:30 global short — replaced by quso.ai at 22:30)",
+        "en/index.html (verified stack #1 'Automate', 2026-11-23 07:30 — left the stack 2026-11-25 07:30; Make.com returned to that slot)",
+        "en/index.html (hero pick, 2026-11-21 17:00-22:30 global short)"
+      ],
+      "free_plan": {
+        "plan": "Basic Looper (free forever, no card, 'no time limit' per the pricing FAQ)",
+        "limits": "1 job title search (loop) per month, up to 10 applications or emails per month, 3 job boards, low application priority, chrome extension, up to 2 AI-powered CV Checks",
+        "checked_on": "2026-11-25 07:34 KST on loopcv.pro/pricing (plan card + FAQ 'Do I need a credit card to use LoopCV?' = no card required)"
+      },
+      "paid_plans": {
+        "standard": "EUR 8.99/mo (Monthly toggle) - 20 job title searches (loops), 100 applications or emails, 20 job boards, medium priority, remote anywhere, custom email, chrome extension, 10 AI CV checks, AI CV Builder; 3 Months billing = EUR 7.33/mo (EUR 22.00 every 3 months, 'Save up to 25%')",
+        "premium": "EUR 29.99/mo - 50 loops, 300 applications or emails, 20 job boards, high priority, AI auto-fill of screening questions, job sourcing from career pages, 30 AI CV checks; 3 Months = EUR 22.49/mo (EUR 67.47)",
+        "done_for_you": "EUR 87.99/mo - 3 Months = EUR 65.99/mo (EUR 197.97)",
+        "billing": "Monthly and 3-month billing toggles read live 2026-11-25 07:37 KST",
+        "discrepancy": "The page <title> and the FAQ 'How much does LoopCV cost per month?' still say 'from EUR 9.99/month' while the Standard plan card reads EUR 8.99/month (Monthly). Copy on the hub and the video uses the card value and notes the FAQ line.",
+        "black_friday_2026": "15% off plans with code BLACKFRIDAY2026, countdown on the homepage read 4 days 08 hours on 2026-11-25 07:33 KST (i.e. ending ~2026-11-29). Used in the video description and pinned comment only, not in the evergreen copy or hub.",
+        "note": "Homepage FAQ says '30+ job boards'; the pricing table caps free at 3 and paid at 20 - copy uses the table numbers."
+      },
+      "pricing_checked": "2026-11-25 07:31-07:37 KST — loopcv.pro and loopcv.pro/pricing read in the browser (Monthly toggle, then 3 Months), plus the 'Do I need a credit card?', 'What does the LoopCV free plan include?', 'How many jobs can LoopCV apply to per week?' and 'How much does LoopCV cost per month?' FAQ items expanded",
+      "honest_limit": "Free is a monthly cap, not a trial: one job-title loop, 10 applications or emails and 3 job boards a month, and free applications sit at low priority in their queue. Standard (EUR 8.99/mo) is where 100 applications and 20 boards start.",
+      "product_screens": "Dashboard ('Statistics': Active Loops 5, Total Matches 10,803, Emails Sent 26, Applications Submitted 6), 'My Loops' (one card per job title with jobs found / matched / emails sent) and 'Create New Loop' (1 Search Info - 2 Email Template - 3 Preferences - 4 Review) are LoopCV's own published product shots on loopcv.pro. No LoopCV product account is used by us, so no in-app numbers of our own exist yet.",
+      "video": "downloads/cheatkey-global-short-2026-11-25-0730-loopcv.mp4 (07:30 global short, 13.52s) — https://youtube.com/shorts/lVprdb9DkgQ"
+    },
+    {
+      "id": "granola",
+      "name": "Granola",
+      "url": null,
+      "what": "AI meeting notes: joins nothing, records the call locally and returns structured notes and action items",
+      "commission": "$20 bounty for every lead that completes a valid meeting (Dub)",
+      "payout": "Via Dub: local bank account or USDC; payout method not connected yet",
+      "dashboard": "https://partners.dub.co/programs/granola",
+      "platform": "Dub Partners (application review)",
+      "applied": "2026-11-19",
+      "application_ids": [
+        "pga_1M7S4ABF0RZG31ZJFJTTG49TS",
+        "pge_1M7S4ABF0J7SMATHZAC4Z0KN7"
+      ],
+      "status": "declined 2026-11-20 16:44 — Dub application rejected; no link. Meetings slot stays with Speak AI.",
+      "placed_on": []
+    },
+    {
+      "id": "writesonic",
+      "name": "Writesonic",
+      "url": null,
+      "what": "AI writing and AI-search visibility platform",
+      "commission": "20% of every payment for 12 months, 60-day cookie",
+      "payout": "Monthly via FirstPromoter; W-9/W-8BEN before first payout; 30-day hold",
+      "dashboard": "https://affiliates.writesonic.com",
+      "platform": "FirstPromoter",
+      "applied": "2026-11-19",
+      "status": "application submitted — pending approval (program says most are reviewed within 24 hours), no link yet",
+      "placed_on": []
+    },
+    {
+      "id": "pictory",
+      "name": "Pictory",
+      "url": "https://pictory.ai?fpr=heejae-b015a9",
+      "what": "Text, URL or PPT to video with AI avatars and voice",
+      "commission": "40% on the first transaction from every new customer",
+      "payout": "PayPal (starts after 2nd paid subscriber, $10 minimum, 30-day clear, paid ~1st working day of month; 1 paid sale every 90 days to stay active)",
+      "dashboard": "https://partners.pictory.ai/login",
+      "platform": "FirstPromoter",
+      "applied": "2026-11-19",
+      "partner_since": "2026-11-20",
+      "status": "active — approved 2026-11-20 17:09; en hub Hero Pick 2026-11-27 07:30, moved into the collapsed list 2026-11-27 22:30 (Fliki took the hero)",
+      "rules": "No PPC or paid ads targeting Pictory brand name/misspellings",
+      "placed_on": [
+        "en/tools/pictory.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
+        "en/index.html (collapsed 'View all tested tools' list — badge 'MCP on every plan', 2026-11-27 22:30, after Fliki took the hero)",
+        "en/index.html (Hero Pick, 2026-11-27 07:30 global short — replaced by Fliki at 22:30)",
+        "en/index.html (collapsed list, 2026-11-23 11:30 — moved up to the hero 2026-11-27 07:30)"
+      ],
+      "test_2026_11_27": "Existing account (trial had expired); the app offered a one-click '14-day extension', signed back in with Google phappyj@gmail.com, no card. Same 792-char script, default AI voice 'Tom', 11 scenes, 50.6 s timeline; export via 'Generate with watermark (Free)'. Actual file: 1920x1080, 10.6 MB, 56.8 s (downloads/the_four-day_workweek_started_as_a_headline_not_a_.mp4) with a 'Created with PICTORY' mark — the pricing page says the trial caps at 720p, so that cap was not enforced. It also inserted a title card ('A bold workplace experiment that changed how the world thinks about time') and an end card that pushed 50.6 s to 56.8 s. Crafting the scenes took ~5 min plus render; Fliki's MP4 was already downloaded by then. MCP server listed as included on every plan (Claude, ChatGPT, Perplexity, Cursor, VS Code) — not exercised.",
+      "promo_code": "CHEATKEY",
+      "promo_code_note": "Dedicated code active on the affiliate dashboard (Ash, 2026-11-20 16:53 IST). Does NOT stack with Black Friday offers — the Black Friday price needs no code, so use that instead until Dec 2.",
+      "black_friday": {
+        "offer": "Black Friday Offer on the plan cards (per month, billed annually)",
+        "banner": "BLACK FRIDAY SALE · 50% off all plans · live countdown 01 : 09 : 21 : 24 on 2026-11-27 07:41 KST",
+        "no_code_needed": true,
+        "valid_until": "countdown read \"Ends in 1d 09h\" on 2026-11-27 07:41 KST → ends 2026-11-28 evening KST (the 2026-12-02 date in our 11-20 notes is not on the page any more)",
+        "verified_on": "2026-11-27 07:35-07:41 KST on pictory.ai/pricing",
+        "prices": {
+          "starter": "$12.50/mo (was $29)",
+          "professional": "$17.50/mo (was $59)",
+          "teams": "$59.50/mo (was $199)"
+        }
+      },
+      "pricing_checked": "2026-11-27 07:35-07:41 KST on pictory.ai/pricing (annually selected, logged out)",
+      "mcp": "Pictory MCP server available on all plans — banner \"Pictory now can make videos directly from your AI assistant\"; \"Included in every plan\" row: Claude, ChatGPT, Perplexity, Cursor, VS Code; comparison table MCP server = Included on Free trial/Starter/Professional/Teams",
+      "free_trial": "14 days free: 300 credits (up to 10 mins), maximum video length 5 mins, number of videos 3, storage 500 MB, Pictory branding (watermark) Included, maximum resolution 720p",
+      "paid_plans": {
+        "starter": "$12.50/mo billed annually (was $29)",
+        "professional": "$17.50/mo billed annually (was $59), 72,000 credits (up to 1,080 mins/yr)",
+        "teams": "$59.50/mo billed annually (was $199)",
+        "enterprise": "custom (Let's talk)"
+      },
+      "honest_limit": "Trial export is 720p with Pictory branding on it; 1080p starts on Starter; trial videos are capped at 5 minutes and 3 videos",
+      "video": {
+        "youtube": "https://youtube.com/shorts/NxynFHDWW2M",
+        "file": "downloads/cheatkey-global-short-2026-11-27-0730-pictory.mp4",
+        "length_s": 13.73
+      }
+    },
+    {
+      "id": "klap",
+      "name": "Klap (klap.app)",
+      "url": "https://klap.app?via=heejae",
+      "what": "Turns long videos and podcasts into short vertical clips for TikTok, Reels and Shorts",
+      "commission": "30% of every subscription referred, paid every month for life (lifetime recurring)",
+      "promo_code": "HEEJAE",
+      "promo_code_note": "30% off the first payment — issued by the affiliate dashboard on 2026-11-24 together with the link",
+      "signup": "klap.app/affiliate sign-up completed 2026-11-24 with phappyj@gmail.com (Google sign-in); product account still on the free trial",
+      "status": "active — moved from en hub Hero Pick to the collapsed 'View all tested tools' list 2026-11-30 07:30 (Make.com took the hero)",
+      "contact": "Louise Lansdell <louise@videoshortsklapp.com> — Partnerships, Klap",
+      "source": "Inbound partnership email 2026-11-23 14:16 UTC, sent after she saw the Work Cheatkey quso.ai Short 'I Stopped Cutting Podcasts By Hand'; affiliate kit + video brief followed 2026-11-23 22:50 / 23:10 UTC",
+      "gmail": {
+        "thread_id": "1a208c38e2e17c28",
+        "inbound_message_id": "1a208c38e2e17c28",
+        "reply_message_id": "1a20a95eb86495e6",
+        "replied_at": "2026-11-24 07:45 KST",
+        "followup_message_id": "1a20bed1856e2c3b",
+        "followup_sent_at": "2026-11-24 14:00 KST"
+      },
+      "placed_on": [
+        "en/index.html (collapsed 'View all tested tools' list — badge \"Yesterday's pick · 6 clips\", 2026-11-30 07:30)",
+        "en/tools/klap.html — tool test page, affiliate CTA data-loc=en_tool_page (updated 2026-11-29 with the 6-clip run)",
+        "kr hub index.html #tips-section card tip-009 'AI · 영상·마케팅 · 09' (2026-11-25 08:30 short + deals.json tips front)",
+        "en/index.html (collapsed 'View all tested tools' list, 2026-11-25 22:30 → back to the hero 2026-11-29 07:30)",
+        "en/index.html (Hero Pick, 2026-11-24 22:30 global short — replaced Submagic)",
+        "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'I ran the same 11-minute interview through Klap, quso.ai and OpusClip' (2026-11-26): https://dev.to/workcheatkeyai/i-ran-the-same-11-minute-interview-through-klap-qusoai-and-opusclip-db8",
+        "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'Klap vs Submagic' article (2026-11-29, 6-clip set from the 24 Nov run re-read 29 Nov): https://dev.to/workcheatkeyai/klap-vs-submagic-the-same-11-minute-interview-6-clips-vs-22-1co"
+      ],
+      "pricing_checked": "2026-11-29 07:35-07:38 KST — klap.app/pricing (Monthly and Yearly toggles) + the expanded 'Is Klap free?' FAQ on the logged-in Pro account; affiliate page FAQ 'What isn't allowed?' read the same day (spam, false claims, cookie stuffing, posing as Klap — no coupon restriction stated)",
+      "pricing": {
+        "free": "1 video, no card — clips can be previewed and edited; downloading and posting need a paid plan; free clips stay inside Klap",
+        "basic": "$29/mo — 100 clips a month ($14.50/mo billed yearly, $174/yr)",
+        "pro": "$79/mo — 300 clips ($39.50/mo yearly, $474/yr) — the plan the logged-in account shows as 'Current Plan'",
+        "pro_plus": "$189/mo — 1,000 clips ($94.50/mo yearly, $1,134/yr)",
+        "billing_unit": "clip (not minutes of source); source up to 3 hours"
+      },
+      "honest_limit": "The free plan is one video and it is view-only: you can preview and edit the clips, but downloading or posting them needs a paid plan. After that it is $29/month for 100 clips — priced per clip generated. Clip count follows how much speech/topic the source has: our 2026-11-25 tests gave 1 clip from a 1:42 Korean seminar and 6 clips from the 11:42 interview (Klap said 'not enough speech' for the short one).",
+      "video": "downloads/cheatkey-global-short-2026-11-29-0730-klap.mp4 (07:30 global short, 13.58s) — YouTube https://youtube.com/shorts/WocU9FFHsg0 · TikTok (URL in the 29 Nov publish note) · earlier: downloads/cheatkey-global-short-2026-11-24-2230-klap.mp4 + https://youtu.be/fO5qMd91kik (9-min head-to-head)",
+      "head_to_head": {
+        "test": "Same 11:42 interview (Blender Foundation 'Interview: Ton Roosendaal introducing Project Gooseberry', CC BY 3.0) pasted as the same YouTube link into both tools, default settings, 2026-11-24 20:20-21:00 KST",
+        "klap": "6 clips, virality scores 82/80/78/75/70/68 with a stated reason per clip; cuts inside the clip (transcript gaps + waveform holes), captions burned in word by word, layout follows the speaker",
+        "opusclip": "18 clips, scores 84-73; 4 Blender Cloud clips on the same moment, 2 clips opening on a black frame; top clip 1:35 is one continuous take; 'Creative Commons' mis-transcribed as 'Graves Common'"
+      },
+      "measured_run_2026_11_29": "Project 'Interview: Ton Roosendaal introducing Project Gooseberry' (source YouTube G5CAAY-unN4, 11:42) — 6 shorts scored 82, 80, 78, 75, 70, 68 out of 100; clip lengths 0:17-0:48; captions word-timed and burned in, editor timeline still editable. One real caption miss seen in the editor: 'everything is in the cloud' rendered as 'club'."
+    },
+    {
+      "id": "gamma",
+      "name": "Gamma (gamma.app)",
+      "url": "https://gamma.app",
+      "what": "Generates presentations, docs and sites from a prompt",
+      "commission": "none — not an affiliate; comparison-only entry",
+      "status": "compared 2026-11-30 in the Decktopus vs Gamma article; a new free account (Google phappyj@gmail.com, no card) was created for the run",
+      "placed_on": [
+        "Plain (non-affiliate) link in the 2026-11-30 Dev.to/Medium article: https://dev.to/workcheatkeyai/decktopus-vs-gamma-one-monday-status-deck-and-only-one-tool-let-me-download-it-1jc6"
+      ],
+      "free_plan": "$0 — 400 credits at signup that do not refill (invite friends to earn more), up to 10 slides per prompt, import PDF/PPTX, export PDF/PPTX/PNG/Google Slides with a 'Made with GAMMA' badge",
+      "paid_plans": {
+        "plus": "$10/mo billed annually ($120/yr) or $13/mo monthly — 1,500 credits/mo, 100 slides per prompt, removes the Gamma badge, advanced image models",
+        "pro": "$20/mo annually ($240/yr) or $28/mo monthly — 4,000 credits/mo, premium image models, custom branding, analytics, 10 custom domains",
+        "ultra": "$99/mo annually ($1,188/yr) or $110/mo monthly — 20,000 credits/mo, most advanced text/image/video models, 100 domains",
+        "black_friday": "30% off annual plans until 4 Dec 2026 (banner); the annual prices above are the discounted ones shown today"
+      },
+      "pricing_checked": "2026-11-30 14:03-14:06 KST on gamma.app/ko/pricing, annual and monthly toggles, plus the free-plan FAQ",
+      "measured_run_2026_11_30": "Same 124-character English prompt. The agent flow asked what shipped, declined to invent specifics, then built a 6-slide deck after placeholders were supplied: Weekly Status Update / What We Shipped / What Slipped / Analytics Dashboard: New Timeline / Decision 1: Contractor Hires for Q1 / Decision 2: Analytics Launch Date, with bullets and an editable 3-column timeline. ~2 min to outline, ~4 min to finished deck from the prompt. Free export worked: PPTX 1.9 MB (6 slides, editable tables) and PDF 1.3 MB (6 pages) — downloads/gamma-weekly-status-2026-11-30.pptx / .pdf. 'Made with GAMMA' badge on the cover; export panel warned '1 slide has overflowing content' and that layouts can shift in PowerPoint/Google Slides. Cost 14 of 400 credits (386 left).",
+      "honest_limit": "Free credits do not refill, the badge cannot be removed without Plus, the agent flow is slower than a one-shot prompt, and the AI illustrations are generic."
+    },
+    {
+      "id": "chatbase",
+      "name": "Chatbase",
+      "url": "https://link.chatbase.co/park-hee-jae",
+      "what": "Build an AI agent trained on PDFs/DOCX/websites/Q&A, deployed as website chat bubble, Help Page, Slack, or other channels",
+      "commission": "Up to 30% per sale for 1 year (Dub partner program)",
+      "payout": "$100 minimum payout, 30-day holding period; Stripe account connection needed for payouts",
+      "dashboard": "https://partners.dub.co/programs/chatbase",
+      "platform": "Dub.co Partner Network",
+      "approved": "2026-12-02 (Dub email approved 2026-12-02 04:55 UTC / 13:55 KST)",
+      "status": "active — link issued; first use tip-016 (2026-12-03 08:30 Korean short + hub + Tistory)",
+      "rules": "Affiliate disclosure required; no brand-term bidding",
+      "pricing_checked": "2026-12-03 08:37-08:41 KST on chatbase.co/pricing and /legal/terms: monthly Hobby $40 / Basic $150 / Business $500; yearly $32 / $120 / $400 per month (save $96 / $360 / $1,200 a year). Hobby: 700 message credits/mo, 1 agent, 2 members, 200 test credits, 5 AI actions, 2 procedures, 40MB training text. Add-ons: extra agent $25/mo, remove branding $99/mo, extra storage $25 per 10MB/mo, auto-recharge $40 per 1,000 credits.",
+      "free_plan": {
+        "plan": "None — Terms §5.1: 'Chatbase does not offer a free plan.'",
+        "limits": "7-day trial of a paid plan only; Terms §4.5 requires a valid payment method, one trial per customer/email, and auto-converts to a paid subscription unless cancelled. Trial credit caps per docs: Hobby 500 / Basic 1,500 / Business 2,500.",
+        "checked_on": "2026-12-03 08:39 KST on chatbase.co/legal/terms and chatbase.co/docs/user-guides/workspace/settings"
+      },
+      "credit_rates": {
+        "frontier_fast_models": "2 credits per response (GPT-6.1 Sol/Terra, Claude 5.5 Sonnet, GPT-5.6 Terra, GPT-5.2, Gemini 4 Hydrogen/3.1 Pro/3.6/3.8 Flash, GLM 5.2, Grok 4.7, Mistral Medium 3.5)",
+        "gpt_5_5": "4 credits per response",
+        "claude_5_5_opus": "5 credits per response",
+        "other_models": "1 credit per response",
+        "renewal": "Credits renew on the 1st of each month regardless of signup date; no rollover"
+      },
+      "honest_limit": "No free plan at all: the trial needs a card and turns into a paid subscription if not cancelled. One agent per plan (extra agents $25/mo), 40MB of extracted text per agent, scanned PDFs without a text layer cannot be trained on, Help Page is a public hosted page (unsafe for internal policy docs; use Slack or private channels), Private links (login-gated sources) need Business+, auto-resync is Basic+. Out of credits: the agent shows 'currently unavailable' and stops answering.",
+      "pricing_2026_12_03": "Monthly Hobby $40 / Basic $150 / Business $500; yearly $32 / $120 / $400 per month billed annually (20% off).",
+      "video": "downloads/cheatkey-tip-reel-2026-12-03-0830.mp4 (10.2s, 6 paper-style cuts, BGM galactic_rap 0.28) — YouTube https://youtube.com/shorts/EqWeIIpY4gI",
+      "placed_on": [
+        "phappyj.github.io/cheatkey/tips/tip-016.html — tips[0] card, CTA link, 3-step guide (2026-12-03)",
+        "cheatkeywork.tistory.com/12 — AI 업무 자동화 (2026-12-03)"
+      ],
+      "note": "Chatbase is built for customer-facing support/sales agents (Chat Bubble, Helpdesk, voice); the internal-docs route is the Slack channel ('Answer your own team's questions from internal docs'). Apply that framing when pitching it as an internal manual bot."
     }
-   },
-   "pricing_checked": "2026-11-27 07:35-07:41 KST on pictory.ai/pricing (annually selected, logged out)",
-   "mcp": "Pictory MCP server available on all plans — banner \"Pictory now can make videos directly from your AI assistant\"; \"Included in every plan\" row: Claude, ChatGPT, Perplexity, Cursor, VS Code; comparison table MCP server = Included on Free trial/Starter/Professional/Teams",
-   "free_trial": "14 days free: 300 credits (up to 10 mins), maximum video length 5 mins, number of videos 3, storage 500 MB, Pictory branding (watermark) Included, maximum resolution 720p",
-   "paid_plans": {
-    "starter": "$12.50/mo billed annually (was $29)",
-    "professional": "$17.50/mo billed annually (was $59), 72,000 credits (up to 1,080 mins/yr)",
-    "teams": "$59.50/mo billed annually (was $199)",
-    "enterprise": "custom (Let's talk)"
-   },
-   "honest_limit": "Trial export is 720p with Pictory branding on it; 1080p starts on Starter; trial videos are capped at 5 minutes and 3 videos",
-   "video": {
-    "youtube": "https://youtube.com/shorts/NxynFHDWW2M",
-    "file": "downloads/cheatkey-global-short-2026-11-27-0730-pictory.mp4",
-    "length_s": 13.73
-   }
-  },
-  {
-   "id": "klap",
-   "name": "Klap (klap.app)",
-   "url": "https://klap.app?via=heejae",
-   "what": "Turns long videos and podcasts into short vertical clips for TikTok, Reels and Shorts",
-   "commission": "30% of every subscription referred, paid every month for life (lifetime recurring)",
-   "promo_code": "HEEJAE",
-   "promo_code_note": "30% off the first payment — issued by the affiliate dashboard on 2026-11-24 together with the link",
-   "signup": "klap.app/affiliate sign-up completed 2026-11-24 with phappyj@gmail.com (Google sign-in); product account still on the free trial",
-   "status": "active — moved from en hub Hero Pick to the collapsed 'View all tested tools' list 2026-11-30 07:30 (Make.com took the hero)",
-   "contact": "Louise Lansdell <louise@videoshortsklapp.com> — Partnerships, Klap",
-   "source": "Inbound partnership email 2026-11-23 14:16 UTC, sent after she saw the Work Cheatkey quso.ai Short 'I Stopped Cutting Podcasts By Hand'; affiliate kit + video brief followed 2026-11-23 22:50 / 23:10 UTC",
-   "gmail": {
-    "thread_id": "1a208c38e2e17c28",
-    "inbound_message_id": "1a208c38e2e17c28",
-    "reply_message_id": "1a20a95eb86495e6",
-    "replied_at": "2026-11-24 07:45 KST",
-    "followup_message_id": "1a20bed1856e2c3b",
-    "followup_sent_at": "2026-11-24 14:00 KST"
-   },
-   "placed_on": [
-    "en/index.html (collapsed 'View all tested tools' list — badge \"Yesterday's pick · 6 clips\", 2026-11-30 07:30)",
-    "en/tools/klap.html — tool test page, affiliate CTA data-loc=en_tool_page (updated 2026-11-29 with the 6-clip run)",
-    "kr hub index.html #tips-section card tip-009 'AI · 영상·마케팅 · 09' (2026-11-25 08:30 short + deals.json tips front)",
-    "en/index.html (collapsed 'View all tested tools' list, 2026-11-25 22:30 → back to the hero 2026-11-29 07:30)",
-    "en/index.html (Hero Pick, 2026-11-24 22:30 global short — replaced Submagic)",
-    "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'I ran the same 11-minute interview through Klap, quso.ai and OpusClip' (2026-11-26): https://dev.to/workcheatkeyai/i-ran-the-same-11-minute-interview-through-klap-qusoai-and-opusclip-db8",
-    "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'Klap vs Submagic' article (2026-11-29, 6-clip set from the 24 Nov run re-read 29 Nov): https://dev.to/workcheatkeyai/klap-vs-submagic-the-same-11-minute-interview-6-clips-vs-22-1co"
-   ],
-   "pricing_checked": "2026-11-29 07:35-07:38 KST — klap.app/pricing (Monthly and Yearly toggles) + the expanded 'Is Klap free?' FAQ on the logged-in Pro account; affiliate page FAQ 'What isn't allowed?' read the same day (spam, false claims, cookie stuffing, posing as Klap — no coupon restriction stated)",
-   "pricing": {
-    "free": "1 video, no card — clips can be previewed and edited; downloading and posting need a paid plan; free clips stay inside Klap",
-    "basic": "$29/mo — 100 clips a month ($14.50/mo billed yearly, $174/yr)",
-    "pro": "$79/mo — 300 clips ($39.50/mo yearly, $474/yr) — the plan the logged-in account shows as 'Current Plan'",
-    "pro_plus": "$189/mo — 1,000 clips ($94.50/mo yearly, $1,134/yr)",
-    "billing_unit": "clip (not minutes of source); source up to 3 hours"
-   },
-   "honest_limit": "The free plan is one video and it is view-only: you can preview and edit the clips, but downloading or posting them needs a paid plan. After that it is $29/month for 100 clips — priced per clip generated. Clip count follows how much speech/topic the source has: our 2026-11-25 tests gave 1 clip from a 1:42 Korean seminar and 6 clips from the 11:42 interview (Klap said 'not enough speech' for the short one).",
-   "video": "downloads/cheatkey-global-short-2026-11-29-0730-klap.mp4 (07:30 global short, 13.58s) — YouTube https://youtube.com/shorts/WocU9FFHsg0 · TikTok (URL in the 29 Nov publish note) · earlier: downloads/cheatkey-global-short-2026-11-24-2230-klap.mp4 + https://youtu.be/fO5qMd91kik (9-min head-to-head)",
-   "head_to_head": {
-    "test": "Same 11:42 interview (Blender Foundation 'Interview: Ton Roosendaal introducing Project Gooseberry', CC BY 3.0) pasted as the same YouTube link into both tools, default settings, 2026-11-24 20:20-21:00 KST",
-    "klap": "6 clips, virality scores 82/80/78/75/70/68 with a stated reason per clip; cuts inside the clip (transcript gaps + waveform holes), captions burned in word by word, layout follows the speaker",
-    "opusclip": "18 clips, scores 84-73; 4 Blender Cloud clips on the same moment, 2 clips opening on a black frame; top clip 1:35 is one continuous take; 'Creative Commons' mis-transcribed as 'Graves Common'"
-   },
-   "measured_run_2026_11_29": "Project 'Interview: Ton Roosendaal introducing Project Gooseberry' (source YouTube G5CAAY-unN4, 11:42) — 6 shorts scored 82, 80, 78, 75, 70, 68 out of 100; clip lengths 0:17-0:48; captions word-timed and burned in, editor timeline still editable. One real caption miss seen in the editor: 'everything is in the cloud' rendered as 'club'."
-  },
-  {
-   "id": "gamma",
-   "name": "Gamma (gamma.app)",
-   "url": "https://gamma.app",
-   "what": "Generates presentations, docs and sites from a prompt",
-   "commission": "none — not an affiliate; comparison-only entry",
-   "status": "compared 2026-11-30 in the Decktopus vs Gamma article; a new free account (Google phappyj@gmail.com, no card) was created for the run",
-   "placed_on": [
-    "Plain (non-affiliate) link in the 2026-11-30 Dev.to/Medium article: https://dev.to/workcheatkeyai/decktopus-vs-gamma-one-monday-status-deck-and-only-one-tool-let-me-download-it-1jc6"
-   ],
-   "free_plan": "$0 — 400 credits at signup that do not refill (invite friends to earn more), up to 10 slides per prompt, import PDF/PPTX, export PDF/PPTX/PNG/Google Slides with a 'Made with GAMMA' badge",
-   "paid_plans": {
-    "plus": "$10/mo billed annually ($120/yr) or $13/mo monthly — 1,500 credits/mo, 100 slides per prompt, removes the Gamma badge, advanced image models",
-    "pro": "$20/mo annually ($240/yr) or $28/mo monthly — 4,000 credits/mo, premium image models, custom branding, analytics, 10 custom domains",
-    "ultra": "$99/mo annually ($1,188/yr) or $110/mo monthly — 20,000 credits/mo, most advanced text/image/video models, 100 domains",
-    "black_friday": "30% off annual plans until 4 Dec 2026 (banner); the annual prices above are the discounted ones shown today"
-   },
-   "pricing_checked": "2026-11-30 14:03-14:06 KST on gamma.app/ko/pricing, annual and monthly toggles, plus the free-plan FAQ",
-   "measured_run_2026_11_30": "Same 124-character English prompt. The agent flow asked what shipped, declined to invent specifics, then built a 6-slide deck after placeholders were supplied: Weekly Status Update / What We Shipped / What Slipped / Analytics Dashboard: New Timeline / Decision 1: Contractor Hires for Q1 / Decision 2: Analytics Launch Date, with bullets and an editable 3-column timeline. ~2 min to outline, ~4 min to finished deck from the prompt. Free export worked: PPTX 1.9 MB (6 slides, editable tables) and PDF 1.3 MB (6 pages) — downloads/gamma-weekly-status-2026-11-30.pptx / .pdf. 'Made with GAMMA' badge on the cover; export panel warned '1 slide has overflowing content' and that layouts can shift in PowerPoint/Google Slides. Cost 14 of 400 credits (386 left).",
-   "honest_limit": "Free credits do not refill, the badge cannot be removed without Plus, the agent flow is slower than a one-shot prompt, and the AI illustrations are generic."
-  }
- ],
- "_updated": "2026-12-02 23:00 — Speak AI took the en hub hero for the 22:30 global short (first-person 12-min run: 3 speakers, 1,731 words, 1 of 69 sentences under 75%, 0.20 credits ≈ 20¢, names mis-heard and renaming gated); Taja returned to the collapsed list; the earlier 2026-12-02 14:50 Dev.to/Medium note is kept below",
- "_published_articles": [
-  {
-   "date": "2026-11-26 KST",
-   "title": "I ran the same 11-minute interview through Klap, quso.ai and OpusClip",
-   "devto": "https://dev.to/workcheatkeyai/i-ran-the-same-11-minute-interview-through-klap-qusoai-and-opusclip-db8",
-   "medium": "https://medium.com/@workcheatkeyai/i-ran-the-same-11-minute-interview-through-klap-quso-ai-and-opusclip-e5607b09781f",
-   "accounts": "dev.to/@workcheatkeyai (new, created 2026-11-26 via GitHub @phappyj) · medium.com/@workcheatkeyai (new, created 2026-11-26 via Google phappyj@gmail.com)",
-   "notes": "Same body on both; 3 comparison figures from the 2026-11-24 Klap vs OpusClip test; affiliate disclosure + Klap/quso links. OpusClip is not an affiliate (competitor) and is priced from opus.pro/pricing read 2026-11-26. Dev.to AI disclosure label: 'Some AI (AI-assisted)' (public page shows 'AI-assisted'); changed from 'Fully Autonomous' 2026-11-26 18:00 KST."
-  },
-  {
-   "date": "2026-11-27 KST",
-   "title": "Same Script, Two AI Video Tools: Fliki Exported While Pictory Was Still Rendering",
-   "devto": "https://dev.to/workcheatkeyai/same-script-two-ai-video-tools-fliki-exported-while-pictory-was-still-rendering-4c4f",
-   "medium": "https://medium.com/@workcheatkeyai/same-script-two-ai-video-tools-fliki-exported-while-pictory-was-still-rendering-bf90a01ef033",
-   "accounts": "dev.to/@workcheatkeyai · medium.com/@workcheatkeyai (both existing from 2026-11-26)",
-   "notes": "Same-day hands-on test of one 792-character script in both free tiers; measured exports (Fliki 1280x720 / 48.5 s / 5.9 MB, Pictory 1920x1080 / 56.8 s / 10.6 MB with auto title + end cards). Dev.to AI label: 'Some AI (AI-assisted)' (public page shows 'AI-assisted'). Medium topics Artificial Intelligence / Productivity / Video Marketing; canonical set to the Dev.to URL under Story settings > Advanced > Canonical link (verified saved); SEO description 132 chars. Medium body was imported from a temporary noindex page (phappyj.github.io/cheatkey/en/tmp/fliki-vs-pictory-2026-11-27.html) because Medium's editor drops markdown tables; that URL now meta-refreshes to the Dev.to article so Medium's auto 'Originally published at' footer still resolves. Checks: Dev.to curl 200; Medium 403 to curl (bot filter) but 200 through an anonymous text fetcher (r.jina.ai) and renders to a logged-out visitor.",
-   "screenshots": [
-    "downloads/devto-cheatkey-2026-11-27.png",
-    "downloads/medium-cheatkey-2026-11-27.png"
-   ],
-   "files": [
-    "downloads/uk-four-day-workweek-trial-results-revenue-stable-quit-rates-halved.mp4 (Fliki export)",
-    "downloads/the_four-day_workweek_started_as_a_headline_not_a_.mp4 (Pictory export)"
-   ]
-  },
-  {
-   "date": "2026-11-29 KST",
-   "title": "Klap vs Submagic: the Same 11-Minute Interview, 6 Clips vs 22",
-   "devto": "https://dev.to/workcheatkeyai/klap-vs-submagic-the-same-11-minute-interview-6-clips-vs-22-1co",
-   "medium": "https://medium.com/@workcheatkeyai/klap-vs-submagic-the-same-11-minute-interview-6-clips-vs-22-edf7bc6a7262",
-   "notes": "Fresh hands-on: Submagic Magic Clips on the same 11:42 interview on a new no-card trial account (22 clips, 92%→89%, export blocked) against Klap's 24 Nov 6-clip run re-read on 29 Nov. Medium was imported from a temporary noindex page (phappyj.github.io/cheatkey/en/tmp/klap-vs-submagic-2026-11-29-v2.html) because Medium's importer mangles markdown tables — the two comparison tables were rendered to PNG and embedded so they survive; canonical set to the Dev.to URL and verified ('Canonical link successfully updated'). Dev.to AI label: 'Some AI (AI-assisted)', tags ai/video/productivity/tools, cover image uploads/… (downloads/cheatkey-article-cover-klap-vs-submagic-2026-11-29.png).",
-   "screenshots": [
-    "downloads/devto-klap-vs-submagic-2026-11-29.png",
-    "downloads/medium-klap-vs-submagic-2026-11-29.png"
-   ]
-  },
-  {
-   "date": "2026-11-30 KST",
-   "title": "Decktopus vs Gamma: One Monday Status Deck, and Only One Tool Let Me Download It",
-   "devto": "https://dev.to/workcheatkeyai/decktopus-vs-gamma-one-monday-status-deck-and-only-one-tool-let-me-download-it-1jc6",
-   "medium": "https://medium.com/@workcheatkeyai/decktopus-vs-gamma-one-monday-status-deck-and-only-one-tool-let-me-download-it-4dfd3d04effc",
-   "notes": "Same 124-character prompt on free accounts, no card, 30 Nov 2026. Decktopus: 6-slide outline in ~30 s, then 'Upgrade to keep creating' with a 0 balance (no free plan); Gamma: 400 signup credits, asked clarifying questions, 6-slide deck, PPTX + PDF exported on free with a badge, 14 credits used. Dev.to AI label: 'Some AI (AI-assisted)', tags ai/productivity/tooling, cover = two real screenshots (downloads/cheatkey-article-cover-decktopus-vs-gamma-2026-11-30.png). Medium imported from a temporary noindex page (phappyj.github.io/cheatkey/en/tmp/decktopus-vs-gamma-2026-11-30-v2.html) with the three tables rendered to PNG; canonical set to the Dev.to URL and verified on the published page; topics Artificial Intelligence + Productivity; SEO description 142 chars. A first import (older draft) was deleted after the body was re-aligned with the published Dev.to text. Temp pages now meta-refresh to the Dev.to article. Checks: Dev.to curl 200; Medium serves logged-out visitors (curl is blocked by Cloudflare). Screens: downloads/devto-decktopus-vs-gamma-2026-11-30.png, downloads/medium-decktopus-vs-gamma-2026-11-30.png"
-  },
-  {
-   "date": "2026-12-02 KST",
-   "title": "Same 12-Minute Recording, Three AI Note-Takers: What Otter, Fireflies and Speak AI Really Cost",
-   "devto": "https://dev.to/workcheatkeyai/same-12-minute-recording-three-ai-note-takers-what-otter-fireflies-and-speak-ai-really-cost-2f5n",
-   "medium": "https://medium.com/@workcheatkeyai/same-12-minute-recording-three-ai-note-takers-what-otter-fireflies-and-speak-ai-really-cost-597d6bf67970",
-   "notes": "First measured three-way meeting-notes test: the same 12:00 slice (10:00-22:00) of Nature's Past ep. 73 (CC BY-NC-ND 4.0) uploaded to a new Speak AI trial (0.20 credits quoted, 0.8 left, 3 speakers, 1,731 words, 21 timed blocks, 1 of 69 sentences under 75%) and to a new Otter account (signup lands on a 7-day Pro trial with 10 imports; Basic afterwards = 300 min/mo shared, 30 min/file, 3 lifetime imports, mp3/txt only). Fireflies priced from its page only (Free = 400 min/team storage, 2 h limit, 30 AI credits) and NOT run, because its Google sign-in asks for calendar.readonly. Prices on all three pricing pages read 2026-12-02. Dev.to AI label 'Some AI (AI-assisted)', tags ai/saas/productivity/tools, cover downloads/cheatkey-article-cover-meeting-notes-2026-12-02.png. Medium imported from phappyj.github.io/cheatkey/en/tmp/meeting-notes-2026-12-02-v2.html with the three tables as PNG (en/tmp/meeting-notes-table-1..3.png); canonical set to the Dev.to URL ('Canonical link successfully updated'); topics Artificial Intelligence / Productivity / Tools; subtitle 131 chars; SEO description 149 chars; a first import whose body lost a few words in a cleanup was deleted. Both temp pages now meta-refresh to the Dev.to article. Checks: Dev.to curl 200; Medium curl 403 (Cloudflare bot filter) but the story is listed in the public RSS feed medium.com/feed/@workcheatkeyai fetched anonymously (200). Screens: downloads/devto-2026-12-02.png, downloads/medium-2026-12-02.png"
-  }
- ]
+  ],
+  "_updated": "2026-12-03 09:10 — Chatbase active (Dub partner, 30%/1yr, link.chatbase.co/park-hee-jae); pricing/terms measured for tip-016; no free plan, 7-day trial with card. Previous 2026-12-02 23:00 Speak AI hero note kept below.",
+  "_published_articles": [
+    {
+      "date": "2026-11-26 KST",
+      "title": "I ran the same 11-minute interview through Klap, quso.ai and OpusClip",
+      "devto": "https://dev.to/workcheatkeyai/i-ran-the-same-11-minute-interview-through-klap-qusoai-and-opusclip-db8",
+      "medium": "https://medium.com/@workcheatkeyai/i-ran-the-same-11-minute-interview-through-klap-quso-ai-and-opusclip-e5607b09781f",
+      "accounts": "dev.to/@workcheatkeyai (new, created 2026-11-26 via GitHub @phappyj) · medium.com/@workcheatkeyai (new, created 2026-11-26 via Google phappyj@gmail.com)",
+      "notes": "Same body on both; 3 comparison figures from the 2026-11-24 Klap vs OpusClip test; affiliate disclosure + Klap/quso links. OpusClip is not an affiliate (competitor) and is priced from opus.pro/pricing read 2026-11-26. Dev.to AI disclosure label: 'Some AI (AI-assisted)' (public page shows 'AI-assisted'); changed from 'Fully Autonomous' 2026-11-26 18:00 KST."
+    },
+    {
+      "date": "2026-11-27 KST",
+      "title": "Same Script, Two AI Video Tools: Fliki Exported While Pictory Was Still Rendering",
+      "devto": "https://dev.to/workcheatkeyai/same-script-two-ai-video-tools-fliki-exported-while-pictory-was-still-rendering-4c4f",
+      "medium": "https://medium.com/@workcheatkeyai/same-script-two-ai-video-tools-fliki-exported-while-pictory-was-still-rendering-bf90a01ef033",
+      "accounts": "dev.to/@workcheatkeyai · medium.com/@workcheatkeyai (both existing from 2026-11-26)",
+      "notes": "Same-day hands-on test of one 792-character script in both free tiers; measured exports (Fliki 1280x720 / 48.5 s / 5.9 MB, Pictory 1920x1080 / 56.8 s / 10.6 MB with auto title + end cards). Dev.to AI label: 'Some AI (AI-assisted)' (public page shows 'AI-assisted'). Medium topics Artificial Intelligence / Productivity / Video Marketing; canonical set to the Dev.to URL under Story settings > Advanced > Canonical link (verified saved); SEO description 132 chars. Medium body was imported from a temporary noindex page (phappyj.github.io/cheatkey/en/tmp/fliki-vs-pictory-2026-11-27.html) because Medium's editor drops markdown tables; that URL now meta-refreshes to the Dev.to article so Medium's auto 'Originally published at' footer still resolves. Checks: Dev.to curl 200; Medium 403 to curl (bot filter) but 200 through an anonymous text fetcher (r.jina.ai) and renders to a logged-out visitor.",
+      "screenshots": [
+        "downloads/devto-cheatkey-2026-11-27.png",
+        "downloads/medium-cheatkey-2026-11-27.png"
+      ],
+      "files": [
+        "downloads/uk-four-day-workweek-trial-results-revenue-stable-quit-rates-halved.mp4 (Fliki export)",
+        "downloads/the_four-day_workweek_started_as_a_headline_not_a_.mp4 (Pictory export)"
+      ]
+    },
+    {
+      "date": "2026-11-29 KST",
+      "title": "Klap vs Submagic: the Same 11-Minute Interview, 6 Clips vs 22",
+      "devto": "https://dev.to/workcheatkeyai/klap-vs-submagic-the-same-11-minute-interview-6-clips-vs-22-1co",
+      "medium": "https://medium.com/@workcheatkeyai/klap-vs-submagic-the-same-11-minute-interview-6-clips-vs-22-edf7bc6a7262",
+      "notes": "Fresh hands-on: Submagic Magic Clips on the same 11:42 interview on a new no-card trial account (22 clips, 92%→89%, export blocked) against Klap's 24 Nov 6-clip run re-read on 29 Nov. Medium was imported from a temporary noindex page (phappyj.github.io/cheatkey/en/tmp/klap-vs-submagic-2026-11-29-v2.html) because Medium's importer mangles markdown tables — the two comparison tables were rendered to PNG and embedded so they survive; canonical set to the Dev.to URL and verified ('Canonical link successfully updated'). Dev.to AI label: 'Some AI (AI-assisted)', tags ai/video/productivity/tools, cover image uploads/… (downloads/cheatkey-article-cover-klap-vs-submagic-2026-11-29.png).",
+      "screenshots": [
+        "downloads/devto-klap-vs-submagic-2026-11-29.png",
+        "downloads/medium-klap-vs-submagic-2026-11-29.png"
+      ]
+    },
+    {
+      "date": "2026-11-30 KST",
+      "title": "Decktopus vs Gamma: One Monday Status Deck, and Only One Tool Let Me Download It",
+      "devto": "https://dev.to/workcheatkeyai/decktopus-vs-gamma-one-monday-status-deck-and-only-one-tool-let-me-download-it-1jc6",
+      "medium": "https://medium.com/@workcheatkeyai/decktopus-vs-gamma-one-monday-status-deck-and-only-one-tool-let-me-download-it-4dfd3d04effc",
+      "notes": "Same 124-character prompt on free accounts, no card, 30 Nov 2026. Decktopus: 6-slide outline in ~30 s, then 'Upgrade to keep creating' with a 0 balance (no free plan); Gamma: 400 signup credits, asked clarifying questions, 6-slide deck, PPTX + PDF exported on free with a badge, 14 credits used. Dev.to AI label: 'Some AI (AI-assisted)', tags ai/productivity/tooling, cover = two real screenshots (downloads/cheatkey-article-cover-decktopus-vs-gamma-2026-11-30.png). Medium imported from a temporary noindex page (phappyj.github.io/cheatkey/en/tmp/decktopus-vs-gamma-2026-11-30-v2.html) with the three tables rendered to PNG; canonical set to the Dev.to URL and verified on the published page; topics Artificial Intelligence + Productivity; SEO description 142 chars. A first import (older draft) was deleted after the body was re-aligned with the published Dev.to text. Temp pages now meta-refresh to the Dev.to article. Checks: Dev.to curl 200; Medium serves logged-out visitors (curl is blocked by Cloudflare). Screens: downloads/devto-decktopus-vs-gamma-2026-11-30.png, downloads/medium-decktopus-vs-gamma-2026-11-30.png"
+    },
+    {
+      "date": "2026-12-02 KST",
+      "title": "Same 12-Minute Recording, Three AI Note-Takers: What Otter, Fireflies and Speak AI Really Cost",
+      "devto": "https://dev.to/workcheatkeyai/same-12-minute-recording-three-ai-note-takers-what-otter-fireflies-and-speak-ai-really-cost-2f5n",
+      "medium": "https://medium.com/@workcheatkeyai/same-12-minute-recording-three-ai-note-takers-what-otter-fireflies-and-speak-ai-really-cost-597d6bf67970",
+      "notes": "First measured three-way meeting-notes test: the same 12:00 slice (10:00-22:00) of Nature's Past ep. 73 (CC BY-NC-ND 4.0) uploaded to a new Speak AI trial (0.20 credits quoted, 0.8 left, 3 speakers, 1,731 words, 21 timed blocks, 1 of 69 sentences under 75%) and to a new Otter account (signup lands on a 7-day Pro trial with 10 imports; Basic afterwards = 300 min/mo shared, 30 min/file, 3 lifetime imports, mp3/txt only). Fireflies priced from its page only (Free = 400 min/team storage, 2 h limit, 30 AI credits) and NOT run, because its Google sign-in asks for calendar.readonly. Prices on all three pricing pages read 2026-12-02. Dev.to AI label 'Some AI (AI-assisted)', tags ai/saas/productivity/tools, cover downloads/cheatkey-article-cover-meeting-notes-2026-12-02.png. Medium imported from phappyj.github.io/cheatkey/en/tmp/meeting-notes-2026-12-02-v2.html with the three tables as PNG (en/tmp/meeting-notes-table-1..3.png); canonical set to the Dev.to URL ('Canonical link successfully updated'); topics Artificial Intelligence / Productivity / Tools; subtitle 131 chars; SEO description 149 chars; a first import whose body lost a few words in a cleanup was deleted. Both temp pages now meta-refresh to the Dev.to article. Checks: Dev.to curl 200; Medium curl 403 (Cloudflare bot filter) but the story is listed in the public RSS feed medium.com/feed/@workcheatkeyai fetched anonymously (200). Screens: downloads/devto-2026-12-02.png, downloads/medium-2026-12-02.png"
+    }
+  ]
 }
