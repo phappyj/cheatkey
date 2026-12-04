@@ -648,7 +648,7 @@
           "best": false
         }
       ],
-      "views": 708
+      "views": 704
     },
     {
       "id": "deal-018",
@@ -717,7 +717,7 @@
           "best": false
         }
       ],
-      "views": 1035
+      "views": 1044
     },
     {
       "id": "deal-017",
@@ -1587,7 +1587,7 @@
           "best": false
         }
       ],
-      "views": 1180
+      "views": 1184
     },
     {
       "id": "deal-005",
@@ -1947,5 +1947,5 @@
       "views": 183
     }
   ],
-  "viewsAsOf": "2026-12-04"
+  "viewsAsOf": "2026-12-05"
 }
