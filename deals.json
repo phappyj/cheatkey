@@ -509,7 +509,8 @@
           "cons": "판매자 배송 · 상품평 적음",
           "best": false
         }
-      ]
+      ],
+      "views": 199
     },
     {
       "id": "deal-021",
@@ -578,7 +579,7 @@
           "best": false
         }
       ],
-      "views": 1050
+      "views": 1051
     },
     {
       "id": "deal-020",
@@ -647,7 +648,7 @@
           "best": false
         }
       ],
-      "views": 267
+      "views": 268
     },
     {
       "id": "deal-019",
@@ -716,7 +717,7 @@
           "best": false
         }
       ],
-      "views": 704
+      "views": 705
     },
     {
       "id": "deal-018",
@@ -785,7 +786,7 @@
           "best": false
         }
       ],
-      "views": 1044
+      "views": 1046
     },
     {
       "id": "deal-017",
@@ -1655,7 +1656,7 @@
           "best": false
         }
       ],
-      "views": 1184
+      "views": 1186
     },
     {
       "id": "deal-005",
@@ -2015,5 +2016,5 @@
       "views": 183
     }
   ],
-  "viewsAsOf": "2026-12-05"
+  "viewsAsOf": "2026-12-06"
 }
