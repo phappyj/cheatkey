@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "tips": [
   {
    "id": "tip-016",
@@ -509,7 +509,8 @@
      "cons": "2020년 모델 · 무선 4~5시간",
      "best": false
     }
-   ]
+   ],
+   "views": 164
   },
   {
    "id": "deal-022",
@@ -578,7 +579,7 @@
      "best": false
     }
    ],
-   "views": 198
+   "views": 202
   },
   {
    "id": "deal-021",
@@ -716,7 +717,7 @@
      "best": false
     }
    ],
-   "views": 271
+   "views": 272
   },
   {
    "id": "deal-019",
@@ -854,7 +855,7 @@
      "best": false
     }
    ],
-   "views": 1047
+   "views": 1049
   },
   {
    "id": "deal-017",
@@ -923,7 +924,7 @@
      "best": false
     }
    ],
-   "views": 372
+   "views": 373
   },
   {
    "id": "deal-016",
@@ -1572,7 +1573,7 @@
      "best": false
     }
    ],
-   "views": 372
+   "views": 373
   },
   {
    "id": "deal-007",
@@ -1724,7 +1725,7 @@
      "best": false
     }
    ],
-   "views": 1187
+   "views": 1188
   },
   {
    "id": "deal-005",
@@ -2081,8 +2082,8 @@
      "best": false
     }
    ],
-   "views": 183
+   "views": 184
   }
  ],
- "viewsAsOf": "2026-12-07"
+ "viewsAsOf": "2026-12-08"
 }
