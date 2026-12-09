@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>월말 취합 자동화 Make.com 사용법 — 파일 12개 대신 시트 한 장(무료 1,000크레딧) | 직장인 치트키</title>
+<meta name="description" content="팀원이 한 구글시트에 입력하면 새 행이 생기는 대로 Make가 취합 시트에 한 줄씩 쌓습니다. 2026-12-10 make.com 요금 페이지에서 확인한 무료 1,000크레딧·최소 15분 간격, Core 월 결제 $12(1,000크레딧당 $1.20), 행 1건당 2크레딧이면 월 500행까지 무료라는 계산과 엑셀 첨부를 자동으로 합치지는 못한다는 한계까지 정리했습니다.">
+<meta name="theme-color" content="#F8F9FA">
+<link rel="canonical" href="https://phappyj.github.io/cheatkey/tips/tip-018.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="직장인 치트키">
+<meta property="og:title" content="월말 취합 자동화 Make.com 사용법 — 파일 12개 대신 시트 한 장(무료 1,000크레딧) | 직장인 치트키">
+<meta property="og:description" content="팀원이 한 구글시트에 입력하면 새 행이 생기는 대로 Make가 취합 시트에 한 줄씩 쌓습니다. 2026-12-10 make.com 요금 페이지에서 확인한 무료 1,000크레딧·최소 15분 간격, Core 월 결제 $12(1,000크레딧당 $1.20), 행 1건당 2크레딧이면 월 500행까지 무료라는 계산과 엑셀 첨부를 자동으로 합치지는 못한다는 한계까지 정리했습니다.">
+<meta property="og:url" content="https://phappyj.github.io/cheatkey/tips/tip-018.html">
+<meta property="og:image" content="https://phappyj.github.io/cheatkey/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="월말 취합 자동화 Make.com 사용법 — 파일 12개 대신 시트 한 장(무료 1,000크레딧) | 직장인 치트키">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="월말 취합 자동화 Make.com 사용법 — 파일 12개 대신 시트 한 장(무료 1,000크레딧) | 직장인 치트키">
+<meta name="twitter:description" content="팀원이 한 구글시트에 입력하면 새 행이 생기는 대로 Make가 취합 시트에 한 줄씩 쌓습니다. 2026-12-10 make.com 요금 페이지에서 확인한 무료 1,000크레딧·최소 15분 간격, Core 월 결제 $12(1,000크레딧당 $1.20), 행 1건당 2크레딧이면 월 500행까지 무료라는 계산과 엑셀 첨부를 자동으로 합치지는 못한다는 한계까지 정리했습니다.">
+<meta name="twitter:image" content="https://phappyj.github.io/cheatkey/og.png">
+<meta property="article:published_time" content="2026-12-10T08:30:00+09:00">
+<meta property="article:section" content="AI 치트키">
+<meta property="article:modified_time" content="2026-12-10T08:30:00+09:00">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23FFFFFF'/><text x='50' y='73' font-size='58' text-anchor='middle'>⚡</text></svg>">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --bg:#F8F9FA; --card:#FFFFFF; --line:#EAECEF; --line-2:#F1F2F4;
+    --ink:#111827; --ink-2:#6B7280; --ink-3:#9CA3AF;
+    --navy:#0F172A; --navy-2:#1E293B;
+    --mint:#0E9F6E; --mint-deep:#0B7A55; --mint-soft:#ECFDF5; --mint-line:#BBF0DD;
+    --coral:#F04438; --radius:18px; --max:560px;
+    --shadow:0 1px 2px rgba(17,24,39,.04), 0 10px 28px -20px rgba(17,24,39,.18);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  html{background:var(--bg);scroll-behavior:smooth}
+  body{
+    background:var(--bg); color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",Roboto,sans-serif;
+    font-size:16px; line-height:1.55; letter-spacing:-0.012em;
+    -webkit-font-smoothing:antialiased; min-height:100dvh; word-break:keep-all;
+  }
+  a{color:inherit}
+  .nav{position:sticky;top:0;z-index:30;background:rgba(248,249,250,.9);
+    -webkit-backdrop-filter:saturate(160%) blur(14px);backdrop-filter:saturate(160%) blur(14px);
+    border-bottom:1px solid rgba(17,24,39,.06)}
+  .nav-in{max-width:var(--max);margin:0 auto;display:flex;align-items:center;gap:10px;
+    padding:calc(9px + env(safe-area-inset-top)) 18px 9px}
+  .brand{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:800;
+    letter-spacing:-0.02em;color:var(--ink);text-decoration:none;white-space:nowrap}
+  .brand .bolt{font-size:13px;line-height:1}
+  .nav .chip{margin-left:auto;display:inline-flex;align-items:center;font-size:11.5px;font-weight:700;
+    color:var(--ink-2);background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:5px 10px;text-decoration:none;white-space:nowrap}
+  .nav .chip:active{background:#F3F4F6}
+  .shell{max-width:var(--max);margin:0 auto;padding:0 18px 72px}
+  .crumb{display:flex;padding:14px 2px 0;font-size:12px;font-weight:700;color:var(--ink-2);
+    text-decoration:none;align-items:center;gap:5px}
+  .crumb .arw{color:var(--mint)}
+  .article{background:var(--card);border:1px solid var(--line);border-radius:22px;
+    box-shadow:var(--shadow);padding:20px 18px 18px;margin-top:10px}
+  .tag{display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:.05em;
+    color:var(--mint);background:var(--mint-soft);border:1px solid var(--mint-line);
+    border-radius:999px;padding:3px 9px;margin-bottom:11px}
+  h1{font-size:24px;line-height:1.34;font-weight:800;letter-spacing:-0.045em;margin:0 0 9px}
+  h1 .accent{color:var(--mint)}
+  .lede{margin:0 0 12px;color:var(--ink-2);font-size:13.2px;font-weight:500;line-height:1.62}
+  .meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:11px;font-weight:600;
+    color:var(--ink-3);padding-bottom:15px;border-bottom:1px solid var(--line-2)}
+  .meta .dot{color:#D1D5DB}
+  h2{display:flex;align-items:center;gap:8px;font-size:15.5px;font-weight:800;
+    letter-spacing:-0.03em;margin:24px 0 11px;line-height:1.3}
+  h2 .k{flex:0 0 auto;font-size:10px;font-weight:800;color:var(--mint);letter-spacing:.06em}
+  .steps{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+  .steps li{display:flex;align-items:flex-start;gap:10px;background:#FAFBFC;
+    border:1px solid var(--line-2);border-radius:12px;padding:11px 12px}
+  .steps .num{flex:0 0 21px;height:21px;border-radius:6px;background:#EEF0F3;color:var(--navy);
+    font-weight:800;font-size:11px;display:grid;place-items:center;margin-top:1px;
+    font-variant-numeric:tabular-nums}
+  .steps .body{min-width:0}
+  .steps .k{display:block;font-size:9.5px;font-weight:800;color:var(--mint);letter-spacing:.04em;margin-bottom:3px}
+  .steps .v{font-size:13.4px;font-weight:600;color:#374151;line-height:1.5}
+  .prompt{background:#F7F8FA;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .prompt-bar{display:flex;align-items:center;gap:8px;padding:8px 10px 8px 12px;
+    border-bottom:1px solid var(--line);background:#FCFCFD}
+  .prompt-bar .plabel{font-size:9px;font-weight:800;letter-spacing:.1em;color:var(--ink-3);text-transform:uppercase}
+  .prompt-bar .copy{margin-left:auto;appearance:none;border:1px solid var(--navy);background:var(--navy);
+    color:#fff;font:inherit;font-size:11.5px;font-weight:700;letter-spacing:-0.01em;
+    padding:7px 11px;border-radius:9px;cursor:pointer;display:inline-flex;align-items:center;gap:5px}
+  .prompt-bar .copy:active{transform:scale(.97)}
+  .prompt-bar .copy svg{width:12px;height:12px;color:#6EE7B7}
+  .prompt-bar .copy.done{background:var(--mint);border-color:var(--mint)}
+  .prompt-body{margin:0;padding:12px 13px 14px;font-family:inherit;font-size:12.6px;line-height:1.72;
+    color:#3F4753;white-space:pre-wrap;word-break:break-word}
+  .prompt-foot{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:9px}
+  .prompt-foot a{font-size:11.5px;font-weight:700;color:var(--ink-2);text-decoration:none;
+    border-bottom:1px solid var(--line);padding-bottom:1px}
+  .prompt-foot span{font-size:10.5px;color:var(--ink-3);font-weight:600}
+  .note{background:linear-gradient(180deg,#F7FCF9 0%,#F2FAF6 100%);border:1px solid #DCF3E8;
+    border-radius:14px;padding:13px 14px;margin:0}
+  .note .label{display:block;font-size:9.5px;font-weight:800;letter-spacing:.06em;
+    color:var(--mint-deep);margin-bottom:6px;text-transform:uppercase}
+  .note p{margin:0;font-size:12.4px;line-height:1.7;color:#42554C;font-weight:500}
+  .cta{display:block;margin-top:20px;text-decoration:none;background:var(--navy);color:#fff;
+    border-radius:15px;padding:15px 16px;box-shadow:0 14px 30px -22px rgba(15,23,42,.9)}
+  .cta:active{transform:scale(.99)}
+  .cta .lbl{display:block;font-size:9.5px;font-weight:800;letter-spacing:.08em;color:#6EE7B7;margin-bottom:5px}
+  .cta .txt{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:800;line-height:1.4;letter-spacing:-0.02em}
+  .cta .txt svg{flex:0 0 auto;width:15px;height:15px;color:#6EE7B7}
+  .fine{margin:8px 1px 0;font-size:10.5px;line-height:1.6;color:var(--ink-3);font-weight:500}
+  /* ── 첫 화면 히어로 CTA (모바일 첫 화면에서 바로 눌리는 1탭 버튼) ── */
+  .hero{margin:14px 0 2px;padding:13px 13px 12px;border:1px solid var(--mint-line);
+    border-radius:16px;background:linear-gradient(180deg,#F7FDFA 0%,#EFFAF5 100%)}
+  .hero .hc-k{display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:.06em;
+    color:var(--mint-deep);background:#fff;border:1px solid var(--mint-line);
+    border-radius:999px;padding:3px 8px;margin-bottom:8px}
+  .hero .hc-result{margin:0 0 11px;font-size:14.2px;font-weight:800;line-height:1.5;
+    letter-spacing:-0.035em;color:var(--ink)}
+  .hero-btn{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;
+    min-height:52px;padding:14px 15px;border:0;border-radius:13px;background:var(--mint-deep);
+    color:#fff;font:inherit;font-size:14.5px;font-weight:800;letter-spacing:-0.025em;
+    text-align:center;text-decoration:none;cursor:pointer;
+    box-shadow:0 10px 22px -14px rgba(11,122,85,.85)}
+  .hero-btn:active{transform:scale(.99)}
+  .hero-btn svg{flex:0 0 auto;width:15px;height:15px;color:#A7F3D0}
+  .hc-fine{margin:8px 1px 0;font-size:10.5px;line-height:1.55;color:#55655D;font-weight:600}
+  .hc-fine .aff{color:var(--ink-3);font-weight:600}
+  .mini-cta{display:flex;align-items:center;gap:8px;margin:9px 0 0;padding:11px 13px;
+    background:#fff;border:1px solid var(--mint-line);border-radius:12px;text-decoration:none}
+  .mini-cta:active{background:var(--mint-soft)}
+  .mini-cta .t{min-width:0;font-size:12.4px;font-weight:700;color:#374151;line-height:1.45;
+    letter-spacing:-0.02em}
+  .mini-cta .go{margin-left:auto;flex:0 0 auto;font-size:11.5px;font-weight:800;
+    color:var(--mint-deep);white-space:nowrap}
+  .more{margin-top:26px}
+  .more-head{display:flex;align-items:baseline;gap:8px;margin-bottom:10px;padding:0 2px}
+  .more-head b{font-size:13px;font-weight:800;letter-spacing:-0.03em}
+  .more-head a{margin-left:auto;font-size:11px;font-weight:700;color:var(--ink-2);text-decoration:none}
+  .more-list{display:grid;gap:8px}
+  .more-list a{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);
+    border-radius:14px;padding:13px 14px;box-shadow:0 1px 2px rgba(17,24,39,.03)}
+  .more-list a:active{border-color:#D8DBE0}
+  .more-list .t{display:block;font-size:13px;font-weight:800;letter-spacing:-0.03em;line-height:1.4;margin-bottom:3px}
+  .more-list .t .accent{color:var(--mint)}
+  .more-list .s{display:block;font-size:11px;font-weight:600;color:var(--ink-3)}
+  .back{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:22px;
+    text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:14px;font-size:12.5px;font-weight:800;color:var(--ink)}
+  .back .arw{color:var(--mint)}
+  footer{margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
+  .disclosure{font-size:11px;line-height:1.75;color:#6B7280;font-weight:500;
+    background:#F3F4F6;border-radius:12px;padding:12px 14px;margin:0}
+  .disclosure + .disclosure{margin-top:8px}
+  .colophon{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
+    margin-top:14px;font-size:10.5px;color:var(--ink-3);font-weight:500}
+  .privacy-line{margin:8px 0 0;font-size:10.5px;font-weight:600}
+  .privacy-line a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--line)}
+  .dot-sep{margin:0 4px;color:var(--ink-3)}
+  .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,14px);opacity:0;
+    pointer-events:none;background:var(--navy);color:#fff;font-size:12px;font-weight:700;
+    padding:10px 16px;border-radius:999px;transition:opacity .18s ease,transform .18s ease;z-index:60}
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+
+  /* ── 목록(/tips/) ── */
+  .list-head{background:var(--card);border:1px solid var(--line);border-radius:22px;
+    box-shadow:var(--shadow);padding:20px 18px 18px;margin-top:10px}
+  .list-head h1{margin-bottom:8px}
+  .list-head .lede{margin:0}
+  .tlist{display:grid;gap:10px;margin-top:16px}
+  .tlist a{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);
+    border-radius:16px;padding:15px 15px 14px;box-shadow:0 1px 2px rgba(17,24,39,.03)}
+  .tlist a:active{border-color:#D8DBE0}
+  .tlist .no{font-size:10px;font-weight:800;letter-spacing:.06em;color:var(--mint);margin-bottom:6px;display:block}
+  .tlist .t{display:block;font-size:15.5px;font-weight:800;letter-spacing:-0.04em;line-height:1.38;margin-bottom:5px}
+  .tlist .t .accent{color:var(--mint)}
+  .tlist .s{display:block;font-size:12px;line-height:1.6;color:var(--ink-2);font-weight:500}
+  .tlist .g{display:block;margin-top:8px;font-size:10.5px;font-weight:700;color:var(--ink-3)}
+  @media (min-width:520px){
+    h1{font-size:26px}
+    .article{padding:24px 22px 20px}
+  }
+</style>
+<!-- Google Analytics 4 (Work Cheatkey · G-E23M7R0R8N) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E23M7R0R8N"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-E23M7R0R8N');
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://phappyj.github.io/cheatkey/tips/tip-018.html#article",
+      "headline": "월말 취합 자동화 Make.com 사용법 — 파일 12개 대신 시트 한 장(무료 1,000크레딧) | 직장인 치트키",
+      "description": "팀원이 한 구글시트에 입력하면 새 행이 생기는 대로 Make가 취합 시트에 한 줄씩 쌓습니다. 2026-12-10 make.com 요금 페이지에서 확인한 무료 1,000크레딧·최소 15분 간격, Core 월 결제 $12(1,000크레딧당 $1.20), 행 1건당 2크레딧이면 월 500행까지 무료라는 계산과 엑셀 첨부를 자동으로 합치지는 못한다는 한계까지 정리했습니다.",
+      "datePublished": "2026-12-10T08:30:00+09:00",
+      "dateModified": "2026-12-10T08:30:00+09:00",
+      "inLanguage": "ko-KR",
+      "image": [
+        "https://phappyj.github.io/cheatkey/og.png"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "직장인 치트키",
+        "url": "https://phappyj.github.io/cheatkey/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "직장인 치트키",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://phappyj.github.io/cheatkey/og.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://phappyj.github.io/cheatkey/tips/tip-018.html"
+      },
+      "articleSection": "AI · 엑셀·취합",
+      "keywords": "AI · 엑셀·취합, 월말 취합 2시간, 파일 12개 대신 시트 한 장, Make.com"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://phappyj.github.io/cheatkey/tips/tip-018.html#howto",
+      "name": "월말 취합 2시간, 파일 12개 대신 시트 한 장",
+      "description": "팀원은 한 구글시트에 입력만 하고, 새 행이 생기면 Make가 15분 안에 취합 시트에 한 줄씩 쌓습니다. 무료 플랜은 월 1,000크레딧·최소 15분 간격이고, 행 1건에 2크레딧(새 행 감지 + 행 추가)이라 월 500행까지 공짜입니다.",
+      "inLanguage": "ko-KR",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "입력은 한 시트로 모으기",
+          "text": "취합 파일을 메일로 받지 말고, 구글시트 하나에 '입력' 탭을 만들고 팀원이 직접 쓰게 합니다. 열은 제출일·이름·항목·금액·메모 다섯 개면 충분하고, 공유는 '편집자'로 줍니다. 여러 명이 같은 시트를 동시에 고쳐도 구글시트는 바로 반영되니, 예전처럼 파일을 모아 붙이는 일이 사라집니다. 계속 엑셀 파일로 받는 팀이면 받은 파일을 [파일 > 가져오기 > 업로드]로 한 번만 시트에 옮겨 두면 그다음부터는 같은 흐름을 탑니다. 이때 취합 시트와 열 이름을 똑같이 맞춰 두는 게 3단계의 전제입니다."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Make에서 '새 행 감지' 연결",
+          "text": "Make에서 새 시나리오를 열고 Google Sheets > Watch New Rows를 첫 모듈로 놓습니다. Spreadsheet는 입력 파일, Sheet는 입력 탭, Table contains headers는 Yes, Limit은 10 정도로 둡니다. 이 모듈은 15분마다 시트를 확인하는 방식이라, 무료 플랜의 최소 실행 간격 15분과 똑같이 맞물립니다 — 입력하고 최대 15분 뒤에 반영된다는 뜻이고, Core부터는 1분까지 줄일 수 있습니다. 새 행이 여러 개 쌓여 있으면 행마다 따로 처리되고 크레딧도 행마다 나갑니다."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "'행 추가'와 알림 붙이기",
+          "text": "두 번째 모듈은 Google Sheets > Add a Row. 취합 시트를 고르고 열 이름에 2단계에서 받은 값을 순서대로 매핑하면, 입력되는 대로 취합 표 맨 아래에 한 줄씩 붙습니다. 마지막에 Slack > Send a Message(또는 Gmail > Send an Email)를 붙이면 '김대리 교통비 48,000원 취합됨'처럼 알림까지 갑니다. 설정을 마치면 Run once로 한 번 돌려 취합 시트에 줄이 제대로 들어가는지 눈으로 확인하고 켜세요. 크레딧은 감지 1 + 추가 1 = 행당 2, 알림까지 붙이면 3이라 무료 1,000크레딧으로 월 300~500행입니다."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "직장인 치트키",
+          "item": "https://phappyj.github.io/cheatkey/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AI 치트키 전체",
+          "item": "https://phappyj.github.io/cheatkey/tips/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "월말 취합 2시간, 파일 12개 대신 시트 한 장"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../"><span class="bolt">⚡</span>직장인 치트키</a>
+    <a class="chip" href="../">허브로</a>
+  </div>
+</div>
+
+<div class="shell">
+  <a class="crumb" href="../"><span class="arw">←</span> 직장인 치트키 전체 허브로</a>
+
+  <main>
+    <article class="article">
+      <span class="tag">AI · 엑셀·취합 · 18</span>
+      <h1>월말 취합 2시간, <span class="accent">파일 12개</span> 대신 <span class="accent">시트 한 장</span></h1>
+      <p class="lede">팀원은 한 구글시트에 입력만 하고, 새 행이 생기면 Make가 15분 안에 취합 시트에 한 줄씩 쌓습니다. 무료 플랜은 월 1,000크레딧·최소 15분 간격이고, 행 1건에 2크레딧(새 행 감지 + 행 추가)이라 월 500행까지 공짜입니다. 다만 메일로 온 엑셀 첨부를 자동으로 읽어 합치는 건 이 방식으로는 안 됩니다 — 사람이 한 시트에 모으는 것까지가 이 자동화의 몫입니다.</p>
+      <div class="meta">
+        <span>2026. 12. 10.</span>
+        <span class="dot">·</span>
+        <span>읽는 데 4분</span>
+        <span class="dot">·</span>
+        <span>프롬프트 1탭 복사</span>
+      </div>
+
+      <section class="hero" aria-label="바로 시작하기">
+        <span class="hc-k">이 툴이 해주는 것</span>
+        <p class="hc-result">월말 취합 → 새 행이 들어오면 취합표에 한 줄씩</p>
+        <a class="hero-btn" href="https://www.make.com/en/register?pc=cheatkey" target="_blank" rel="noopener sponsored" data-aff="Make.com" data-cat="AI Tips" data-id="tip-018" data-loc="tip_hero_cta"><span>Make 무료로 시작하기</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <p class="hc-fine"><span class="aff">제휴 링크</span> · 무료 월 1,000크레딧·15분 간격 · 행 1건당 2크레딧이면 월 500행</p>
+      </section>
+
+      <h2><span class="k">01</span>3단계면 끝</h2>
+      <ol class="steps"><li><span class="num">1</span><span class="body"><span class="k">입력은 한 시트로 모으기</span><span class="v">취합 파일을 메일로 받지 말고, 구글시트 하나에 '입력' 탭을 만들고 팀원이 직접 쓰게 합니다. 열은 제출일·이름·항목·금액·메모 다섯 개면 충분하고, 공유는 '편집자'로 줍니다. 여러 명이 같은 시트를 동시에 고쳐도 구글시트는 바로 반영되니, 예전처럼 파일을 모아 붙이는 일이 사라집니다. 계속 엑셀 파일로 받는 팀이면 받은 파일을 [파일 &gt; 가져오기 &gt; 업로드]로 한 번만 시트에 옮겨 두면 그다음부터는 같은 흐름을 탑니다. 이때 취합 시트와 열 이름을 똑같이 맞춰 두는 게 3단계의 전제입니다.</span></span></li><li><span class="num">2</span><span class="body"><span class="k">Make에서 '새 행 감지' 연결</span><span class="v">Make에서 새 시나리오를 열고 Google Sheets &gt; Watch New Rows를 첫 모듈로 놓습니다. Spreadsheet는 입력 파일, Sheet는 입력 탭, Table contains headers는 Yes, Limit은 10 정도로 둡니다. 이 모듈은 15분마다 시트를 확인하는 방식이라, 무료 플랜의 최소 실행 간격 15분과 똑같이 맞물립니다 — 입력하고 최대 15분 뒤에 반영된다는 뜻이고, Core부터는 1분까지 줄일 수 있습니다. 새 행이 여러 개 쌓여 있으면 행마다 따로 처리되고 크레딧도 행마다 나갑니다.</span></span></li><li><span class="num">3</span><span class="body"><span class="k">'행 추가'와 알림 붙이기</span><span class="v">두 번째 모듈은 Google Sheets &gt; Add a Row. 취합 시트를 고르고 열 이름에 2단계에서 받은 값을 순서대로 매핑하면, 입력되는 대로 취합 표 맨 아래에 한 줄씩 붙습니다. 마지막에 Slack &gt; Send a Message(또는 Gmail &gt; Send an Email)를 붙이면 '김대리 교통비 48,000원 취합됨'처럼 알림까지 갑니다. 설정을 마치면 Run once로 한 번 돌려 취합 시트에 줄이 제대로 들어가는지 눈으로 확인하고 켜세요. 크레딧은 감지 1 + 추가 1 = 행당 2, 알림까지 붙이면 3이라 무료 1,000크레딧으로 월 300~500행입니다.</span></span></li></ol>
+      <a class="mini-cta" href="https://www.make.com/en/register?pc=cheatkey" target="_blank" rel="noopener sponsored"
+        data-aff="Make.com" data-cat="AI Tips" data-id="tip-018"
+        data-loc="tip_after_steps">
+        <span class="t">이 3단계, Make.com에서 그대로 해보기</span>
+        <span class="go">열어보기 →</span>
+      </a>
+    <h2><span class="k">02</span>복사해서 그대로 쓰는 프롬프트</h2>
+    <div class="prompt">
+      <div class="prompt-bar">
+        <span class="plabel">Prompt</span>
+        <button class="copy" type="button" data-copy="너는 취합표를 검산하는 담당자다. 아래 [취합표]만 근거로 보고, 표에 없는 내용은 추측하지 않는다.
+
+[찾을 것 — 이 순서로]
+1) 중복: 날짜·이름·항목·금액이 모두 같은 행
+2) 자릿수 오류: 금액이 다른 행들보다 자릿수가 하나 적거나 많은 행
+3) 빈칸: 이름·항목·금액 중 비어 있는 셀
+4) 기간 밖: 시작일~종료일 밖의 날짜
+5) 합계: 금액을 다시 더한 값과 표에 적힌 합계의 차이
+
+[출력]
+- 맨 첫 줄: 총 건수 / 합계 재계산 값 / 문제 건수
+- 그 아래 문제만 표로: 행번호 | 유형 | 해당 값 | 확인할 사람
+- 문제가 없으면 '문제 없음' 한 줄만
+
+[규칙]
+- 금액은 숫자만 더한다. 반올림·추정 금지
+- 사람 이름은 표에 적힌 그대로 쓴다. 추측해서 채우지 않는다
+- 확인이 필요한 건 '확인 필요'로만 표시하고, 고친 값을 임의로 만들지 않는다
+
+[취합표]
+{{취합 시트에서 복사한 범위}}" data-tip="tip-018">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg><span class="copy-label">복사하기</span>
+        </button>
+      </div>
+      <pre class="prompt-body">너는 취합표를 검산하는 담당자다. 아래 [취합표]만 근거로 보고, 표에 없는 내용은 추측하지 않는다.
+
+[찾을 것 — 이 순서로]
+1) 중복: 날짜·이름·항목·금액이 모두 같은 행
+2) 자릿수 오류: 금액이 다른 행들보다 자릿수가 하나 적거나 많은 행
+3) 빈칸: 이름·항목·금액 중 비어 있는 셀
+4) 기간 밖: 시작일~종료일 밖의 날짜
+5) 합계: 금액을 다시 더한 값과 표에 적힌 합계의 차이
+
+[출력]
+- 맨 첫 줄: 총 건수 / 합계 재계산 값 / 문제 건수
+- 그 아래 문제만 표로: 행번호 | 유형 | 해당 값 | 확인할 사람
+- 문제가 없으면 '문제 없음' 한 줄만
+
+[규칙]
+- 금액은 숫자만 더한다. 반올림·추정 금지
+- 사람 이름은 표에 적힌 그대로 쓴다. 추측해서 채우지 않는다
+- 확인이 필요한 건 '확인 필요'로만 표시하고, 고친 값을 임의로 만들지 않는다
+
+[취합표]
+{{취합 시트에서 복사한 범위}}</pre>
+    </div>
+    <div class="prompt-foot">
+      <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT에서 열기 ↗</a>
+      <span>복사해서 ChatGPT·클로드에 붙여넣으면 됩니다.</span>
+    </div>
+    <h2><span class="k">03</span>솔직한 무료·유료 조건</h2>
+    <aside class="note">
+      <span class="label">직접 확인한 조건</span>
+      <p>2026-12-10 08:45~09:05 KST에 make.com/pricing과 apps.make.com/google-sheets(모듈 목록·필드 설명)를 직접 열어 확인한 조건입니다. Make 계정에는 로그인하지 않았습니다 — 시나리오 화면·실행 로그·크레딧 실측치는 확인하지 못했고, 영상의 모듈 그림도 실제 캡처가 아니라 순서를 그린 도식입니다. 확인한 것: ① 무료 플랜 $0 — 월 1,000크레딧, 실행 간격 최소 15분, 앱 3,500개 이상, 라우터·필터 포함 ② 크레딧은 모듈이 한 번 움직일 때 보통 1개, Make AI를 쓰는 일부 기능은 더 소모(2026-08-27부터 '오퍼레이션'에서 개칭) ③ 2026-12-10 요금 표시 — Core 월 결제 $12(1,000크레딧당 $1.20, 연 결제 25% 할인), Pro $21, Teams $38 (12-08에 본 Core 연 $9·월 $10.59와 금액이 달라졌습니다. 오늘 화면 기준으로 적었습니다) ④ Google Sheets 모듈에 Watch New Rows(새 행이 추가될 때 실행), Add a Row(표 맨 아래에 한 줄 추가), Bulk Add Rows(여러 줄), Search Rows가 있음. 확인하지 못한 것: 실제 시나리오를 돌린 반영 시간·크레딧 실측치(계정 로그인 없이 문서만 봤습니다), 한글 열 이름·날짜 형식이 회사 시트마다 그대로 매핑되는지. (Make.com 제휴 링크 · 가입 시 수수료를 받을 수 있습니다)</p>
+    </aside>
+      <h2><span class="k">04</span>한 번만 써볼 링크</h2>
+    <a class="cta" href="https://www.make.com/en/register?pc=cheatkey" target="_blank" rel="noopener sponsored" data-aff="Make.com" data-cat="AI Tips" data-loc="tip_page">
+      <span class="lbl">이번 주에 한 번 써보기 · 제휴 링크</span>
+      <span class="txt">Make.com 무료로 시작하기 (Core 1개월 무료) <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a>
+    <p class="fine">가격·무료 범위는 결제 화면에서 최종 확인하세요. 링크를 통한 가입 시 수수료가 발생할 수 있습니다.</p>
+    </article>
+
+    <section class="more">
+      <div class="more-head">
+        <b>다른 AI 치트키</b>
+        <a href="./">전체 18개 →</a>
+      </div>
+      <div class="more-list"><a href="tip-017.html"><span class="t">주간보고 쓰는 30분, <span class="accent">금요일 17시</span>에 <span class="accent">초안 도착</span></span><span class="s">AI · 업무 자동화 · 3단계 + 복사용 프롬프트</span></a><a href="tip-016.html"><span class="t">규정집 100장, <span class="accent">Ctrl+F</span> 대신 <span class="accent">질문 한 줄</span></span><span class="s">AI · 사내 매뉴얼 Q&amp;A · 3단계 + 복사용 프롬프트</span></a><a href="tip-015.html"><span class="t">회의 1시간 끝, <span class="accent">회의록</span>은 <span class="accent">자동</span>으로</span><span class="s">AI · 회의·회의록 · 3단계 + 복사용 프롬프트</span></a></div>
+    </section>
+
+    <a class="back" href="../"><span class="arw">←</span> 직장인 치트키 전체 허브로</a>
+  </main>
+
+  <footer>
+    <p class="disclosure">
+      이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+    </p>
+    <p class="disclosure">
+      해외 AI 툴 제휴 활동의 일환으로, 링크를 통한 가입·결제 시 일정액의 수수료를 제공받습니다. 가격·무료 범위·요금제는 수시로 바뀌니 결제 직전 판매처에서 최종 확인해 주세요.
+    </p>
+    <div class="colophon">
+      <span>© 2026 직장인 치트키 · @cheatkey.work</span>
+      <span>자료 확인 2026. 11. 25.</span>
+    </div>
+    <p class="privacy-line">
+      <a href="../privacy.html">Privacy Policy · 개인정보처리방침</a>
+      <span class="dot-sep">·</span>
+      <a href="../terms.html">이용약관</a>
+      <span class="dot-sep">·</span>
+      <a href="../en/">English</a>
+    </p>
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ── GA4: 제휴 CTA 클릭 추적 (affiliate_click) ──
+   허브·팁·영문 툴 페이지 공통. data-aff 가 있거나, 아래 제휴 도메인으로 나가는
+   링크 클릭이면 GA4 로 affiliate_click 을 보냅니다.
+   파라미터: link_url, link_text, link_domain, page_type, item_id, channel
+   (+ 기존 리포트 호환용 tool_name, category, location) */
+(function () {
+  "use strict";
+  var AFF_HOSTS = /(^|\.)(coupang\.com|klap\.app|pictory\.ai|make\.com|quso\.ai|speakai\.co|decktopus\.com|loopcv\.pro|submagic\.co|fliki\.ai|rytr\.me|lunacal\.ai|dub\.co|originality\.ai|revid\.ai|taja\.ai|pixa\.com|getpixa\.link)$/;
+  function track(event, params) {
+    try { if (typeof gtag === "function") gtag("event", event, params || {}); } catch (e) {}
+  }
+  function pageType() {
+    var p = location.pathname;
+    if (/\/en\/tools(\/index\.html)?\/?$/.test(p)) return "tools_index";
+    if (/\/en\/tools\/[^\/]+\.html$/.test(p)) return "tool_page";
+    if (/\/en(\/index\.html)?\/?$/.test(p)) return "hub_en";
+    if (/\/tips(\/index\.html)?\/?$/.test(p)) return "tips_index";
+    if (/\/tips\/[^\/]+\.html$/.test(p)) return "tip_page";
+    return "hub_ko";
+  }
+  function up(el, name) {
+    var n = 0;
+    while (el && el.getAttribute && n < 6) {
+      var v = el.getAttribute(name);
+      if (v) return v;
+      el = el.parentElement; n++;
+    }
+    return "";
+  }
+  function itemId(a, host, url) {
+    var v = up(a, "data-id") || up(a, "data-deal") || up(a, "data-tip") || up(a, "data-tool");
+    if (v) return v;
+    var m = location.pathname.match(/\/(tip-\d+)\.html$/);
+    if (m) return m[1];
+    m = location.pathname.match(/\/tools\/([^\/]+)\.html$/);
+    if (m) return m[1];
+    m = location.search.match(/[?&]deal=([^&]+)/);
+    if (m) return decodeURIComponent(m[1]);
+    var slug = a.getAttribute("data-aff") || "";
+    if (!slug && /(^|\.)coupang\.com$/.test(host)) {
+      var seg = url.pathname.split("/").filter(Boolean).pop() || "";
+      slug = seg ? "coupang-" + seg : "coupang";
+    }
+    if (!slug) slug = host.replace(/^www\./, "").split(".").slice(-2).join("_");
+    return slug.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "");
+  }
+  function defaultTool(host) {
+    if (/(^|\.)coupang\.com$/.test(host)) return "Coupang";
+    if (/(^|\.)make\.com$/.test(host)) return "Make.com";
+    return "";
+  }
+  function defaultCat(host) {
+    if (/(^|\.)coupang\.com$/.test(host)) return "Deals";
+    if (/(^|\.)make\.com$/.test(host)) return "Automation";
+    return "";
+  }
+  function channel(host) {
+    if (/(^|\.)coupang\.com$/.test(host)) return "coupang_partners";
+    if (/(^|\.)klap\.app$/.test(host)) return "klap_referral";
+    if (/(^|\.)make\.com$/.test(host)) return "make_referral";
+    return "ai_tool_affiliate";
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest("a[href]") : null;
+    if (!a) return;
+    var url;
+    try { url = new URL(a.href, location.href); } catch (err) { return; }
+    if (url.protocol !== "http:" && url.protocol !== "https:") return;
+    var host = url.hostname.toLowerCase();
+    var aff = a.getAttribute("data-aff");
+    if (!aff && !AFF_HOSTS.test(host)) return;
+    var text = (a.textContent || "").replace(/\s+/g, " ").trim();
+    if (!text) text = a.getAttribute("aria-label") || "";
+    track("affiliate_click", {
+      link_url: url.href,
+      link_text: text.slice(0, 100),
+      link_domain: host,
+      page_type: pageType(),
+      item_id: itemId(a, host, url),
+      channel: channel(host),
+      tool_name: aff || defaultTool(host),
+      category: a.getAttribute("data-cat") || defaultCat(host),
+      location: a.getAttribute("data-loc") || pageType()
+    });
+  }, true);
+})();
+
+/* ── 프롬프트 복사 (prompt_copy) ── */
+(function () {
+  "use strict";
+  function track(event, params) {
+    try { if (typeof gtag === "function") gtag("event", event, params || {}); } catch (e) {}
+  }
+  var toast = document.getElementById("toast");
+  function showToast(msg) {
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add("on");
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(function () { toast.classList.remove("on"); }, 1800);
+  }
+  function legacyCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "-1000px";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest ? e.target.closest("[data-copy]") : null;
+    if (!btn) return;
+    var text = btn.getAttribute("data-copy") || "";
+    function done(ok) {
+      if (!ok) { showToast("복사가 안 되면 프롬프트를 길게 눌러 선택해 주세요"); return; }
+      btn.classList.add("done");
+      var label = btn.querySelector(".copy-label");
+      if (label) {
+        var prev = label.textContent;
+        label.textContent = "복사됨";
+        setTimeout(function () { label.textContent = prev; btn.classList.remove("done"); }, 1600);
+      }
+      showToast("프롬프트를 복사했습니다");
+      track("prompt_copy", { tip_id: btn.getAttribute("data-tip") || "" });
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(legacyCopy(text)); });
+    } else {
+      done(legacyCopy(text));
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
