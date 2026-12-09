@@ -9,7 +9,7 @@
 <p>Every automation comparison ends the same way: Zapier is expensive, Make is cheap, n8n is free if you host it. Then everyone nods and picks a tool.</p>
 <p>The plan price is not what decides your bill. What decides your bill is what the vendor puts in the meter, and the three meters count completely different things. I ran the meters on that job in Make and Zapier this week, priced n8n from its own page, and read the counters instead of the price cards.</p>
 <p><em>Some links below are affiliate links. If you sign up through them I may earn a commission, at no extra cost to you. I ran the tests below on free accounts before writing this and every number came from the vendors' own pages on 9 December 2026.</em></p>
-<h3>The job I actually ran</h3>
+<h2>The job I actually ran</h2>
 <p>One workflow, four logical steps:</p>
 <ol>
 <li><strong>Trigger:</strong> a new row is added to a spreadsheet.</li>
@@ -24,46 +24,42 @@
 <li><strong>Zapier:</strong> a new account, a three-step Zap (Schedule trigger, Formatter, Code) published and run.</li>
 <li><strong>n8n:</strong> not run. The Community Edition needs a server I do not have in this environment and the cloud needs a paid plan or a trial card, so n8n is priced from its page and I say so wherever its numbers appear.</li>
 </ul>
-<h3>The meters, as the vendors define them</h3>
+<h2>The meters, as the vendors define them</h2>
 <p><strong>Make:</strong> one credit per module that runs. The scenario's own schedule is not a module and does not spend anything; Router and error handlers do not spend credits either. Every app step and every built-in Tools step does.</p>
 <p>I did not take that from the help docs. I built a two-module scenario and ran it, and Make's execution history says:</p>
-<blockquote>
-<p>Manual run · Success · Less than 1 sec · <strong>Credits 2</strong> · <strong>Operations 2</strong> · 58.0 B</p>
-</blockquote>
+<p><em>Manual run · Success · Less than 1 sec · <strong>Credits 2</strong> · <strong>Operations 2</strong> · 58.0 B</em></p>
 <p>Two modules, two credits. One credit per module, confirmed on the meter.</p>
 <p><strong>Zapier:</strong> one task per action performed in one of your apps. Two things are free, and this is where most comparisons get it wrong. Polling is free:</p>
-<blockquote>
-<p>"Zapier never charges you a task to check for new data—only when a Zap successfully completes an action for you."</p>
-</blockquote>
+<p><em>"Zapier never charges you a task to check for new data — only when a Zap successfully completes an action for you."</em></p>
 <p>And so are the built-in steps: Zapier Tables, Filter, Formatter, Path, Delay, Looping, Sub-Zap, Digest, Zapier Manager and Storage are all listed as steps that do not use a task. Code is not on that list.</p>
 <p>That changes the maths on my four-step job. The trigger is free, the filter is free, the formatter is free, and the Slack message is one task. <strong>One task per run</strong>, not four.</p>
 <p><strong>n8n:</strong> one execution per run, whatever the graph looks like. Its pricing page puts it plainly: "Pricing is based on monthly workflow executions, regardless of complexity", and every plan lists unlimited steps. A fifty-node monster and a two-node ping cost the same.</p>
-<h3>What the same job costs per 1,000 runs</h3>
+<h2>What the same job costs per 1,000 runs</h2>
 <p>All prices read on 9 December 2026, on the cheapest paid tier that can run this job, with yearly billing selected where the vendor offers it.</p>
 <figure><img src="https://phappyj.github.io/cheatkey/en/tmp/automation-cost-table-1.png" alt="comparison table 1"></figure>
 <p>Same workflow, same volume, roughly a tenfold spread between Make and Zapier.</p>
 <p><strong>If the job has more app steps, the gap widens.</strong> Make charges one credit per module no matter which app it is. Zapier charges one task per app action. A five-app job is 5 credits in Make (still under half a cent) and 5 tasks in Zapier ($0.13 on the Professional rate), so the ratio stays near 30:1.</p>
 <p><strong>If the job is mostly logic, Zapier flips to cheapest.</strong> A workflow that reads one row, filters it three ways and formats six fields uses 0 tasks in Zapier on a paid plan. The same workflow in Make spends a credit on every Tools module.</p>
 <p>That is the whole trick of this comparison. Zapier's meter is generous with logic and expensive with actions. Make's meter is flat and cheap everywhere. n8n's meter ignores your diagram completely.</p>
-<h3>The free tiers are the part nobody reads</h3>
+<h2>The free tiers are the part nobody reads</h2>
 <figure><img src="https://phappyj.github.io/cheatkey/en/tmp/automation-cost-table-2.png" alt="comparison table 2"></figure>
 <p>Two things worth knowing about Zapier's free tier, both true on the account I made today:</p>
 <ol>
 <li><strong>A new account does not start on the free plan.</strong> It starts on a 29-day Pro trial with 1,000 tasks. My billing page reads "Pro plan · Trial · 0 / 1,000 · Trial expires 8 January 2027". Anyone who "tested Zapier's free plan" in December 2026 was testing the Pro trial, and will meet the 100-task, two-step ceiling in January.</li>
 <li><strong>The trial gives you multi-step Zaps, the free plan does not.</strong> The editor said so on the first Zap I published: "This Zap uses Multi-step Zaps which you have access to for a limited time during your free trial."</li>
 </ol>
-<h3>Where each one actually broke for me</h3>
+<h2>Where each one actually broke for me</h2>
 <p>Not a feature matrix. The friction I hit in one afternoon.</p>
 <p><strong>Zapier refused to publish my webhook Zap.</strong> I built Catch Hook → Formatter → Code, went back into the trigger step to change nothing in particular, and the Publish button stayed disabled with "Fix your Zap to publish". The format step read complete, its test had passed with the right output, and the trigger read complete too, but one step kept an "incomplete" marker and the editor would not say which field was wrong. I abandoned that Zap and used the scheduled one. A tool that will not tell you which step is blocking the publish is a real cost when you are onboarding a team.</p>
 <p><strong>Make's free org opened with an AI assistant, not a canvas.</strong> The first thing on the scenario screen was Maia, Make's prompt-to-workflow builder, and its panel said "Your free trial has ended. To continue building with Maia, upgrade to a paid plan anytime." That is about Maia, not the free plan, but a first-time user reads it as "my account is already over" before placing a single module.</p>
 <p><strong>Make's credit page lags.</strong> After the test run, the credit usage page listed the run with the credits cell still empty while the scenario's own history already showed 2 credits. If you are watching a budget in real time, read the execution history, not the billing page.</p>
-<h3>What I would pick, by workflow shape</h3>
+<h2>What I would pick, by workflow shape</h2>
 <p><strong>One trigger, one app action, under 100 runs a month:</strong> Zapier free. It is genuinely the shortest path, and the two-step limit is not a problem if you only have two steps.</p>
 <p><strong>Three or more steps, under a few hundred runs a month:</strong> Make free, with the 15-minute schedule in mind. If you need five-minute schedules or more than two scenarios, Core at $9/month is the real entry price, and it is still the cheapest per run of the three.</p>
 <p><strong>Anything that runs every few minutes, or has a dozen steps:</strong> n8n. One execution per run is the only meter here that does not care how much work the run does. Self-hosted it is free; on their cloud the Starter plan is €20/month for 2,500 executions, which is roughly €8 per 1,000 runs.</p>
 <p><strong>Heavy app-to-app volume on a budget:</strong> Make. At $0.90 per 1,000 credits on Core, three app steps per run costs about a third of a cent. Zapier's equivalent is $0.027 per task on Professional.</p>
 <p>One warning on Make's own tiers: the price per credit goes <strong>up</strong> as you move up. Core is $0.90 per 1,000 credits, Pro is $1.60, Teams is $2.90. You are buying scenarios, intervals and logs, not cheaper credits, so buy the smallest tier that covers the credits you need. Zapier has the same trap in a different place: Professional is $19.99 for 750 tasks and Team is $69 for 2,000, which is $0.0267 per task versus $0.0345. The bigger plan is more expensive per task, because you are paying for seats.</p>
-<h3>How to price your own workflow in five minutes</h3>
+<h2>How to price your own workflow in five minutes</h2>
 <ol>
 <li>Count <strong>app actions</strong>, not steps. Filters, formatters, paths and delays are free on Zapier and cost a credit each on Make.</li>
 <li>Multiply by your monthly run count, then divide by the plan's allowance.</li>
