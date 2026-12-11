@@ -1057,6 +1057,14 @@
     return out.length ? out.join(" · ") : specLines(d).join(" · ");
   }
 
+  /* 판매·배송 줄: "내일(12/10) 도착" 같은 배송 예상일은 발행 다음 날이면 지난 날짜가 되므로 빼고,
+     지금도 맞는 정보(판매자·로켓배송·무료배송·무료반품)만 남긴다. */
+  function footLine(s) {
+    return String(s || "").split(/\s+·\s+/).filter(function (x) {
+      return x && !/도착/.test(x);
+    }).join(" · ");
+  }
+
   /* ── 01 히어로 ── */
   var heroCta = null;
 
@@ -1116,7 +1124,7 @@
         esc(heroCtaText) + ARROW +
       '</a>' +
       '<div class="hero-foot">' +
-        '<span>' + esc(d.seller || "쿠팡") + '</span>' +
+        '<span>' + esc(footLine(d.seller) || "쿠팡") + '</span>' +
         '<span>쿠팡 파트너스 링크</span>' +
       '</div>';
 
@@ -1359,13 +1367,7 @@
     var parts = [];
     var rev = segs.filter(function (s) { return /상품평|리뷰|별점|만족/.test(s); })[0];
     if (rev) parts.push(rev);
-    var ship = "";
-    segs.some(function (s) {
-      if (!/도착|배송/.test(s)) return false;
-      ship = s.split(/\s*·\s*/).filter(function (b) { return /도착|배송/.test(b); })[0] || "";
-      return true;
-    });
-    if (ship && parts.indexOf(ship) < 0) parts.push(ship);
+    /* 배송 예상일("내일(토) 11/21 도착")은 지난 핫딜 카드에서 지난 날짜로 남으므로 넣지 않는다 */
     if (!parts.length) parts = segs.slice(0, 2);
     return parts.join(" · ");
   }
