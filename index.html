@@ -730,7 +730,7 @@
   <div class="in">
     <span class="pr"><b id="sticky-price"></b><small id="sticky-name"></small></span>
     <a class="go" id="sticky-go" href="#" target="_blank" rel="noopener sponsored">
-      최저가 바로 보기
+      가격 확인
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
     </a>
   </div>
@@ -1019,6 +1019,44 @@
     return [];
   }
 
+  /* 히어로 메타 한 줄: 가격·할인·배송 문구는 뺀다(가격은 바로 위 블록에 있고, "내일(12/10) 도착"은
+     발행 다음 날이면 지난 날짜가 된다). "상품평·평점·구매량"을 먼저, 남는 자리에 핵심 스펙을 채운다. */
+  function heroMeta(d) {
+    var lines = (Array.isArray(d.specs) && d.specs.length)
+      ? d.specs.map(String)
+      : (d.note ? String(d.note).split(/\s*[\/|]\s*/) : []);
+    var isProof = function (s) { return /상품평|후기|별점|리뷰|구매|만족|\d점/.test(s); };
+    var isOut = function (s) {
+      return /원|정가|할인|쿠폰|도착|배송|반품|로켓/.test(s)      /* 가격·배송 문구 */
+        || !/[가-힣A-Za-z]/.test(s);                            /* "53%)" 같은 조각 */
+    };
+
+    var segs = [];
+    lines.forEach(function (line) {
+      /* 괄호 안 "78%·좋음" 처럼 붙여 쓴 · 는 자르지 않는다 — 공백이 있는 " · "만 구분자 */
+      String(line || "").split(/\s+·\s+/).forEach(function (s) {
+        if (s && !isOut(s)) segs.push(s);
+      });
+    });
+
+    var out = [], used = -3, i;
+    var take = function (s) {
+      if (!s) return false;
+      if (out.length && used + 3 + s.length > 58) return false;
+      out.push(s);
+      used += 3 + s.length;
+      return true;
+    };
+
+    var proof = segs.filter(isProof);
+    for (i = 0; i < proof.length && i < 3; i++) take(proof[i]);
+    for (i = 0; i < segs.length && out.length < 4; i++) {
+      if (isProof(segs[i])) continue;
+      if (!take(segs[i])) break;
+    }
+    return out.length ? out.join(" · ") : specLines(d).join(" · ");
+  }
+
   /* ── 01 히어로 ── */
   var heroCta = null;
 
@@ -1041,7 +1079,7 @@
 
     var cmp = normalizeComparison(d.comparison);
     var badge = cmp ? (cmp.length + "종 비교 1위") : "검증 완료";
-    var meta = specLines(d).join(" · ");
+    var meta = heroMeta(d);
     var stamp = timeLabel(d.published || data.updated);
 
     var priceHtml = "";
@@ -1055,12 +1093,12 @@
       priceHtml += '<span class="off">' + esc(String(d.discount).replace(/\s*할인$/, "")) + '</span>';
     }
 
-    /* CTA 문구: 혜택(할인율·가격)이 버튼에서 바로 보이게 */
+    /* CTA 문구: 누르면 무엇을 얻는지(할인가 확인)가 바로 보이게. 가격·할인율은 위 가격 블록과 겹치지 않게 뺀다 */
     var heroWon = formatWon(d.price);
-    var heroOff = d.discount ? String(d.discount).replace(/\s*할인$/, "") + " 할인" : "";
-    var heroCtaText = (heroOff && heroWon) ? heroOff + " · " + heroWon + " 최저가 확인"
-      : heroWon ? heroWon + " · 쿠팡 최저가 확인"
-      : "쿠팡 최저가 바로 보기";
+    var heroOff = d.discount ? String(d.discount).replace(/\s*할인$/, "") : "";
+    var heroCtaText = heroOff ? heroOff + " 할인가 바로 확인"
+      : heroWon ? heroWon + " · 쿠팡에서 확인"
+      : "쿠팡에서 가격 확인하기";
 
     host.innerHTML =
       '<div class="hero-eyebrow">' +
@@ -1166,10 +1204,9 @@
       countEl.textContent = "검증 리포트";
     }
 
-    /* 비교표 하단 CTA: 할인율·가격을 앞세운 문구 */
+    /* 비교표 하단 CTA: 비교를 마친 사람이 다음에 할 일(가격 확인)을 그대로 적는다 */
     var repWon = formatWon(d.price);
-    var repOff = d.discount ? String(d.discount).replace(/\s*할인$/, "") + " 할인 · " : "";
-    var repCtaText = repOff + "쿠팡에서 " + (repWon || "최저가") + " 바로 보기";
+    var repCtaText = (repWon ? repWon + " · " : "") + "쿠팡에서 가격 확인하기";
 
     body += '<div class="btn-row" style="margin-top:12px">' +
       '<a class="btn primary" href="' + esc(d.link || "#") + '" target="_blank" rel="noopener sponsored" data-id="' + esc(d.id || "") + '" data-loc="report">' + esc(repCtaText) + ' ' + ARROW + '</a>' +
@@ -1385,7 +1422,7 @@
           (priceHtml ? '<div class="dc-price">' + priceHtml + '</div>' : "") +
           (summary ? '<p class="dc-note">' + esc(summary) + '</p>' : "") +
           '<div class="dc-actions">' +
-            '<a class="dc-buy" href="' + esc(d.link || "#") + '" target="_blank" rel="noopener noreferrer sponsored" data-id="' + esc(id) + '" data-cat="Deals" data-loc="prev_deals" aria-label="' + esc(name + " 쿠팡 최저가 바로 보기") + '">쿠팡 최저가' + ARROW + '</a>' +
+            '<a class="dc-buy" href="' + esc(d.link || "#") + '" target="_blank" rel="noopener noreferrer sponsored" data-id="' + esc(id) + '" data-cat="Deals" data-loc="prev_deals" aria-label="' + esc(name + " 최저가 확인하기") + '">최저가 확인' + ARROW + '</a>' +
             '<a class="dc-cmp" href="' + esc(href) + '" data-switch="' + esc(id) + '">비교표</a>' +
           '</div>' +
         '</div>';
