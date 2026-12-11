@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "tips": [
   {
    "id": "tip-018",
@@ -566,7 +566,7 @@
      "best": false
     }
    ],
-   "views": 0
+   "views": 52
   },
   {
    "id": "deal-024",
@@ -635,7 +635,7 @@
      "best": false
     }
    ],
-   "views": 1220
+   "views": 1236
   },
   {
    "id": "deal-023",
@@ -773,7 +773,7 @@
      "best": false
     }
    ],
-   "views": 202
+   "views": 201
   },
   {
    "id": "deal-021",
@@ -1049,7 +1049,7 @@
      "best": false
     }
    ],
-   "views": 1049
+   "views": 1050
   },
   {
    "id": "deal-017",
@@ -1919,7 +1919,7 @@
      "best": false
     }
    ],
-   "views": 1190
+   "views": 1194
   },
   {
    "id": "deal-005",
@@ -2279,5 +2279,5 @@
    "views": 184
   }
  ],
- "viewsAsOf": "2026-12-11"
+ "viewsAsOf": "2026-12-12"
 }
