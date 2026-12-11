@@ -1024,17 +1024,21 @@
   function heroMeta(d) {
     var lines = (Array.isArray(d.specs) && d.specs.length)
       ? d.specs.map(String)
-      : (d.note ? String(d.note).split(/\s*[\/|]\s*/) : []);
+      : (d.note ? String(d.note).split(/\s+\/\s+|\s*\|\s*/) : []);   /* "12/10" 같은 날짜는 자르지 않는다 */
     var isProof = function (s) { return /상품평|후기|별점|리뷰|구매|만족|\d점/.test(s); };
     var isOut = function (s) {
       return /원|정가|할인|쿠폰|도착|배송|반품|로켓/.test(s)      /* 가격·배송 문구 */
+        || /쿠팡상품번호|상품번호|단점|쿠팡 확인/.test(s)          /* 확인용 메모 */
         || !/[가-힣A-Za-z]/.test(s);                            /* "53%)" 같은 조각 */
     };
 
     var segs = [];
     lines.forEach(function (line) {
-      /* 괄호 안 "78%·좋음" 처럼 붙여 쓴 · 는 자르지 않는다 — 공백이 있는 " · "만 구분자 */
-      String(line || "").split(/\s+·\s+/).forEach(function (s) {
+      var t = String(line || "");
+      if (/^\s*단점/.test(t)) return;   /* 단점 줄은 첫 화면 메타에 쓰지 않는다 */
+      /* 괄호 안 "(USB-A 2 · C타입 2)" · "78%·좋음"은 자르지 않는다 — 공백이 있는 · 만 구분자 */
+      t = t.replace(/\(([^()]*)\)/g, function (m, inner) { return "(" + inner.replace(/\s+·\s+/g, "·") + ")"; });
+      t.split(/\s+·\s+/).forEach(function (s) {
         if (s && !isOut(s)) segs.push(s);
       });
     });
