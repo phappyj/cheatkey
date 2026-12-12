@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "tips": [
   {
    "id": "tip-018",
@@ -566,7 +566,7 @@
      "best": false
     }
    ],
-   "views": 52
+   "views": 75
   },
   {
    "id": "deal-024",
@@ -1325,7 +1325,7 @@
      "best": false
     }
    ],
-   "views": 68
+   "views": 69
   },
   {
    "id": "deal-013",
@@ -2221,7 +2221,7 @@
      "best": false
     }
    ],
-   "views": 532
+   "views": 534
   },
   {
    "id": "deal-001",
@@ -2279,5 +2279,5 @@
    "views": 184
   }
  ],
- "viewsAsOf": "2026-12-12"
+ "viewsAsOf": "2026-12-13"
 }
