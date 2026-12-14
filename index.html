@@ -394,6 +394,36 @@
   .qj-go{flex:0 0 auto;display:grid;place-items:center;width:20px;height:20px;color:var(--mint)}
   .qj-go svg{width:16px;height:16px}
 
+  /* ───────────── AI로컬랩 연결 배너 ───────────── */
+  .ailocal{
+    display:flex;align-items:center;gap:11px;
+    margin-top:12px;padding:13px 14px;
+    background:var(--navy);border:1px solid var(--navy-2);border-radius:16px;
+    text-decoration:none;color:#fff;
+    box-shadow:0 1px 2px rgba(17,24,39,.05), 0 16px 34px -28px rgba(15,23,42,.9);
+    transition:transform .12s ease, background .15s ease;
+  }
+  .ailocal:active{transform:scale(.994);background:#111C33}
+  .ailocal .al-icon{
+    flex:0 0 34px;height:34px;border-radius:11px;
+    display:grid;place-items:center;font-size:15px;line-height:1;
+    background:var(--coral);color:#fff;
+  }
+  .ailocal .al-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+  .ailocal .al-body b{
+    font-size:13.5px;font-weight:800;letter-spacing:-0.03em;color:#fff;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .ailocal .al-body small{
+    font-size:10.8px;font-weight:600;letter-spacing:-0.01em;color:#C7D2E3;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .ailocal .al-price{
+    flex:0 0 auto;font-size:10.5px;font-weight:800;letter-spacing:-0.01em;
+    color:#FCA5A5;background:rgba(240,68,56,.16);border:1px solid rgba(240,68,56,.42);
+    border-radius:999px;padding:4px 9px;white-space:nowrap;
+  }
+
   /* ───────────── AI 치트키 ───────────── */
   .tip{padding:16px 15px 15px}
   .tip + .tip{margin-top:12px}
@@ -624,6 +654,16 @@
       <span class="qj-go" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
       </span>
+    </a>
+
+    <!-- 00 AI로컬랩 (프로필 링크 유입 → 챗GPT 노출 진단) -->
+    <a class="ailocal" id="ailocal-banner" href="https://phappyj.github.io/ai-local-lab/" target="_blank" rel="noopener" data-loc="ailocal_banner" aria-label="우리 가게 챗GPT 노출 점수 무료 3줄 진단, AI로컬랩 바로가기">
+      <span class="al-icon" aria-hidden="true">🔍</span>
+      <span class="al-body">
+        <b>우리 가게, 챗GPT에 나오나요?</b>
+        <small>무료 3줄 진단 · 동네 가게 실측 리포트</small>
+      </span>
+      <span class="al-price">19,000원~</span>
     </a>
 
     <!-- 01 3종 비교 리포트 -->
