@@ -685,8 +685,9 @@
     "length_s": 13.73
    },
    "pricing_checked_2026_12_14": "2026-12-14 22:55 KST on pictory.ai/pricing/: Starter $25/mo billed annually (list $29) or $29/mo billed monthly — 2,000 credits/mo (30 min), 30-min max video, 1 user, 1080p; Professional $35/mo annually or $59/mo monthly — 6,000 credits (90 min); Teams $119/mo annually or $199/mo monthly. Free trial column: 300 credits (up to 10 min), max video length 5 min, 3 videos, 500MB storage, Pictory branding 'Included', max resolution 720p.",
-   "video_2026_12_14": "downloads/cheatkey-global-short-2026-12-14-2230-pictory.mp4 (13.99s, 1080x1920, 6 cuts) + contact sheet downloads/cheatkey-global-short-2026-12-14-2230-contact.png",
-   "material_2026_12_14": "All footage pixels are frames of OUR OWN export (downloads/the_four-day_workweek_started_as_a_headline_not_a_.mp4, 1920x1080, 56.8s, 10.6MB, 'Created with PICTORY' mark), cropped 1920x945 to keep the mark out of the first 10 seconds; the title card and end card shown are the ones it wrote. No new account was created — the 27 Nov trial account and its export are reused."
+   "video_2026_12_14": "downloads/cheatkey-global-short-2026-12-14-2230-pictory.mp4 (13.99s, 1080x1920, 6 cuts) — YouTube https://youtube.com/shorts/wxQfKHuz54I · TikTok https://www.tiktok.com/@workcheatkeyai/video/7719158699461184820 + contact sheet downloads/cheatkey-global-short-2026-12-14-2230-contact.png",
+   "material_2026_12_14": "All footage pixels are frames of OUR OWN export (downloads/the_four-day_workweek_started_as_a_headline_not_a_.mp4, 1920x1080, 56.8s, 10.6MB, 'Created with PICTORY' mark), cropped 1920x945 to keep the mark out of the first 10 seconds; the title card and end card shown are the ones it wrote. No new account was created — the 27 Nov trial account and its export are reused.",
+   "asr_note_2026_12_14": "YouTube auto-captions (ASR) appeared right after publish; deleting the track by publishing an empty script failed twice ('자막 트랙을 업데이트할 수 없습니다'), the same error as 2026-11-28. The ASR text was replaced with the exact narration lines and published instead ('변경사항이 저장되었습니다')."
   },
   {
    "id": "klap",
@@ -790,7 +791,7 @@
    "note": "Chatbase is built for customer-facing support/sales agents (Chat Bubble, Helpdesk, voice); the internal-docs route is the Slack channel ('Answer your own team's questions from internal docs'). Apply that framing when pitching it as an internal manual bot."
   }
  ],
- "_updated": "2026-12-14 22:55 — Pictory back on the en hero with the 14 Dec 22:30 global short (real export frames, trial terms re-read today).",
+ "_updated": "2026-12-14 22:59 — Pictory on the en hero; 22:30 global short published to YouTube + TikTok.",
  "_published_articles": [
   {
    "date": "2026-11-26 KST",
