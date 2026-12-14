@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>영수증 사진 시트 자동 입력 Make.com 사용법 — 날짜·가맹점·금액을 AI로(무료 1,000크레딧) | 직장인 치트키</title>
+<meta name="description" content="영수증을 폰으로 찍어 드라이브 폴더에 넣으면 Make가 AI로 가맹점·날짜·금액을 읽어 구글시트에 한 줄씩 쌓습니다. 2026-12-15 make.com 요금 페이지에서 확인한 무료 1,000크레딧·최소 15분 간격·파일 5MB 제한·Core 월 $12, Make AI Content Extractor의 '영수증 정보 추출' 모듈과 크레딧 추정치(1장 약 13), 실제로 돌려보지 못한 부분까지 정리했습니다.">
+<meta name="theme-color" content="#F8F9FA">
+<link rel="canonical" href="https://phappyj.github.io/cheatkey/tips/tip-019.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="직장인 치트키">
+<meta property="og:title" content="영수증 사진 시트 자동 입력 Make.com 사용법 — 날짜·가맹점·금액을 AI로(무료 1,000크레딧) | 직장인 치트키">
+<meta property="og:description" content="영수증을 폰으로 찍어 드라이브 폴더에 넣으면 Make가 AI로 가맹점·날짜·금액을 읽어 구글시트에 한 줄씩 쌓습니다. 2026-12-15 make.com 요금 페이지에서 확인한 무료 1,000크레딧·최소 15분 간격·파일 5MB 제한·Core 월 $12, Make AI Content Extractor의 '영수증 정보 추출' 모듈과 크레딧 추정치(1장 약 13), 실제로 돌려보지 못한 부분까지 정리했습니다.">
+<meta property="og:url" content="https://phappyj.github.io/cheatkey/tips/tip-019.html">
+<meta property="og:image" content="https://phappyj.github.io/cheatkey/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="영수증 사진 시트 자동 입력 Make.com 사용법 — 날짜·가맹점·금액을 AI로(무료 1,000크레딧) | 직장인 치트키">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="영수증 사진 시트 자동 입력 Make.com 사용법 — 날짜·가맹점·금액을 AI로(무료 1,000크레딧) | 직장인 치트키">
+<meta name="twitter:description" content="영수증을 폰으로 찍어 드라이브 폴더에 넣으면 Make가 AI로 가맹점·날짜·금액을 읽어 구글시트에 한 줄씩 쌓습니다. 2026-12-15 make.com 요금 페이지에서 확인한 무료 1,000크레딧·최소 15분 간격·파일 5MB 제한·Core 월 $12, Make AI Content Extractor의 '영수증 정보 추출' 모듈과 크레딧 추정치(1장 약 13), 실제로 돌려보지 못한 부분까지 정리했습니다.">
+<meta name="twitter:image" content="https://phappyj.github.io/cheatkey/og.png">
+<meta property="article:published_time" content="2026-12-15T08:30:00+09:00">
+<meta property="article:section" content="AI 치트키">
+<meta property="article:modified_time" content="2026-12-15T08:30:00+09:00">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23FFFFFF'/><text x='50' y='73' font-size='58' text-anchor='middle'>⚡</text></svg>">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --bg:#F8F9FA; --card:#FFFFFF; --line:#EAECEF; --line-2:#F1F2F4;
+    --ink:#111827; --ink-2:#6B7280; --ink-3:#9CA3AF;
+    --navy:#0F172A; --navy-2:#1E293B;
+    --mint:#0E9F6E; --mint-deep:#0B7A55; --mint-soft:#ECFDF5; --mint-line:#BBF0DD;
+    --coral:#F04438; --radius:18px; --max:560px;
+    --shadow:0 1px 2px rgba(17,24,39,.04), 0 10px 28px -20px rgba(17,24,39,.18);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  html{background:var(--bg);scroll-behavior:smooth}
+  body{
+    background:var(--bg); color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",Roboto,sans-serif;
+    font-size:16px; line-height:1.55; letter-spacing:-0.012em;
+    -webkit-font-smoothing:antialiased; min-height:100dvh; word-break:keep-all;
+  }
+  a{color:inherit}
+  .nav{position:sticky;top:0;z-index:30;background:rgba(248,249,250,.9);
+    -webkit-backdrop-filter:saturate(160%) blur(14px);backdrop-filter:saturate(160%) blur(14px);
+    border-bottom:1px solid rgba(17,24,39,.06)}
+  .nav-in{max-width:var(--max);margin:0 auto;display:flex;align-items:center;gap:10px;
+    padding:calc(9px + env(safe-area-inset-top)) 18px 9px}
+  .brand{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:800;
+    letter-spacing:-0.02em;color:var(--ink);text-decoration:none;white-space:nowrap}
+  .brand .bolt{font-size:13px;line-height:1}
+  .nav .chip{margin-left:auto;display:inline-flex;align-items:center;font-size:11.5px;font-weight:700;
+    color:var(--ink-2);background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:5px 10px;text-decoration:none;white-space:nowrap}
+  .nav .chip:active{background:#F3F4F6}
+  .shell{max-width:var(--max);margin:0 auto;padding:0 18px 72px}
+  .crumb{display:flex;padding:14px 2px 0;font-size:12px;font-weight:700;color:var(--ink-2);
+    text-decoration:none;align-items:center;gap:5px}
+  .crumb .arw{color:var(--mint)}
+  .article{background:var(--card);border:1px solid var(--line);border-radius:22px;
+    box-shadow:var(--shadow);padding:20px 18px 18px;margin-top:10px}
+  .tag{display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:.05em;
+    color:var(--mint);background:var(--mint-soft);border:1px solid var(--mint-line);
+    border-radius:999px;padding:3px 9px;margin-bottom:11px}
+  h1{font-size:24px;line-height:1.34;font-weight:800;letter-spacing:-0.045em;margin:0 0 9px}
+  h1 .accent{color:var(--mint)}
+  .lede{margin:0 0 12px;color:var(--ink-2);font-size:13.2px;font-weight:500;line-height:1.62}
+  .meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:11px;font-weight:600;
+    color:var(--ink-3);padding-bottom:15px;border-bottom:1px solid var(--line-2)}
+  .meta .dot{color:#D1D5DB}
+  h2{display:flex;align-items:center;gap:8px;font-size:15.5px;font-weight:800;
+    letter-spacing:-0.03em;margin:24px 0 11px;line-height:1.3}
+  h2 .k{flex:0 0 auto;font-size:10px;font-weight:800;color:var(--mint);letter-spacing:.06em}
+  .steps{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+  .steps li{display:flex;align-items:flex-start;gap:10px;background:#FAFBFC;
+    border:1px solid var(--line-2);border-radius:12px;padding:11px 12px}
+  .steps .num{flex:0 0 21px;height:21px;border-radius:6px;background:#EEF0F3;color:var(--navy);
+    font-weight:800;font-size:11px;display:grid;place-items:center;margin-top:1px;
+    font-variant-numeric:tabular-nums}
+  .steps .body{min-width:0}
+  .steps .k{display:block;font-size:9.5px;font-weight:800;color:var(--mint);letter-spacing:.04em;margin-bottom:3px}
+  .steps .v{font-size:13.4px;font-weight:600;color:#374151;line-height:1.5}
+  .prompt{background:#F7F8FA;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .prompt-bar{display:flex;align-items:center;gap:8px;padding:8px 10px 8px 12px;
+    border-bottom:1px solid var(--line);background:#FCFCFD}
+  .prompt-bar .plabel{font-size:9px;font-weight:800;letter-spacing:.1em;color:var(--ink-3);text-transform:uppercase}
+  .prompt-bar .copy{margin-left:auto;appearance:none;border:1px solid var(--navy);background:var(--navy);
+    color:#fff;font:inherit;font-size:11.5px;font-weight:700;letter-spacing:-0.01em;
+    padding:7px 11px;border-radius:9px;cursor:pointer;display:inline-flex;align-items:center;gap:5px}
+  .prompt-bar .copy:active{transform:scale(.97)}
+  .prompt-bar .copy svg{width:12px;height:12px;color:#6EE7B7}
+  .prompt-bar .copy.done{background:var(--mint);border-color:var(--mint)}
+  .prompt-body{margin:0;padding:12px 13px 14px;font-family:inherit;font-size:12.6px;line-height:1.72;
+    color:#3F4753;white-space:pre-wrap;word-break:break-word}
+  .prompt-foot{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:9px}
+  .prompt-foot a{font-size:11.5px;font-weight:700;color:var(--ink-2);text-decoration:none;
+    border-bottom:1px solid var(--line);padding-bottom:1px}
+  .prompt-foot span{font-size:10.5px;color:var(--ink-3);font-weight:600}
+  .note{background:linear-gradient(180deg,#F7FCF9 0%,#F2FAF6 100%);border:1px solid #DCF3E8;
+    border-radius:14px;padding:13px 14px;margin:0}
+  .note .label{display:block;font-size:9.5px;font-weight:800;letter-spacing:.06em;
+    color:var(--mint-deep);margin-bottom:6px;text-transform:uppercase}
+  .note p{margin:0;font-size:12.4px;line-height:1.7;color:#42554C;font-weight:500}
+  .cta{display:block;margin-top:20px;text-decoration:none;background:var(--navy);color:#fff;
+    border-radius:15px;padding:15px 16px;box-shadow:0 14px 30px -22px rgba(15,23,42,.9)}
+  .cta:active{transform:scale(.99)}
+  .cta .lbl{display:block;font-size:9.5px;font-weight:800;letter-spacing:.08em;color:#6EE7B7;margin-bottom:5px}
+  .cta .txt{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:800;line-height:1.4;letter-spacing:-0.02em}
+  .cta .txt svg{flex:0 0 auto;width:15px;height:15px;color:#6EE7B7}
+  .fine{margin:8px 1px 0;font-size:10.5px;line-height:1.6;color:var(--ink-3);font-weight:500}
+  /* ── 첫 화면 히어로 CTA (모바일 첫 화면에서 바로 눌리는 1탭 버튼) ── */
+  .hero{margin:14px 0 2px;padding:13px 13px 12px;border:1px solid var(--mint-line);
+    border-radius:16px;background:linear-gradient(180deg,#F7FDFA 0%,#EFFAF5 100%)}
+  .hero .hc-k{display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:.06em;
+    color:var(--mint-deep);background:#fff;border:1px solid var(--mint-line);
+    border-radius:999px;padding:3px 8px;margin-bottom:8px}
+  .hero .hc-result{margin:0 0 11px;font-size:14.2px;font-weight:800;line-height:1.5;
+    letter-spacing:-0.035em;color:var(--ink)}
+  .hero-btn{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;
+    min-height:52px;padding:14px 15px;border:0;border-radius:13px;background:var(--mint-deep);
+    color:#fff;font:inherit;font-size:14.5px;font-weight:800;letter-spacing:-0.025em;
+    text-align:center;text-decoration:none;cursor:pointer;
+    box-shadow:0 10px 22px -14px rgba(11,122,85,.85)}
+  .hero-btn:active{transform:scale(.99)}
+  .hero-btn svg{flex:0 0 auto;width:15px;height:15px;color:#A7F3D0}
+  .hc-fine{margin:8px 1px 0;font-size:10.5px;line-height:1.55;color:#55655D;font-weight:600}
+  .hc-fine .aff{color:var(--ink-3);font-weight:600}
+  .mini-cta{display:flex;align-items:center;gap:8px;margin:9px 0 0;padding:11px 13px;
+    background:#fff;border:1px solid var(--mint-line);border-radius:12px;text-decoration:none}
+  .mini-cta:active{background:var(--mint-soft)}
+  .mini-cta .t{min-width:0;font-size:12.4px;font-weight:700;color:#374151;line-height:1.45;
+    letter-spacing:-0.02em}
+  .mini-cta .go{margin-left:auto;flex:0 0 auto;font-size:11.5px;font-weight:800;
+    color:var(--mint-deep);white-space:nowrap}
+  .more{margin-top:26px}
+  .more-head{display:flex;align-items:baseline;gap:8px;margin-bottom:10px;padding:0 2px}
+  .more-head b{font-size:13px;font-weight:800;letter-spacing:-0.03em}
+  .more-head a{margin-left:auto;font-size:11px;font-weight:700;color:var(--ink-2);text-decoration:none}
+  .more-list{display:grid;gap:8px}
+  .more-list a{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);
+    border-radius:14px;padding:13px 14px;box-shadow:0 1px 2px rgba(17,24,39,.03)}
+  .more-list a:active{border-color:#D8DBE0}
+  .more-list .t{display:block;font-size:13px;font-weight:800;letter-spacing:-0.03em;line-height:1.4;margin-bottom:3px}
+  .more-list .t .accent{color:var(--mint)}
+  .more-list .s{display:block;font-size:11px;font-weight:600;color:var(--ink-3)}
+  .back{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:22px;
+    text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:14px;font-size:12.5px;font-weight:800;color:var(--ink)}
+  .back .arw{color:var(--mint)}
+  footer{margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
+  .disclosure{font-size:11px;line-height:1.75;color:#6B7280;font-weight:500;
+    background:#F3F4F6;border-radius:12px;padding:12px 14px;margin:0}
+  .disclosure + .disclosure{margin-top:8px}
+  .colophon{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
+    margin-top:14px;font-size:10.5px;color:var(--ink-3);font-weight:500}
+  .privacy-line{margin:8px 0 0;font-size:10.5px;font-weight:600}
+  .privacy-line a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--line)}
+  .dot-sep{margin:0 4px;color:var(--ink-3)}
+  .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,14px);opacity:0;
+    pointer-events:none;background:var(--navy);color:#fff;font-size:12px;font-weight:700;
+    padding:10px 16px;border-radius:999px;transition:opacity .18s ease,transform .18s ease;z-index:60}
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+
+  /* ── 목록(/tips/) ── */
+  .list-head{background:var(--card);border:1px solid var(--line);border-radius:22px;
+    box-shadow:var(--shadow);padding:20px 18px 18px;margin-top:10px}
+  .list-head h1{margin-bottom:8px}
+  .list-head .lede{margin:0}
+  .tlist{display:grid;gap:10px;margin-top:16px}
+  .tlist a{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);
+    border-radius:16px;padding:15px 15px 14px;box-shadow:0 1px 2px rgba(17,24,39,.03)}
+  .tlist a:active{border-color:#D8DBE0}
+  .tlist .no{font-size:10px;font-weight:800;letter-spacing:.06em;color:var(--mint);margin-bottom:6px;display:block}
+  .tlist .t{display:block;font-size:15.5px;font-weight:800;letter-spacing:-0.04em;line-height:1.38;margin-bottom:5px}
+  .tlist .t .accent{color:var(--mint)}
+  .tlist .s{display:block;font-size:12px;line-height:1.6;color:var(--ink-2);font-weight:500}
+  .tlist .g{display:block;margin-top:8px;font-size:10.5px;font-weight:700;color:var(--ink-3)}
+  @media (min-width:520px){
+    h1{font-size:26px}
+    .article{padding:24px 22px 20px}
+  }
+</style>
+<!-- Google Analytics 4 (Work Cheatkey · G-E23M7R0R8N) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E23M7R0R8N"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-E23M7R0R8N');
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://phappyj.github.io/cheatkey/tips/tip-019.html#article",
+      "headline": "영수증 사진 시트 자동 입력 Make.com 사용법 — 날짜·가맹점·금액을 AI로(무료 1,000크레딧) | 직장인 치트키",
+      "description": "영수증을 폰으로 찍어 드라이브 폴더에 넣으면 Make가 AI로 가맹점·날짜·금액을 읽어 구글시트에 한 줄씩 쌓습니다. 2026-12-15 make.com 요금 페이지에서 확인한 무료 1,000크레딧·최소 15분 간격·파일 5MB 제한·Core 월 $12, Make AI Content Extractor의 '영수증 정보 추출' 모듈과 크레딧 추정치(1장 약 13), 실제로 돌려보지 못한 부분까지 정리했습니다.",
+      "datePublished": "2026-12-15T08:30:00+09:00",
+      "dateModified": "2026-12-15T08:30:00+09:00",
+      "inLanguage": "ko-KR",
+      "image": [
+        "https://phappyj.github.io/cheatkey/og.png"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "직장인 치트키",
+        "url": "https://phappyj.github.io/cheatkey/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "직장인 치트키",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://phappyj.github.io/cheatkey/og.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://phappyj.github.io/cheatkey/tips/tip-019.html"
+      },
+      "articleSection": "AI · 영수증·경비",
+      "keywords": "AI · 영수증·경비, 영수증 30장 입력 1시간, 사진만 올리면 표가 됨, Make.com"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://phappyj.github.io/cheatkey/tips/tip-019.html#howto",
+      "name": "영수증 30장 입력 1시간, 사진만 올리면 표가 됨",
+      "description": "연말 경비 정산철입니다. 영수증을 폰으로 찍어 드라이브 폴더에 넣기만 하면, Make가 AI로 가맹점·날짜·금액을 읽어 시트 맨 아래에 한 줄씩 쌓습니다. 내가 쓰는 시간은 사진 올리는 10초이고, 시트에 뜨기까지는 무료 플랜 기준 최대 15분입니다.",
+      "inLanguage": "ko-KR",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "찍어서 한 폴더에만 모으기",
+          "text": "구글 드라이브에 '영수증_2026-12' 같은 폴더를 하나 만들고 공유는 나만 보기로 둡니다. 경비가 생길 때마다 폰 기본 카메라로 영수증을 찍어 그 폴더에 올립니다. 별도 스캔 앱을 쓰지 않아도 되고, 여러 장이면 드라이브 앱에서 한 번에 선택해 올리면 됩니다. 여기서 걸리는 게 파일 크기입니다 — Make 무료 플랜은 파일 1개 최대 5MB라, 요즘 폰 기본 설정으로 찍은 사진(장당 6~8MB)은 그대로는 처리되지 않습니다. 카메라 설정에서 해상도를 낮추거나 드라이브 업로드 시 '용량 줄이기'를 켜 두면 30장 모두 5MB 아래로 들어갑니다. 파일 이름은 건드리지 않아도 되지만 '2026-12-03_식대_김밥천국.jpg'처럼 날짜를 앞에 두면 나중에 원본과 대조하기가 훨씬 쉽습니다."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Make: 새 사진 감지 → AI가 영수증 읽기",
+          "text": "Make에서 새 시나리오를 열고 첫 모듈로 Google Drive > Watch Files in a Folder를 놓습니다. Folder에 1단계에서 만든 폴더, Limit은 10 정도로 두면 15분마다 새 사진을 확인합니다(무료 플랜의 최소 실행 간격이 15분이라 이보다 자주는 안 됩니다). 두 번째는 Google Drive > Download a File로 사진을 내려받고, 세 번째에 Make AI Content Extractor > Extract information from a receipt를 놓습니다. 이 모듈은 영수증에서 가맹점·날짜·금액 같은 항목을 정해진 필드로 뽑아 주는 Make 자체 AI 모듈이고, 파일을 직접 넘기거나 URL로 넘길 수 있습니다. 사진이 흐리거나 손글씨면 값이 비거나 틀릴 수 있으니, 결과를 그대로 믿지 말고 3단계의 검산을 붙여 두는 게 안전합니다. OpenAI API 키가 이미 있다면 세 번째를 OpenAI > Analyze Images로 바꾸고 'JSON으로만 답해' 프롬프트(아래 복붙 프롬프트)를 쓰는 방법도 있는데, 이때는 토큰 사용료가 따로 나갑니다."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "시트에 한 줄 추가 + 월말 검산",
+          "text": "마지막 모듈은 Google Sheets > Add a Row입니다. 시트에 날짜·가맹점·금액·분류·확인 이렇게 다섯 열을 만들고, AI가 뽑은 값을 열 이름에 그대로 매핑하면 표 맨 아래에 한 줄씩 쌓입니다. '확인' 열에 '자동'이라고 적히게 해 두고, 월말에 그 열만 훑으면서 틀린 행만 '수정'으로 바꾸면 됩니다. 크레딧은 사진 1장당 감지 1 + 다운로드 1 + AI 추출 10 + 행 추가 1 = 약 13이라, 30장이면 390크레딧, 무료 1,000크레딧으로 한 달 영수증 70장 남짓까지 됩니다. 설정을 마치면 Run once로 영수증 한 장을 넣어 시트에 제대로 들어가는지 먼저 확인하고 켜세요."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "직장인 치트키",
+          "item": "https://phappyj.github.io/cheatkey/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AI 치트키 전체",
+          "item": "https://phappyj.github.io/cheatkey/tips/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "영수증 30장 입력 1시간, 사진만 올리면 표가 됨"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../"><span class="bolt">⚡</span>직장인 치트키</a>
+    <a class="chip" href="../">허브로</a>
+  </div>
+</div>
+
+<div class="shell">
+  <a class="crumb" href="../"><span class="arw">←</span> 직장인 치트키 전체 허브로</a>
+
+  <main>
+    <article class="article">
+      <span class="tag">AI · 영수증·경비 · 19</span>
+      <h1>영수증 30장 입력 1시간, <span class="accent">사진만 올리면</span> <span class="accent">표가 됨</span></h1>
+      <p class="lede">연말 경비 정산철입니다. 영수증을 폰으로 찍어 드라이브 폴더에 넣기만 하면, Make가 AI로 가맹점·날짜·금액을 읽어 시트 맨 아래에 한 줄씩 쌓습니다. 내가 쓰는 시간은 사진 올리는 10초이고, 시트에 뜨기까지는 무료 플랜 기준 최대 15분입니다. 영수증 30장을 1장당 13크레딧으로 계산하면 약 390크레딧이라 무료 1,000크레딧 안에서 끝납니다. 다만 AI가 읽은 값은 틀릴 수 있으니 월말에 한 번 검산하는 단계는 남겨 두세요.</p>
+      <div class="meta">
+        <span>2026. 12. 15.</span>
+        <span class="dot">·</span>
+        <span>읽는 데 6분</span>
+        <span class="dot">·</span>
+        <span>프롬프트 1탭 복사</span>
+      </div>
+
+      <section class="hero" aria-label="바로 시작하기">
+        <span class="hc-k">이 툴이 해주는 것</span>
+        <p class="hc-result">연말 경비 정산철입니다. 영수증을 폰으로 찍어 드라이브 폴더에 넣기만 하면, Make가 AI로 가맹점·날짜·금액을…</p>
+        <a class="hero-btn" href="https://www.make.com/en/register?pc=cheatkey" target="_blank" rel="noopener sponsored" data-aff="Make.com" data-cat="AI Tips" data-id="tip-019" data-loc="tip_hero_cta"><span>Make.com 무료로 시작하기 (1,000크레딧)</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <p class="hc-fine"><span class="aff">제휴 링크</span> · 2026-12-15 08:40~09:00 KST에 공개 페이지만 열어 확인한 조건입니다.</p>
+      </section>
+
+      <h2><span class="k">01</span>3단계면 끝</h2>
+      <ol class="steps"><li><span class="num">1</span><span class="body"><span class="k">찍어서 한 폴더에만 모으기</span><span class="v">구글 드라이브에 '영수증_2026-12' 같은 폴더를 하나 만들고 공유는 나만 보기로 둡니다. 경비가 생길 때마다 폰 기본 카메라로 영수증을 찍어 그 폴더에 올립니다. 별도 스캔 앱을 쓰지 않아도 되고, 여러 장이면 드라이브 앱에서 한 번에 선택해 올리면 됩니다. 여기서 걸리는 게 파일 크기입니다 — Make 무료 플랜은 파일 1개 최대 5MB라, 요즘 폰 기본 설정으로 찍은 사진(장당 6~8MB)은 그대로는 처리되지 않습니다. 카메라 설정에서 해상도를 낮추거나 드라이브 업로드 시 '용량 줄이기'를 켜 두면 30장 모두 5MB 아래로 들어갑니다. 파일 이름은 건드리지 않아도 되지만 '2026-12-03_식대_김밥천국.jpg'처럼 날짜를 앞에 두면 나중에 원본과 대조하기가 훨씬 쉽습니다.</span></span></li><li><span class="num">2</span><span class="body"><span class="k">Make: 새 사진 감지 → AI가 영수증 읽기</span><span class="v">Make에서 새 시나리오를 열고 첫 모듈로 Google Drive &gt; Watch Files in a Folder를 놓습니다. Folder에 1단계에서 만든 폴더, Limit은 10 정도로 두면 15분마다 새 사진을 확인합니다(무료 플랜의 최소 실행 간격이 15분이라 이보다 자주는 안 됩니다). 두 번째는 Google Drive &gt; Download a File로 사진을 내려받고, 세 번째에 Make AI Content Extractor &gt; Extract information from a receipt를 놓습니다. 이 모듈은 영수증에서 가맹점·날짜·금액 같은 항목을 정해진 필드로 뽑아 주는 Make 자체 AI 모듈이고, 파일을 직접 넘기거나 URL로 넘길 수 있습니다. 사진이 흐리거나 손글씨면 값이 비거나 틀릴 수 있으니, 결과를 그대로 믿지 말고 3단계의 검산을 붙여 두는 게 안전합니다. OpenAI API 키가 이미 있다면 세 번째를 OpenAI &gt; Analyze Images로 바꾸고 'JSON으로만 답해' 프롬프트(아래 복붙 프롬프트)를 쓰는 방법도 있는데, 이때는 토큰 사용료가 따로 나갑니다.</span></span></li><li><span class="num">3</span><span class="body"><span class="k">시트에 한 줄 추가 + 월말 검산</span><span class="v">마지막 모듈은 Google Sheets &gt; Add a Row입니다. 시트에 날짜·가맹점·금액·분류·확인 이렇게 다섯 열을 만들고, AI가 뽑은 값을 열 이름에 그대로 매핑하면 표 맨 아래에 한 줄씩 쌓입니다. '확인' 열에 '자동'이라고 적히게 해 두고, 월말에 그 열만 훑으면서 틀린 행만 '수정'으로 바꾸면 됩니다. 크레딧은 사진 1장당 감지 1 + 다운로드 1 + AI 추출 10 + 행 추가 1 = 약 13이라, 30장이면 390크레딧, 무료 1,000크레딧으로 한 달 영수증 70장 남짓까지 됩니다. 설정을 마치면 Run once로 영수증 한 장을 넣어 시트에 제대로 들어가는지 먼저 확인하고 켜세요.</span></span></li></ol>
+      <a class="mini-cta" href="https://www.make.com/en/register?pc=cheatkey" target="_blank" rel="noopener sponsored"
+        data-aff="Make.com" data-cat="AI Tips" data-id="tip-019"
+        data-loc="tip_after_steps">
+        <span class="t">이 3단계, Make.com에서 그대로 해보기</span>
+        <span class="go">열어보기 →</span>
+      </a>
+    <h2><span class="k">02</span>복사해서 그대로 쓰는 프롬프트</h2>
+    <div class="prompt">
+      <div class="prompt-bar">
+        <span class="plabel">Prompt</span>
+        <button class="copy" type="button" data-copy="너는 영수증 사진에서 경비 기입용 값만 뽑는 담당자다.
+아래 규칙대로 JSON 하나만 출력한다. 다른 말은 쓰지 않는다.
+
+[뽑을 필드]
+merchant 가맹점명 / date YYYY-MM-DD / amount 결제금액(숫자만) / tax 부가세(없으면 null)
+category 식대·교통·숙박·소모품·기타 중 하나 / memo 품목 3단어 이내 / confidence high 또는 low
+
+[규칙]
+1. 사진에 보이는 값만 쓴다. 안 보이면 null. 절대 추측해서 채우지 않는다.
+2. 금액은 '합계' 또는 '결제금액' 줄을 쓴다. 품목별 금액을 더해서 만들지 않는다.
+3. 날짜가 두 개(거래일·승인일)면 승인일을 쓴다. 둘 다 없으면 null.
+4. 접힘·흐림·손글씨로 읽기 어려우면 confidence를 low로 둔다.
+5. 카드번호·승인번호·전화번호는 출력하지 않는다. 개인정보는 옮기지 않는다.
+6. 영수증이 아니면 {&quot;error&quot;:&quot;not_receipt&quot;}만 출력한다.
+
+[출력]
+{&quot;merchant&quot;:null,&quot;date&quot;:null,&quot;amount&quot;:null,&quot;tax&quot;:null,&quot;category&quot;:null,&quot;memo&quot;:null,&quot;confidence&quot;:&quot;high&quot;}" data-tip="tip-019">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg><span class="copy-label">복사하기</span>
+        </button>
+      </div>
+      <pre class="prompt-body">너는 영수증 사진에서 경비 기입용 값만 뽑는 담당자다.
+아래 규칙대로 JSON 하나만 출력한다. 다른 말은 쓰지 않는다.
+
+[뽑을 필드]
+merchant 가맹점명 / date YYYY-MM-DD / amount 결제금액(숫자만) / tax 부가세(없으면 null)
+category 식대·교통·숙박·소모품·기타 중 하나 / memo 품목 3단어 이내 / confidence high 또는 low
+
+[규칙]
+1. 사진에 보이는 값만 쓴다. 안 보이면 null. 절대 추측해서 채우지 않는다.
+2. 금액은 '합계' 또는 '결제금액' 줄을 쓴다. 품목별 금액을 더해서 만들지 않는다.
+3. 날짜가 두 개(거래일·승인일)면 승인일을 쓴다. 둘 다 없으면 null.
+4. 접힘·흐림·손글씨로 읽기 어려우면 confidence를 low로 둔다.
+5. 카드번호·승인번호·전화번호는 출력하지 않는다. 개인정보는 옮기지 않는다.
+6. 영수증이 아니면 {&quot;error&quot;:&quot;not_receipt&quot;}만 출력한다.
+
+[출력]
+{&quot;merchant&quot;:null,&quot;date&quot;:null,&quot;amount&quot;:null,&quot;tax&quot;:null,&quot;category&quot;:null,&quot;memo&quot;:null,&quot;confidence&quot;:&quot;high&quot;}</pre>
+    </div>
+    <div class="prompt-foot">
+      <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT에서 열기 ↗</a>
+      <span>복사해서 ChatGPT·클로드에 붙여넣으면 됩니다.</span>
+    </div>
+    <h2><span class="k">03</span>솔직한 무료·유료 조건</h2>
+    <aside class="note">
+      <span class="label">직접 확인한 조건</span>
+      <p>2026-12-15 08:40~09:00 KST에 공개 페이지만 열어 확인한 조건입니다. 계정 로그인·시나리오 실행은 하지 않았기 때문에 실제 반영 시간·크레딧 소모·인식 정확도는 제가 직접 돌려 본 값이 아니고, 영상과 아래 모듈 그림도 캡처가 아니라 순서를 그린 도식입니다. 확인한 것: ① make.com/pricing(2026-12-15) — Free $0/월 1,000크레딧, 최소 실행 간격 15분, 활성 시나리오 2개, 실행 1회 최대 5분, 파일 1개 최대 5MB, 실행 로그 7일 / Core 월 결제 $12(1,000크레딧당 $1.20)·Pro $21·Teams $38 ② Make AI Content Extractor 앱 페이지 — Make가 직접 관리하는 앱이고 'Extract information from a receipt(영수증 정보 추출)', 'Extract text from an image' 등 11개 모듈이 있음 ③ Google Drive — 'Watch Files in a Folder'(선택 폴더에 파일이 생기거나 바뀔 때), 'Download a File' ④ Make 공식 템플릿 15084(드라이브 폴더 감시 → ChatGPT로 이미지 분석 → 구글시트 기록)가 같은 구성을 이미 템플릿으로 제공. 확인하지 못한 것: ① 영수증 추출 모듈의 크레딧 — Make 문서를 인용한 2026-10-03 정리글에서 '영수증·인보이스 10크레딧, 이미지 텍스트 추출 2크레딧'으로 나오지만 제가 문서 원문을 직접 열어 확인하지는 못했습니다(그래서 위 계산은 10크레딧 기준의 추정입니다) ② 이 앱의 플랜 제한 — 앱 문서는 '유료 플랜'이라고 하고 요금 비교표는 전 플랜 포함으로 적혀 있어, 무료 플랜에서 실제로 되는지는 계정에서 확인이 필요합니다. 안 되면 Core 월 $12이 최소 조건입니다 ③ 실제 인식 정확도(한국 영수증·간이영수증·손글씨). (Make.com 제휴 링크 · 가입 시 수수료를 받을 수 있습니다)</p>
+    </aside>
+      <h2><span class="k">04</span>한 번만 써볼 링크</h2>
+    <a class="cta" href="https://www.make.com/en/register?pc=cheatkey" target="_blank" rel="noopener sponsored" data-aff="Make.com" data-cat="AI Tips" data-loc="tip_page">
+      <span class="lbl">이번 주에 한 번 써보기 · 제휴 링크</span>
+      <span class="txt">Make.com 무료로 시작하기 (1,000크레딧) <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a>
+    <p class="fine">가격·무료 범위는 결제 화면에서 최종 확인하세요. 링크를 통한 가입 시 수수료가 발생할 수 있습니다.</p>
+    </article>
+
+    <section class="more">
+      <div class="more-head">
+        <b>다른 AI 치트키</b>
+        <a href="./">전체 19개 →</a>
+      </div>
+      <div class="more-list"><a href="tip-018.html"><span class="t">월말 취합 2시간, <span class="accent">파일 12개</span> 대신 <span class="accent">시트 한 장</span></span><span class="s">AI · 엑셀·취합 · 3단계 + 복사용 프롬프트</span></a><a href="tip-017.html"><span class="t">주간보고 쓰는 30분, <span class="accent">금요일 17시</span>에 <span class="accent">초안 도착</span></span><span class="s">AI · 업무 자동화 · 3단계 + 복사용 프롬프트</span></a><a href="tip-016.html"><span class="t">규정집 100장, <span class="accent">Ctrl+F</span> 대신 <span class="accent">질문 한 줄</span></span><span class="s">AI · 사내 매뉴얼 Q&amp;A · 3단계 + 복사용 프롬프트</span></a></div>
+    </section>
+
+    <a class="back" href="../"><span class="arw">←</span> 직장인 치트키 전체 허브로</a>
+  </main>
+
+  <footer>
+    <p class="disclosure">
+      이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+    </p>
+    <p class="disclosure">
+      해외 AI 툴 제휴 활동의 일환으로, 링크를 통한 가입·결제 시 일정액의 수수료를 제공받습니다. 가격·무료 범위·요금제는 수시로 바뀌니 결제 직전 판매처에서 최종 확인해 주세요.
+    </p>
+    <div class="colophon">
+      <span>© 2026 직장인 치트키 · @cheatkey.work</span>
+      <span>자료 확인 2026. 11. 25.</span>
+    </div>
+    <p class="privacy-line">
+      <a href="../privacy.html">Privacy Policy · 개인정보처리방침</a>
+      <span class="dot-sep">·</span>
+      <a href="../terms.html">이용약관</a>
+      <span class="dot-sep">·</span>
+      <a href="../en/">English</a>
+    </p>
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ── GA4: 제휴 CTA 클릭 추적 (affiliate_click) ──
+   허브·팁·영문 툴 페이지 공통. data-aff 가 있거나, 아래 제휴 도메인으로 나가는
+   링크 클릭이면 GA4 로 affiliate_click 을 보냅니다.
+   파라미터: link_url, link_text, link_domain, page_type, item_id, channel
+   (+ 기존 리포트 호환용 tool_name, category, location) */
+(function () {
+  "use strict";
+  var AFF_HOSTS = /(^|\.)(coupang\.com|klap\.app|pictory\.ai|make\.com|quso\.ai|speakai\.co|decktopus\.com|loopcv\.pro|submagic\.co|fliki\.ai|rytr\.me|lunacal\.ai|dub\.co|originality\.ai|revid\.ai|taja\.ai|pixa\.com|getpixa\.link)$/;
+  function track(event, params) {
+    try { if (typeof gtag === "function") gtag("event", event, params || {}); } catch (e) {}
+  }
+  function pageType() {
+    var p = location.pathname;
+    if (/\/en\/tools(\/index\.html)?\/?$/.test(p)) return "tools_index";
+    if (/\/en\/tools\/[^\/]+\.html$/.test(p)) return "tool_page";
+    if (/\/en(\/index\.html)?\/?$/.test(p)) return "hub_en";
+    if (/\/tips(\/index\.html)?\/?$/.test(p)) return "tips_index";
+    if (/\/tips\/[^\/]+\.html$/.test(p)) return "tip_page";
+    return "hub_ko";
+  }
+  function up(el, name) {
+    var n = 0;
+    while (el && el.getAttribute && n < 6) {
+      var v = el.getAttribute(name);
+      if (v) return v;
+      el = el.parentElement; n++;
+    }
+    return "";
+  }
+  function itemId(a, host, url) {
+    var v = up(a, "data-id") || up(a, "data-deal") || up(a, "data-tip") || up(a, "data-tool");
+    if (v) return v;
+    var m = location.pathname.match(/\/(tip-\d+)\.html$/);
+    if (m) return m[1];
+    m = location.pathname.match(/\/tools\/([^\/]+)\.html$/);
+    if (m) return m[1];
+    m = location.search.match(/[?&]deal=([^&]+)/);
+    if (m) return decodeURIComponent(m[1]);
+    var slug = a.getAttribute("data-aff") || "";
+    if (!slug && /(^|\.)coupang\.com$/.test(host)) {
+      var seg = url.pathname.split("/").filter(Boolean).pop() || "";
+      slug = seg ? "coupang-" + seg : "coupang";
+    }
+    if (!slug) slug = host.replace(/^www\./, "").split(".").slice(-2).join("_");
+    return slug.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "");
+  }
+  function defaultTool(host) {
+    if (/(^|\.)coupang\.com$/.test(host)) return "Coupang";
+    if (/(^|\.)make\.com$/.test(host)) return "Make.com";
+    return "";
+  }
+  function defaultCat(host) {
+    if (/(^|\.)coupang\.com$/.test(host)) return "Deals";
+    if (/(^|\.)make\.com$/.test(host)) return "Automation";
+    return "";
+  }
+  function channel(host) {
+    if (/(^|\.)coupang\.com$/.test(host)) return "coupang_partners";
+    if (/(^|\.)klap\.app$/.test(host)) return "klap_referral";
+    if (/(^|\.)make\.com$/.test(host)) return "make_referral";
+    return "ai_tool_affiliate";
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest("a[href]") : null;
+    if (!a) return;
+    var url;
+    try { url = new URL(a.href, location.href); } catch (err) { return; }
+    if (url.protocol !== "http:" && url.protocol !== "https:") return;
+    var host = url.hostname.toLowerCase();
+    var aff = a.getAttribute("data-aff");
+    if (!aff && !AFF_HOSTS.test(host)) return;
+    var text = (a.textContent || "").replace(/\s+/g, " ").trim();
+    if (!text) text = a.getAttribute("aria-label") || "";
+    track("affiliate_click", {
+      link_url: url.href,
+      link_text: text.slice(0, 100),
+      link_domain: host,
+      page_type: pageType(),
+      item_id: itemId(a, host, url),
+      channel: channel(host),
+      tool_name: aff || defaultTool(host),
+      category: a.getAttribute("data-cat") || defaultCat(host),
+      location: a.getAttribute("data-loc") || pageType()
+    });
+  }, true);
+})();
+
+/* ── 프롬프트 복사 (prompt_copy) ── */
+(function () {
+  "use strict";
+  function track(event, params) {
+    try { if (typeof gtag === "function") gtag("event", event, params || {}); } catch (e) {}
+  }
+  var toast = document.getElementById("toast");
+  function showToast(msg) {
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add("on");
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(function () { toast.classList.remove("on"); }, 1800);
+  }
+  function legacyCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "-1000px";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest ? e.target.closest("[data-copy]") : null;
+    if (!btn) return;
+    var text = btn.getAttribute("data-copy") || "";
+    function done(ok) {
+      if (!ok) { showToast("복사가 안 되면 프롬프트를 길게 눌러 선택해 주세요"); return; }
+      btn.classList.add("done");
+      var label = btn.querySelector(".copy-label");
+      if (label) {
+        var prev = label.textContent;
+        label.textContent = "복사됨";
+        setTimeout(function () { label.textContent = prev; btn.classList.remove("done"); }, 1600);
+      }
+      showToast("프롬프트를 복사했습니다");
+      track("prompt_copy", { tip_id: btn.getAttribute("data-tip") || "" });
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(legacyCopy(text)); });
+    } else {
+      done(legacyCopy(text));
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
