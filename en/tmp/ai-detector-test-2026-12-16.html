@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Same AI Email, Three Detectors: Two Say 100% AI — and Last Week One Said 7%</title>
+<meta name="description" content="I ran one AI-written status update in two tones through Originality.ai, ZeroGPT and Copyleaks on 16 Dec 2026. Two said 100% AI both times.">
+</head>
+<body>
+<h1>Same AI Email, Three Detectors: Two Say 100% AI — and Last Week One Said 7%</h1>
+<p><em>One AI-written status update, two tones, three detectors, measured on 16 December 2026 — including the score that moved 81 points with no edit.</em></p>
+<p><em>Some links in this post are affiliate links. If you subscribe through one I may earn a commission, and it costs you nothing extra. Every number below comes from scans I ran myself on 16 December 2026 — nothing here is copied from a vendor's marketing page.</em></p>
+<h2>The short version</h2>
+<p>I wrote one weekly status update for my team. Then I rewrote the same update in plain speech. Both versions were written by an AI — by me, using one. The facts, the numbers, the ask, and the signature are identical. The only variable is tone.</p>
+<p>Then I ran both through three AI detectors, one after another, in a single browser session.</p>
+<ul>
+<li><strong>ZeroGPT:</strong> 100% AI. Both versions.</li>
+<li><strong>Copyleaks:</strong> 100% AI. Both versions.</li>
+<li><strong>Originality.ai:</strong> 97% AI for the formal version, 88% for the plain one.</li>
+</ul>
+<p>And eight days ago, with the <em>exact same plain paragraph</em>, Originality.ai said <strong>7% AI</strong>.</p>
+<p>That last number is the reason I'm writing this instead of a "which detector wins" post. The interesting finding isn't that one tool is better. It's that a detector score is one model's opinion on one day, and most of them don't move at all when the writing does.</p>
+<h2>What I actually ran</h2>
+<p>Two texts, verbatim, unchanged between tools. No paraphrasing tool, no editing in between, no trimming.</p>
+<p><strong>Text A — the boardroom version (148 words, 1,008 characters):</strong></p>
+<blockquote>
+<p>Subject: Weekly Status Update - Project Atlas</p>
+<p>Dear Team, I hope this email finds you well. I am writing to provide you with a comprehensive summary of our progress on Project Atlas for the week ending December 5th. First and foremost, I would like to emphasize that we have made significant strides in aligning our key deliverables with the strategic objectives outlined during the previous planning cycle. The new onboarding flow was successfully rolled out to the entire cohort, resulting in a measurable improvement in activation metrics and overall user engagement. Furthermore, cross-functional collaboration with the design team has been instrumental in refining the user experience and ensuring seamless stakeholder alignment across the organization. It is imperative that we continue to leverage these synergies, prioritize high-impact initiatives, and maintain this momentum. Please do not hesitate to reach out should you require any additional information or clarification.</p>
+<p>Best regards,</p>
+<p>Heejae</p>
+</blockquote>
+<p><strong>Text B — the same update in plain speech (120 words, 640 characters):</strong></p>
+<blockquote>
+<p>Quick update on Atlas before Monday.</p>
+<p>Onboarding went out to the whole cohort this week. Activation is up, and it's the first real jump since October. I'll bring the chart Monday, but it's not a rounding error this time.</p>
+<p>Design sat in on the flow reviews, which is why the sign-up screen finally stopped scaring people off. That one change did most of the work.</p>
+<p>Two things I need from you: do we ship the billing change before the holiday code freeze, and can I get one more day of QA? I don't want a repeat of November, when we rushed it and spent a week cleaning up.</p>
+<p>Everything else is on track. Ping me if something looks off.</p>
+<p>Heejae</p>
+</blockquote>
+<p>Run on <strong>16 December 2026, 14:05–14:25 KST</strong>, logged out for ZeroGPT and Copyleaks (both allow it), logged in to a free Originality.ai account for that one.</p>
+<h2>The measured results</h2>
+<figure><img src="https://phappyj.github.io/cheatkey/en/tmp/ai-detector-table-1-results-2026-12-16.png" alt="Figure 1 — the same two paragraphs, three detectors, 16 December 2026."><figcaption>Figure 1 — the same two paragraphs, three detectors, 16 December 2026.</figcaption></figure>
+
+<p>Scan IDs if you want to check the receipts on Originality's side: 62728159 (A), 62728178 (B), 62728203 (B re-run).</p>
+<h2>Result 1: two of three tools don't care about tone at all</h2>
+<p>Copyleaks and ZeroGPT returned the same verdict for both versions: 100% AI.</p>
+<p>The internal numbers do show they noticed <em>something</em>. Copyleaks counted <strong>13 "AI phrases"</strong> in the formal version and <strong>2</strong> in the plain one — it clearly recognised that the plain text was less stock-phrase-heavy — and then scored both <strong>100%</strong>. ZeroGPT's sentence highlighting marks nearly every line in both versions, with no sentence left green.</p>
+<p>If you've ever been told "the detector says 100%, you cheated," this is the part worth sitting with. Two independent, well-known tools, given text that a human deliberately rewrote into a different register, produced identical verdicts and no gradient between them. A 100% from this class of tool means "this reads like model output to us," not "100% of this was generated."</p>
+<h2>Result 2: Originality moved — 9 points today, 90 points eight days ago</h2>
+<p>On 16 December, tone moved Originality.ai's score from 97% to 88%. Nine points for a full rewrite of voice.</p>
+<p>On 9 December, the same two texts scored <strong>97% and 7%</strong>. Ninety points.</p>
+<p>Same account. Same detector label on the result page ("Originality 5.0", version 5.0.3 in the app footer). Same texts, byte for byte — I keep them in plain <code>.txt</code> files so the input can't drift. The plain paragraph went from "93% likely original" to "88% likely AI" in eight days with nobody touching it.</p>
+<p>I re-ran the plain text a second time today to see whether 88% was a fluke: 88% again. So today's number is stable; it's the <em>week-over-week</em> number that isn't.</p>
+<p>I can't tell you from outside why. It could be a model update rolled out quietly, a retrained classifier, or scoring changes in how they weigh sentence-level evidence. What I can tell you is that the difference between "this person is clean" and "this person is cooked" — 7% versus 88% — was produced by a date change, not by an edit. Their own result page says it plainly: <em>"AI detectors are highly accurate but they are not perfect."</em></p>
+<p>That sentence is doing a lot of work, and it's the single most useful thing on the page.</p>
+<h2>Result 3: I couldn't test GPTZero, and I'm not going to guess</h2>
+<p>GPTZero was in the plan for this article. When I pasted the text and hit Scan, the free check now hands off to <code>app.gptzero.me</code>, which sits behind an hCaptcha "verify your browser" wall. It didn't clear on a normal, non-automated browser session after 60+ seconds.</p>
+<p>I could have found a number somewhere else and written it into the table. I'd rather leave the cell honest: <strong>not measured</strong>. Its pricing is below, read live from its own pricing section, because that part I could see.</p>
+<h2>Live pricing, checked today (16 December 2026)</h2>
+<figure><img src="https://phappyj.github.io/cheatkey/en/tmp/ai-detector-table-2-pricing-2026-12-16.png" alt="Figure 2 — pricing read live from each vendor on 16 December 2026."><figcaption>Figure 2 — pricing read live from each vendor on 16 December 2026.</figcaption></figure>
+
+<p>Two pricing details I checked because they change the maths, not just the sticker:</p>
+<p><strong>Originality's free tier is a one-time allowance, not a monthly refill.</strong> The plan card says "10K words (100 credits one time)", and its comparison table separately lists "60 credits (3 scans/day), renews daily" for Basic. Whichever applies to your account, it is not a monthly 10K. The FAQ is explicit on metering: 1 credit per 100 words for an AI check, 2 credits per 100 words for AI + plagiarism. My 148-word email on an AI-only scan cost 2 credits — 1.48 credits' worth of words, charged as 2.</p>
+<p><strong>Copyleaks' free scan is per scan, not per month.</strong> 25,000 characters, no account. That's about 24 copies of a 1,000-character email per paste, and each paste is independent. The monthly credits only start when you sign up.</p>
+<p>And the practical version of all that: on Originality's Pro plan, 2,000 credits a month is 200,000 words, or roughly <strong>1,000 scans of the email above</strong>. That's $12.95 a month billed yearly. Copyleaks Personal's 25,000 words a month is about 170 of the same email.</p>
+<h2>What the flagged sentences tell you (this is the useful part)</h2>
+<p>Across all three tools, the same phrases did the damage in Text A:</p>
+<ul>
+<li>"I hope this email finds you well."</li>
+<li>"First and foremost, I would like to emphasize that…"</li>
+<li>"It is imperative that we continue to leverage these synergies…"</li>
+<li>"Please do not hesitate to reach out…"</li>
+</ul>
+<p>None of those are evidence of AI authorship. They're evidence of <em>corporate register</em> — the same lines a human who has written 500 status updates produces on autopilot. That's exactly why the plain version scored differently where the tool was able to differentiate at all: "Ping me if something looks off" and "That one change did most of the work" don't appear in any RLHF dataset's opening paragraph.</p>
+<p>So if a detector flags a document, open the sentence view before you do anything else. If the red lines are all transitions and formal connectors, the tool has told you about the writer's style, not their process.</p>
+<h2>Who should actually pay for what</h2>
+<p><strong>Originality.ai</strong> — if you're checking your own work or a freelancer's at sentence level, and you want AI detection, plagiarism and six other checks in one report with a shareable link. It's the only one of the three that produced a different score for different writing on the same day, and the credit maths are transparent. It's also the one whose score I'd least trust as a single data point a week later, which is why the workflow below matters more than the tool. <a href="https://originality.ai/?via=heejae">Start on the free plan</a> — 100 credits, no card.</p>
+<p><strong>Copyleaks</strong> — free, no sign-in, blunt. Good for one thing: a fast "does this look 100% machine-made" pass on a document you already suspect. Do not use it for borderline calls.</p>
+<p><strong>ZeroGPT</strong> — fastest free gut-check in a browser, 15,000 characters, no account. Treat its percentage as a shrug with a number attached.</p>
+<p><strong>GPTZero</strong> — cheapest entry paid tier at $12.99/mo billed yearly, and the free 10,000 words/month is real. I couldn't get a scan through today, so I have no opinion on its accuracy, and I'd rather say that than pretend.</p>
+<p>If you want the rest of the tools I've tested this way — with the same rule that every price is read live on the day — they're all here: <strong><a href="https://phappyj.github.io/cheatkey/en/">phappyj.github.io/cheatkey/en/</a></strong>.</p>
+<h2>The five-step check I use before I accuse anyone</h2>
+<p>I've been on both sides of this: sending work that was flagged, and reviewing work I suspected. This is the order that has kept me from embarrassing myself.</p>
+<ol>
+<li><strong>Scan the whole document, not the opening paragraph.</strong> Every tool here scores differently on a 100-word fragment versus a 900-word document.</li>
+<li><strong>Run the same text twice, and again a few days later.</strong> If the number moves more than 10 points with no edit, you're looking at noise. Mine moved 81 points in eight days.</li>
+<li><strong>Read the sentence-level highlights.</strong> Flagged transitions are style. Flagged specifics — invented numbers, impossible claims — are a different conversation.</li>
+<li><strong>Ask for the revision history.</strong> A Google Doc's version history, a Notion page's edit log, a timestamped commit. That's evidence. A percentage is not.</li>
+<li><strong>Say what you measured, not what you concluded.</strong> "This paragraph scored 88% on Originality and 100% on Copyleaks today" is a fact you can defend. "You used AI" is a claim those same tools cannot support.</li>
+</ol>
+<h2>What I changed in my own workflow</h2>
+<p>I used to run a detector before publishing and take the number as a verdict. Now I run it as a smoke alarm: if it screams, I look for what's actually in the room. The plain-speech rewrite I did for this test is now the default draft I compare against — not because it fools detectors, but because when a tool <em>does</em> differentiate, the plain version is the one that lets me see which sentences were doing the work.</p>
+<p>And I stopped quoting single scores to other people. "Originality says 88%" is a sentence that expires. "Originality said 88% today, 7% last week, same text" is one that doesn't.</p>
+<hr />
+<p><em>Method note: all scans were run by me on 16 December 2026 between 14:05 and 14:25 KST. Originality.ai scans used a free account (phappyj@gmail.com; it held 96 of its 100 sign-up credits at the start of today's session and 90 after three scans) with AI Score only selected. ZeroGPT and Copyleaks scans were run logged out. The two texts are identical to the ones I scanned on 9 December 2026; that earlier Originality run is on record as scans 62269863 (97%) and 62269882 (7%). Pricing was read from originality.ai/pricing, copyleaks.com/pricing, gptzero.me and zerogpt.com/pricing on the same day; ZeroGPT's personal plan cards did not render on its pricing page in my browser, so no ZeroGPT paid price appears here.</em></p>
+</body>
+</html>
