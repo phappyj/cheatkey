@@ -38,6 +38,10 @@ TODAY = dt.date.today().isoformat()
 
 # 검색 유입용 제목·설명. 없으면 deals.json 값에서 자동 생성한다.
 SEO_OVERRIDES = {
+    "tip-020": {
+        "title": "Gmail 별표 → 구글시트 할 일 자동 기록 Make.com 사용법 (답장 초안까지, 무료 1,000크레딧) | 직장인 치트키",
+        "desc": "출근길에 읽은 메일을 잊지 않으려고 별표만 눌러두면, Make가 최대 15분 뒤 메일을 읽어 마감일·할 일을 구글시트 To-Do에 한 줄로 넣고 답장 초안을 Gmail 임시보관함에 저장합니다. 2026-12-17 make.com 요금 페이지에서 확인한 무료 1,000크레딧·최소 15분 간격·활성 시나리오 2개, Gmail Watch emails의 Gmail filter(is:starred)와 Create a draft email, Google Sheets Add a Row, Make AI Toolkit의 Extract information from text 모듈명과 메일 1통 약 7크레딧 추정, 별표 트리거를 공식 문서에서 확인하지 못한 점까지 정리했습니다.",
+    },
     "tip-019": {
         "title": "영수증 사진 시트 자동 입력 Make.com 사용법 — 날짜·가맹점·금액을 AI로(무료 1,000크레딧) | 직장인 치트키",
         "desc": "영수증을 폰으로 찍어 드라이브 폴더에 넣으면 Make가 AI로 가맹점·날짜·금액을 읽어 구글시트에 한 줄씩 쌓습니다. 2026-12-15 make.com 요금 페이지에서 확인한 무료 1,000크레딧·최소 15분 간격·파일 5MB 제한·Core 월 $12, Make AI Content Extractor의 '영수증 정보 추출' 모듈과 크레딧 추정치(1장 약 13), 실제로 돌려보지 못한 부분까지 정리했습니다.",
@@ -119,6 +123,11 @@ SEO_OVERRIDES = {
 # 첫 화면(히어로 직하) 카드용 문구. 없으면 deals.json 의 sub/note 에서 자동으로 만든다.
 # result: 이 툴이 해주는 핵심 결과 한 줄 / cta: 1탭 버튼 문구 / free: 무료 한도·주의점 한 줄
 HERO = {
+    "tip-020": {
+        "result": "메일 별표 → 15분 뒤 시트 To-Do 한 줄 + 답장 초안",
+        "cta": "Make 무료로 시작하기",
+        "free": "무료 월 1,000크레딧·15분 간격 · 메일 1통 약 7크레딧이면 월 100통 안팎",
+    },
     "tip-018": {
         "result": "월말 취합 → 새 행이 들어오면 취합표에 한 줄씩",
         "cta": "Make 무료로 시작하기",

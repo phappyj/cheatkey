@@ -2,6 +2,34 @@
  "updated": "2026-12-17",
  "tips": [
   {
+   "id": "tip-020",
+   "no": "20",
+   "tag": "AI · 메일·할 일",
+   "title": "출근길에 읽고 까먹는 메일, <span class=\"accent\">별표 하나</span>로 <span class=\"accent\">할 일·답장</span>까지",
+   "sub": "출근길에 읽고 지나간 메일, 별표(★)만 눌러두면 최대 15분 뒤 Make가 그 메일을 읽어 마감일·할 일을 구글시트 To-Do에 한 줄로 넣고, 답장 초안까지 Gmail 임시보관함에 저장합니다. 내가 하는 일은 별표 하나이고, 설정은 6개 모듈로 10분입니다. 무료 플랜 월 1,000크레딧이면 AI 몫을 빼고 메일 100통 안팎까지 0원입니다. 다만 AI가 뽑은 날짜·할 일은 틀릴 수 있어 '확인' 열은 남겨 두고, 별표 감시는 15분마다 도는 방식이라 누르자마자 반영되지는 않습니다.",
+   "steps": [
+    {
+     "k": "1. Gmail 라벨 하나 + 별표만 감시하는 필터 (모듈 1~2)",
+     "v": "먼저 Gmail에서 라벨 하나를 만듭니다. 이름은 ai-todo 정도면 됩니다. 이 라벨은 '이미 자동화가 처리한 메일'을 표시하는 용도라서, 나중에 같은 메일이 두 번 잡히는 걸 막아 줍니다. 그다음 Make에서 새 시나리오를 열고 첫 모듈로 Gmail > Watch emails를 놓습니다. Filter type을 Simple filter가 아니라 Gmail filter로 바꾸고 검색어 칸에 is:starred -label:ai-todo 를 넣으세요. Folder는 받은편지함이 아니라 모든 메일(All Mail)로 두고, Criteria는 All emails, Limit은 10, Mark email as read는 No로 둡니다. 두 번째 모듈은 Gmail > Get an email로 본문(Full content)을 받아옵니다. 여기서 보낸사람·제목·본문·스레드 ID가 다음 단계 재료가 됩니다. 무료 플랜은 실행 간격이 최소 15분이라 별표를 눌러도 최대 15분 뒤에 처리됩니다."
+    },
+    {
+     "k": "2. AI가 마감일·할 일을 뽑기 (모듈 3)",
+     "v": "세 번째 모듈은 Make AI Toolkit > Extract information from text입니다. Text에는 2번 모듈의 본문과 제목을 매핑하고, Information에 항목 네 개를 추가합니다 — 마감일(YYYY-MM-DD), 할 일(한 문장), 답장 필요(Y/N), 요약(20자). 각 항목의 Description에 형식을 적어 두면 결과가 훨씬 안정적입니다. Make AI Toolkit은 Make 자체 AI Provider를 쓰기 때문에 무료 플랜에서도 돌아가고, Free 플랜은 주간 입력 토큰 200,000까지입니다(AI 모듈 크레딧은 토큰 기반이라 메일 길이에 따라 달라집니다). 날짜가 본문에 없으면 비워 두라고 지시해 두세요 — 없는 마감일을 만들어내는 게 이 자동화에서 제일 위험한 실수입니다."
+    },
+    {
+     "k": "3. 시트 한 줄 + 답장 초안 + 중복 방지 (모듈 4~6)",
+     "v": "네 번째 모듈은 Google Sheets > Add a Row입니다. 시트에 마감일·할 일·보낸사람·메일 링크·확인 다섯 열을 만들고, 2단계 값과 Watch emails의 스레드 링크를 매핑합니다. '확인' 열에는 '자동'이 적히게 해 두고 월말에 그 열만 훑으세요. 다섯 번째는 Gmail > Create a draft email로, Thread ID에 1번 모듈의 스레드 ID를 매핑하면 같은 대화의 답장으로 임시보관함에 들어갑니다. 본문에는 2단계의 '할 일'과 톤 지시(사내 말투, 3줄)를 넣어 두면 그대로 보내기 전에 다듬기만 하면 됩니다. 여섯 번째는 Gmail > Update email labels로 ai-todo 라벨을 붙여 중복 처리를 막습니다. 다 만든 뒤 Run once로 내 메일 한 통을 별표해 시트·초안이 실제로 생기는지 먼저 확인하고 켜세요. 크레딧은 메일 1통에 Watch 1 + Get 1 + 시트 1 + 초안 1 + 라벨 1 = 5에 AI 토큰이 더해져 대략 7 안팎이고, 무료 1,000크레딧이면 월 100~140통 정도가 됩니다."
+    }
+   ],
+   "note": "2026-12-17 08:40~09:10 KST에 공개 페이지만 열어 확인한 조건입니다. Make 계정 로그인·시나리오 실행은 하지 않았기 때문에 실제 반영 시간·크레딧 소모·추출 정확도는 제가 돌려 본 값이 아니고, 영상 속 Gmail·시트·초안 화면도 캡처가 아니라 순서를 그린 도식입니다. 확인한 것: ① make.com/pricing — Free $0/월 1,000크레딧, 최소 실행 간격 15분, 활성 시나리오 2개, 실행 1회 최대 5분, 파일 1개 최대 5MB, 실행 로그 7일 / Core 월 $12(1,000크레딧당 $1.20)·Pro $21·Teams $38, Make AI Toolkit과 AI Content Extractor는 전 플랜 포함 ② apps.make.com/gmail-modules — Watch emails(Filter type: Simple filter 또는 Gmail filter, Folder·Label·Criteria·Limit·Mark as read), Get an email, Create a draft email(Thread ID로 기존 대화에 붙임), Update email labels ③ apps.make.com/google-sheets — Watch New Rows, Add a Row ④ apps.make.com/ai-tools — Make AI Toolkit의 Simple Text Prompt·Extract information from text, 전 플랜에서 Make AI Provider 사용, Free 플랜은 주간 입력 토큰 200,000 한도, 크레딧은 토큰·오퍼레이션 기반 ⑤ help.make.com/credits — AI가 아닌 앱은 1오퍼레이션=1크레딧, AI Toolkit은 토큰 기반. 확인하지 못한 것: ① 별표 트리거 — Watch emails는 '새 메일이 왔을 때' 도는 폴링 트리거라 공식 문서에 '별표하면 실행'이라고 적혀 있지 않습니다. Make 커뮤니티(2022) 답변은 Gmail filter에 is:starred를 넣는 방식으로 별표를 잡는다고 안내하지만, 이미 받은 지 오래된 메일을 나중에 별표할 때도 잡히는지는 계정에서 확인하지 못했습니다. 처음 15분 안에 시트에 안 들어오면 Run once로 다시 돌려 보세요 ② 메일 1통당 크레딧 — 위 7은 모듈 수(5)에 AI 토큰 몫을 얹은 추정치입니다 ③ 새 별표가 없을 때 도는 빈 체크가 크레딧을 쓰는지는 확인하지 못했습니다 ④ 실제 추출 정확도(한국어 업무 메일·회신 요청 표현). (Make.com 제휴 링크 · 가입 시 수수료를 받을 수 있습니다)",
+   "prompt": "너는 받은 메일에서 '내가 해야 할 일'만 뽑는 비서다. 아래 메일을 읽고 JSON 하나만 출력한다. 설명·인사말은 쓰지 않는다.\n\n[뽑을 필드]\ndeadline   요청받은 마감일 YYYY-MM-DD (없으면 null)\ntodo       내가 해야 할 일 한 문장 (동사로 시작)\nreply      답장이 필요한가 true 또는 false\nreply_draft 답장이 필요하면 3줄 초안 (사내 말투, 인사 1줄 + 확인/일정 1줄 + 마무리 1줄), 아니면 null\nreason     마감일을 그렇게 판단한 근거를 메일에서 그대로 인용\nconfidence high 또는 low\n\n[규칙]\n1. 메일 본문에 있는 날짜만 쓴다. '최대한 빨리'처럼 날짜가 없으면 deadline은 null.\n2. 요청·부탁·회신 기한이 없고 안내만 하는 메일이면 todo는 \"읽고 보관\", reply는 false.\n3. 광고·뉴스레터·자동 알림은 {\"skip\":true}만 출력한다.\n4. 금액·계좌·주민번호 같은 개인정보는 옮겨 적지 않는다.\n5. 확신이 없으면 confidence를 low로 두고, 지어내지 않는다.\n\n[출력 예시]\n{\"deadline\":\"2026-03-06\",\"todo\":\"워크숍 견적서 회신\",\"reply\":true,\"reply_draft\":\"안녕하세요, 참석 인원 12명으로 확정되었습니다.\\n견적서는 금요일 오전까지 회신드리겠습니다.\\n감사합니다.\",\"reason\":\"금요일까지 회신 부탁드립니다\",\"confidence\":\"high\"}\n\n[메일]\n제목: {{제목}}\n보낸사람: {{보낸사람}}\n본문:\n{{본문}}",
+   "link": "https://www.make.com/en/register?pc=cheatkey",
+   "linkLabel": "Make.com 무료로 시작하기 (1,000크레딧) →",
+   "published": "2026-12-17T08:30:00+09:00",
+   "views": [],
+   "tool": "Make.com"
+  },
+  {
    "id": "tip-019",
    "no": "19",
    "tag": "AI · 영수증·경비",
