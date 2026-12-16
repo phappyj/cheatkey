@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "tips": [
   {
    "id": "tip-019",
@@ -593,7 +593,8 @@
      "cons": "후기 94개로 적음",
      "best": false
     }
-   ]
+   ],
+   "views": 117
   },
   {
    "id": "deal-026",
@@ -800,7 +801,7 @@
      "best": false
     }
    ],
-   "views": 1237
+   "views": 1239
   },
   {
    "id": "deal-023",
@@ -1352,7 +1353,7 @@
      "best": false
     }
    ],
-   "views": 177
+   "views": 179
   },
   {
    "id": "deal-015",
@@ -2084,7 +2085,7 @@
      "best": false
     }
    ],
-   "views": 1197
+   "views": 1199
   },
   {
    "id": "deal-005",
@@ -2386,7 +2387,7 @@
      "best": false
     }
    ],
-   "views": 538
+   "views": 539
   },
   {
    "id": "deal-001",
@@ -2444,5 +2445,5 @@
    "views": 184
   }
  ],
- "viewsAsOf": "2026-12-16"
+ "viewsAsOf": "2026-12-17"
 }
