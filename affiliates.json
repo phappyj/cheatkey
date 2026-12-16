@@ -325,6 +325,7 @@
    "partner_since": "2026-11-19",
    "status": "active — en hub Hero Pick 2026-12-09 22:30 global short (two-verdict test) + section 03 card + verified stack #3 'AI check'; moved out of the collapsed tool list the same day so the list keeps 13 entries",
    "placed_on": [
+    "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'Same AI Email, Three Detectors: Two Say 100% AI — and Last Week One Said 7%' (2026-12-16): https://dev.to/workcheatkeyai/same-ai-email-three-detectors-two-say-100-ai-and-last-week-one-said-7-44cp · https://medium.com/@workcheatkeyai/same-ai-email-three-detectors-two-say-100-ai-and-last-week-one-said-7-9c34d5ac159f",
     "en/index.html (Hero Pick + section 03 'Try today's pick, free', 2026-12-09 22:30 global short — replaced Speak AI; Speak AI returned to the collapsed list as the Dec 2 pick)",
     "en/tools/originality-ai.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
     "kr/index.html (phappyj.github.io/cheatkey) — tip-008 card, 2026-11-24 08:30",
@@ -362,7 +363,16 @@
     "credits_after": "96",
     "tool_caveat_on_screen": "result page: 'AI detectors are highly accurate but they are not perfect'"
    },
-   "video_2026_12_09": "downloads/cheatkey-global-short-2026-12-09-2230-originality.mp4 (11.77s, 1080x1920, 6 cuts)"
+   "video_2026_12_09": "downloads/cheatkey-global-short-2026-12-09-2230-originality.mp4 (11.77s, 1080x1920, 6 cuts)",
+   "measured_run_2026_12_16": {
+    "account": "phappyj@gmail.com, Free plan; 96 credits at the start of the session, 90 after three scans",
+    "scan_a": "62728159 · 148 words, boardroom-voice status update · AI Score only · 2 credits · 97% Likely AI / 3% Likely Original",
+    "scan_b": "62728178 · 120 words, the same update in plain speech · 2 credits · 88% Likely AI / 12% Likely Original",
+    "scan_b_rerun": "62728203 · identical text re-scanned the same minute · 88% Likely AI — stable within the day",
+    "reproducibility": "The SAME plain paragraph scored 7% AI on 2026-12-09 (scan 62269882) and 88% AI on 2026-12-16 — an 81-point move with no edit, same account, same 'Originality 5.0' / 5.0.3 label. Treat one score as a signal and re-run after a few days.",
+    "compared": "ZeroGPT 100%/100%, Copyleaks 100%/100% on the same two texts (2026-12-16); GPTZero could not be scanned (hCaptcha wall on app.gptzero.me)"
+   },
+   "pricing_checked_2026_12_16": "2026-12-16 14:2x KST — originality.ai/pricing: Free $0 'No subscription required', 10K words (100 credits one time), 1 credit = 100 words; the comparison table separately lists Basic '60 credits (3 scans/day), renews daily'. Pro $14.95/mo monthly / $12.95/mo billed yearly ($155.40/yr, 'save $24'), 200K words (2,000 credits)/mo, extra seat $9.95 monthly / $8.62 yearly. Enterprise $179/mo / $136.58/mo yearly ('save $509'), 1.5M words, API. FAQ: 1 credit per 100 words AI-only, 2 credits per 100 words AI + plagiarism."
   },
   {
    "id": "speakai",
@@ -848,6 +858,13 @@
    "devto": "https://dev.to/workcheatkeyai/make-vs-zapier-vs-n8n-the-same-workflow-costs-270-2665-and-eu800-per-1000-runs-1ond",
    "medium": "https://medium.com/@workcheatkeyai/make-vs-zapier-vs-n8n-the-same-workflow-costs-2-70-26-65-and-8-00-per-1-000-runs-ca10f8db8b0e",
    "notes": "Automation-metering comparison, first of its kind in this series (no overlap with the video/meeting/slides articles). Real runs: Make free org, 2-module scenario, history shows Credits 2 / Operations 2 (1 credit per module). Zapier: new account starts on a 29-day Pro trial (1,000 tasks, expires 2027-01-08); a 3-step Zap (Schedule → Formatter → Code) ran with 0 tasks booked because test runs are not billed, so Zapier's per-run cost is derived from its own rules: polling free, built-in tools (Filter/Formatter/Paths/Delay/Looping/Sub-Zap/Digest/Manager/Storage/Tables) free, app actions 1 task, Code not on that list. n8n priced only (self-hosting needs a server; cloud needs a card). Tables rendered to PNG for the Medium import (en/tmp/automation-cost-table-1.png / -2.png). Dev.to AI label 'Some AI (AI-assisted)', tags automation/productivity/tools/saas, cover downloads/cheatkey-article-cover-automation-cost-2026-12-09-1000x420.png. Medium: canonical set to the Dev.to URL ('Canonical link successfully updated'), topics Productivity/Automation/Developer Tools, SEO description 145 chars; the import dropped the title block, so a title block was re-created in the editor before the final 'Save and publish' — known blemish: the vendor quote reads 'new data-only' (the importer converts an em dash inside the quoted line, and in-editor typing cannot insert mid-text). Screens: downloads/devto-2026-12-09.png, downloads/medium-2026-12-09.png"
+  },
+  {
+   "date": "2026-12-16 KST",
+   "title": "Same AI Email, Three Detectors: Two Say 100% AI — and Last Week One Said 7%",
+   "devto": "https://dev.to/workcheatkeyai/same-ai-email-three-detectors-two-say-100-ai-and-last-week-one-said-7-44cp",
+   "medium": "https://medium.com/@workcheatkeyai/same-ai-email-three-detectors-two-say-100-ai-and-last-week-one-said-7-9c34d5ac159f",
+   "notes": "AI-detector benchmark, first of its kind in this series. Two texts, byte-identical to the ones scanned on 2026-12-09 (148-word boardroom status update / 120-word plain-speech rewrite, both written by me), re-run on 16 Dec 2026 14:05-14:25 KST. Originality.ai (AI Score only, 2 credits/scan): A 97% AI (scan 62728159), B 88% AI (62728178), B re-run 88% (62728203); 96->90 credits. ZeroGPT (logged out): A 100% AI (1,008 chars / 148 words), B 100% AI (640 chars / 119 words). Copyleaks (logged out, 25,000-char box): A 100% AI (149 AI/0 human, 13 AI phrases, sensitivity 2/3), B 100% AI (120 AI/0, 2 AI phrases). KEY FINDING: the SAME plain paragraph scored 7% AI on 2026-12-09 and 88% AI on 2026-12-16 — 81 points with no edit, same account, same 'Originality 5.0' label. GPTZero could not be measured: its free scan now routes to app.gptzero.me behind an hCaptcha that did not clear after 60+ s on a normal browser; brief allowed substituting Copyleaks. GPTZero pricing was still read live and appears in the article's pricing table. Pricing (2026-12-16): Originality Free $0 100 credits one time (10K words; plan table also lists 60 credits renewing daily = 3 scans/day), Pro $14.95/mo monthly or $12.95/mo billed yearly ($155.40/yr), Enterprise $179 / $136.58 yearly; Copyleaks free 25,000 characters per scan with no account, Personal $16.99/mo or $13.99/mo yearly ($167.88/yr, 300,000 words), Pro $99.99 / $74.99 yearly (25 seats); GPTZero Free 10,000 words/mo + 1 Advanced scan + 5 AI Highlights, Premium $23.99/mo or $12.99/mo yearly (300K words), Professional $45.99 / $24.99 yearly (500K words); ZeroGPT $0 forever, 15,000 characters per box, no card — its personal plan cards did not render on zerogpt.com/pricing today, so no ZeroGPT paid price was quoted. Dev.to: AI disclosure 'Some AI (AI-assisted)' (public label 'AI-assisted'), tags ai/writing/productivity/tools (only 3 registered: ai, writing, productivity), cover downloads/cheatkey-article-cover-ai-detector-2026-12-16-1000x420.png. Medium: imported from the noindex page https://phappyj.github.io/cheatkey/en/tmp/ai-detector-test-2026-12-16.html (both comparison tables rendered to PNG and embedded), canonical set to the DEV URL (verified in the live page head: link rel=canonical = dev.to article), topics Artificial Intelligence/Productivity/Writing, SEO description 139 chars, the temp page now meta-refreshes to the DEV article so Medium's 'Originally published at' footer resolves. Known blemish: the import merged the deck and the affiliate disclosure into one italic block; split in the editor before publishing. Checks: DEV curl 200 with 'AI-assisted' + tables; Medium 403 to curl (Cloudflare) but verified logged-in and canonical tag read live. Screens: downloads/devto-2026-12-16.png, downloads/medium-2026-12-16.png"
   }
  ]
 }
