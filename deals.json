@@ -621,7 +621,8 @@
      "cons": "블루투스·멀티페어링 없음",
      "best": false
     }
-   ]
+   ],
+   "views": 191
   },
   {
    "id": "deal-027",
@@ -897,7 +898,7 @@
      "best": false
     }
    ],
-   "views": 1239
+   "views": 1241
   },
   {
    "id": "deal-023",
@@ -2483,7 +2484,7 @@
      "best": false
     }
    ],
-   "views": 539
+   "views": 540
   },
   {
    "id": "deal-001",
@@ -2541,5 +2542,5 @@
    "views": 184
   }
  ],
- "viewsAsOf": "2026-12-18"
+ "viewsAsOf": "2026-12-19"
 }
