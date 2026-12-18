@@ -174,9 +174,10 @@
    "cookie_days": 30,
    "payout": "$50 minimum, PayPal (FAQ says the 7th, dashboard says the 15th — confirm); dashboard currency shown as EUR",
    "dashboard": "https://affiliate.submagic.co/home",
-   "status": "active — en hub Hero Pick 2026-11-28 07:30 → demoted to the collapsed \"View all tested tools\" list 2026-11-28 22:30 when Revid took the hero",
+   "status": "active — en hub Hero Pick 2026-12-18 22:30 global short (one 11:42 interview → 22 auto-framed clips; screens from our own 29 Nov Magic Clips run) + section 03 card; earlier Hero 2026-11-28 07:30 → demoted 11-28 22:30",
    "placed_on": [
-    "en/index.html (collapsed 'View all tested tools' list, 2026-11-28 22:30, after Revid took the hero)",
+    "en/index.html (Hero Pick + section 03 'One 11-minute interview came back as 22 vertical clips', 2026-12-18 22:30 global short — replaced Pictory; Pictory returned to the collapsed list)",
+    "en/index.html (collapsed 'View all tested tools' list, 2026-11-28 22:30 → removed 2026-12-18 22:30 when Submagic took the hero)",
     "en/index.html (Hero Pick — 2026-11-28 07:30 global short, data-loc=hero_pick)",
     "en/index.html (section 03 'Try today's pick, free' — data-loc=hero_card)",
     "en/tools/submagic.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
@@ -215,7 +216,8 @@
     "timing": "Quoted ETA 13 minutes; clips were ready in about 10",
     "clips_start": "Most clips open mid-sentence ('So you have…', 'Because that's the…')",
     "source_footage": "https://www.youtube.com/watch?v=G5CAAY-unN4"
-   }
+   },
+   "pricing_checked_2026_12_18": "2026-12-18 22:36-22:38 KST, submagic.co/pricing (Monthly toggle): Starter $19/mo — 45 credits, 15 captioned videos, 2 videos edited by Iris, 5 long videos clipped, 2-min video duration, export 1080p/30fps, no watermark; Pro $39/mo — 120 credits, 40 captioned, 15 long videos, 5-min, 2K; Business $69/mo — 300 credits, 100 captioned, 37 long videos, 30-min, 4K60. Yearly toggle: $12 / $23 / $41 per month (billed $144 / $276 / $492 a year). No free plan card in the compare table any more (help centre still describes 15 credits/month)."
   },
   {
    "id": "pixa",
@@ -656,9 +658,10 @@
    "platform": "FirstPromoter",
    "applied": "2026-11-19",
    "partner_since": "2026-11-20",
-   "status": "active — en hub Hero Pick 2026-12-14 22:30 global short ('792 chars in, 56.8s out — plus 2 scenes I never wrote'); returned to the hero after 11-27 and removed from the collapsed list (Rytr took its place in the list)",
+   "status": "active — en hub Hero Pick 2026-12-14 22:30 global short ('792 chars in, 56.8s out — plus 2 scenes I never wrote') → returned to the collapsed 'View all tested tools' list 2026-12-18 22:30 when Submagic took the hero (badge 'Dec 14 pick · 2 scenes I never wrote')",
    "rules": "No PPC or paid ads targeting Pictory brand name/misspellings",
    "placed_on": [
+    "en/index.html (collapsed 'View all tested tools' list — badge 'Dec 14 pick · 2 scenes I never wrote', 2026-12-18 22:30, after Submagic took the hero)",
     "en/index.html (Hero Pick + section 03 'The video it made included two scenes I never wrote', 2026-12-14 22:30 global short)",
     "en/index.html (collapsed 'View all tested tools' list 2026-11-27 22:30 → 2026-12-14 22:30, removed when it took the hero)",
     "en/index.html (Hero Pick, 2026-11-27 07:30 global short)",
@@ -801,7 +804,7 @@
    "note": "Chatbase is built for customer-facing support/sales agents (Chat Bubble, Helpdesk, voice); the internal-docs route is the Slack channel ('Answer your own team's questions from internal docs'). Apply that framing when pitching it as an internal manual bot."
   }
  ],
- "_updated": "2026-12-14 22:59 — Pictory on the en hero; 22:30 global short published to YouTube + TikTok.",
+ "_updated": "2026-12-18 22:45 — Submagic on the en hero (22 clips from one 11:42 interview); 22:30 global short published to YouTube + TikTok.",
  "_published_articles": [
   {
    "date": "2026-11-26 KST",
