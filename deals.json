@@ -621,7 +621,8 @@
      "cons": "유선 전용 · 리모컨 없음",
      "best": false
     }
-   ]
+   ],
+   "views": 86
   },
   {
    "id": "deal-028",
@@ -966,7 +967,7 @@
      "best": false
     }
    ],
-   "views": 1241
+   "views": 1247
   },
   {
    "id": "deal-023",
@@ -1311,7 +1312,7 @@
      "best": false
     }
    ],
-   "views": 711
+   "views": 712
   },
   {
    "id": "deal-018",
@@ -1449,7 +1450,7 @@
      "best": false
     }
    ],
-   "views": 374
+   "views": 375
   },
   {
    "id": "deal-016",
@@ -2610,5 +2611,5 @@
    "views": 184
   }
  ],
- "viewsAsOf": "2026-12-21"
+ "viewsAsOf": "2026-12-22"
 }
