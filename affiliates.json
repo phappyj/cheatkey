@@ -125,8 +125,9 @@
    "cookie_days": 60,
    "payout": "PayPal, payout email phappyj@gmail.com; verification form after first commission",
    "dashboard": "https://affiliate.decktopus.com",
-   "status": "active — en hub Hero Pick 2026-12-21 22:30 global short (one line in, a 15-slide deck out; screens are our own 29 Nov 2026 account run) + section 03 card; earlier Hero 2026-11-26 07:30 → demoted 11-26 22:30, back to Hero 2026-12-21",
+   "status": "active — returned to the collapsed 'View all tested tools' list 2026-12-23 22:30 (badge 'Dec 21 pick · 15 slides') when LoopCV took the hero; en hub Hero Pick 2026-12-21 22:30 global short (one line in, a 15-slide deck out; screens from our own 29 Nov 2026 account run); earlier Hero 2026-11-26 07:30 → demoted 11-26 22:30, back to Hero 2026-12-21",
    "placed_on": [
+    "en/index.html (collapsed 'View all tested tools' list top entry, 2026-12-23 22:30 — back in the list when LoopCV took the hero; badge 'Dec 21 pick · 15 slides')",
     "en/index.html (Hero Pick + section 03 'One line for Monday came back as a 15-slide deck', 2026-12-21 22:30 global short — replaced Submagic; Submagic returned to the collapsed list as 'Dec 18 pick · 22 clips')",
     "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — same 2026-11-30 article, Decktopus priced and linked (BF26) in a comparison against Gamma: https://dev.to/workcheatkeyai/decktopus-vs-gamma-one-monday-status-deck-and-only-one-tool-let-me-download-it-1jc6 · https://medium.com/@workcheatkeyai/decktopus-vs-gamma-one-monday-status-deck-and-only-one-tool-let-me-download-it-4dfd3d04effc",
     "KR hub tips card #13 + tips/tip-013.html — tip-013 Korean short (2026-11-29 08:30, https://youtube.com/shorts/i87PFwufFx8), data-loc tips",
@@ -597,8 +598,10 @@
    "dashboard": "https://loopcv.getrewardful.com",
    "platform": "Rewardful (instant, no manual review)",
    "partner_since": "2026-11-19",
-   "status": "active — email confirmed, link issued; en hub verified stack #2 'Job hunt' from 2026-11-26 22:30 (was hero 2026-11-25 07:30)",
+   "status": "active — en hub Hero Pick 2026-12-23 22:30 global short (one job title + city in, 15 matched jobs out in ~1 min; screens from our own 23 Dec 2026 free-account run) + section 03 card; earlier hero 2026-11-25 07:30",
    "placed_on": [
+    "en/index.html (Hero Pick + section 03 'One job title came back as 15 matched jobs in a minute', 2026-12-23 22:30 global short — replaced Decktopus)",
+    "en/index.html (verified stack #2 'Job hunt', 2026-11-26 22:30 — kept while LoopCV is the hero)",
     "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'The Same 100 Auto-Applications: €8.99, $39.99, or $99 Upfront' (2026-12-23): https://dev.to/workcheatkeyai/the-same-100-auto-applications-eu899-3999-or-99-upfront-469i · https://medium.com/@workcheatkeyai/the-same-100-auto-applications-8-99-39-99-or-99-upfront-7d6d6769cbe6",
     "en/index.html (verified stack #2 'Job hunt', 2026-11-26 22:30 — moved up from the collapsed list when Speak AI took the hero)",
     "en/tools/loopcv.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
@@ -636,7 +639,10 @@
     "speed": "City dropdown spun 20+ s before reopening; matches table 'Loading items...' about 25 s; app pages took 20-60 s to load.",
     "no_applications_sent": "True — auto-apply left off for the whole test; nothing was sent to any employer.",
     "screens": "browser/loopcv-loops-free-2026-12-23-123346.png, browser/loopcv-matches-list-2026-12-23-123508.png"
-   }
+   },
+   "video_2026_12_23": "downloads/cheatkey-global-short-2026-12-23-2230-loopcv.mp4 (14.07s, 1080x1920, 30fps, 6 cuts, 1.31MB upload copy) — YouTube https://youtube.com/shorts/qlMdhdFNlO4 (public, title 'One Job Title. One City. 15 Matched Jobs in 1 Minute. #Shorts', pinned first comment by @workcheatkeyai, related video 11-25 LoopCV short, ASR track text replaced with the 5 narration lines) · TikTok https://www.tiktok.com/@workcheatkeyai/video/7722513328127495445 (public '모두') · contact sheet downloads/cheatkey-global-short-2026-12-23-2230-contact.png · first frame downloads/cheatkey-global-2026-12-23-first.png",
+   "material_2026_12_23": "Crops of our own 2026-12-23 14:24-14:37 KST LoopCV free-account run (browser/loopcv-welcome-location-2026-12-23-122944.png, loopcv-loops-free-2026-12-23-123346.png, loopcv-matches-list-2026-12-23-123508.png; copied to build-global-2026-12-23-2230-loopcv/assets): onboarding step 'Where do you want to work? / Looking for Marketing Manager ... Seoul', My Loops card (Marketing Manager · Seoul · Auto apply disabled · 34 Jobs found · 15 Jobs matched · 0 Emails · 0 Applications · Last scanned Dec 23, 2026 2:32 PM), All matches table (DinoAI Extension supported / Columbia + Akamai External apply required / Merck Life Science Ready to apply; Source LinkedIn; Salary N/A; Rejected matches 19). Synthetic 1-page CV for fictional candidate 'Alex Morgan' — noted in description/captions ('a synthetic one-page CV for a fictional candidate'). Title: 'One Job Title. One City. 15 Matched Jobs in 1 Minute. #Shorts'.",
+   "placed_on_tool_page_2026_12_23": "en/tools/loopcv.html refreshed 2026-12-23: own free run (34 scanned, 15 matched, 0 sent), all three billing tabs, help-centre '10 applications in total' vs pricing 'per month' conflict, 7-day refund ≤10% quota"
   },
   {
    "id": "granola",
@@ -825,7 +831,7 @@
    "note": "Chatbase is built for customer-facing support/sales agents (Chat Bubble, Helpdesk, voice); the internal-docs route is the Slack channel ('Answer your own team's questions from internal docs'). Apply that framing when pitching it as an internal manual bot."
   }
  ],
- "_updated": "2026-12-23 14:55 KST — LoopCV/Simplify/LazyApply auto-apply cost article published on DEV + Medium (LoopCV affiliate); LoopCV pricing + free-plan run recorded.",
+ "_updated": "2026-12-23 23:58 KST — LoopCV en-hub Hero Pick + 2026-12-23 22:30 global short (YouTube qlMdhdFNlO4 · TikTok 7722513328127495445); Decktopus back to the collapsed list.",
  "_published_articles": [
   {
    "date": "2026-11-26 KST",
