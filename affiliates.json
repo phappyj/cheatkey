@@ -599,6 +599,7 @@
    "partner_since": "2026-11-19",
    "status": "active — email confirmed, link issued; en hub verified stack #2 'Job hunt' from 2026-11-26 22:30 (was hero 2026-11-25 07:30)",
    "placed_on": [
+    "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'The Same 100 Auto-Applications: €8.99, $39.99, or $99 Upfront' (2026-12-23): https://dev.to/workcheatkeyai/the-same-100-auto-applications-eu899-3999-or-99-upfront-469i · https://medium.com/@workcheatkeyai/the-same-100-auto-applications-8-99-39-99-or-99-upfront-7d6d6769cbe6",
     "en/index.html (verified stack #2 'Job hunt', 2026-11-26 22:30 — moved up from the collapsed list when Speak AI took the hero)",
     "en/tools/loopcv.html — tool test page, affiliate CTA data-loc=en_tool_page (2026-11-25)",
     "en/index.html (collapsed 'View all tested tools' list — badge 'Last night's pick · 10 apps free', 2026-11-25 22:30, after quso.ai took the hero)",
@@ -623,7 +624,19 @@
    "pricing_checked": "2026-11-25 07:31-07:37 KST — loopcv.pro and loopcv.pro/pricing read in the browser (Monthly toggle, then 3 Months), plus the 'Do I need a credit card?', 'What does the LoopCV free plan include?', 'How many jobs can LoopCV apply to per week?' and 'How much does LoopCV cost per month?' FAQ items expanded",
    "honest_limit": "Free is a monthly cap, not a trial: one job-title loop, 10 applications or emails and 3 job boards a month, and free applications sit at low priority in their queue. Standard (EUR 8.99/mo) is where 100 applications and 20 boards start.",
    "product_screens": "Dashboard ('Statistics': Active Loops 5, Total Matches 10,803, Emails Sent 26, Applications Submitted 6), 'My Loops' (one card per job title with jobs found / matched / emails sent) and 'Create New Loop' (1 Search Info - 2 Email Template - 3 Preferences - 4 Review) are LoopCV's own published product shots on loopcv.pro. No LoopCV product account is used by us, so no in-app numbers of our own exist yet.",
-   "video": "downloads/cheatkey-global-short-2026-11-25-0730-loopcv.mp4 (07:30 global short, 13.52s) — https://youtube.com/shorts/lVprdb9DkgQ"
+   "video": "downloads/cheatkey-global-short-2026-11-25-0730-loopcv.mp4 (07:30 global short, 13.52s) — https://youtube.com/shorts/lVprdb9DkgQ",
+   "pricing_checked_2026_12_23": "2026-12-23 14:17-14:18 and 14:35-14:36 KST on loopcv.pro/pricing, all three billing tabs: Monthly — Basic Looper Free (1 loop, up to 10 applications or emails per month, 3 job boards, low priority, 2 AI CV checks), Standard €8.99/mo (20 loops, 100 applications or emails/mo, 20 boards, medium priority, 10 CV checks, AI CV builder), Premium €29.99/mo (50 loops, 300 sends/mo, high priority, AI answers to screening questions, career-page sourcing, 30 CV checks), Done For You €87.99/mo. 3 Months (−25%): Standard €22.00 per 3 months (€7.33/mo), Premium €67.47 (€22.49/mo), DFY €197.97 (€65.99/mo). Yearly (−60%): Standard €43.00/yr (€3.58/mo), Premium €144.00/yr (€12.00/mo), DFY €422.00/yr (€35.17/mo). FAQ: refund within 7 days if ≤10% of quota used. Docs conflict: pricing card 'up to 10 applications or emails per month' vs help article (loop-limits) 'offers 10 applications in total'; onboarding says 'Free plan: 1 job title per loop. Standard and Premium can search up to 5' while the pricing table lists 20 (Standard) and 50 (Premium) loops per month.",
+   "measured_run_2026_12_23": {
+    "account": "New free Basic Looper account created 2026-12-23 14:24-14:37 KST via email sign-up (Work Cheatkey; the account email is the user's gmail). The Google sign-in popup timed out; email sign-up + vault-generated password worked (password saved in vault for loopcv.pro).",
+    "onboarding": "7 screens: Job title -> Location -> Your jobs -> Your CV -> Profile -> Questions -> Extension. Step 3 screen: 'Nothing is sent to employers until you turn on auto-apply or click Apply yourself.' Step 7: Chrome extension for LinkedIn, Indeed, Greenhouse jobs. After the wizard: plan wall -> 'Continue for free'.",
+    "query": "Marketing Manager | Seoul, South Korea | Any work type | 3 job boards (free cap)",
+    "cv": "Synthetic 1-page PDF (2.7 KB) for fictional candidate 'Alex Morgan' (work/global-1223/test-cv-alex-morgan.pdf); no real person's data. Profile name set to Alex Morgan.",
+    "result": "Last scanned Dec 23, 2026, 2:32 PM (1 minute after loop created): 34 jobs found, 15 matched, 19 rejected, 0 emails, 0 applications. Master auto-apply toggle OFF ('The Master Auto-apply toggle is disabled'), loop card 'Auto apply disabled'. At 14:37 KST unchanged: 34/15/0/0. Loop tags: Active / Full Time / Junior (onboarding never asked seniority).",
+    "matches": "15 matches on /matches (all 15 Source=LinkedIn, Salary=N/A on all 15): Ready to apply 5 (Merck, EF, Roche, Dassault Systèmes, Netflix); Extension supported 3 (DinoAI, A BATHING APE, Zeekr); External apply required 7 (Columbia, Akamai, Bio-Rad, Rakuten Symphony, Edwards, WACKER, J&J MedTech).",
+    "speed": "City dropdown spun 20+ s before reopening; matches table 'Loading items...' about 25 s; app pages took 20-60 s to load.",
+    "no_applications_sent": "True — auto-apply left off for the whole test; nothing was sent to any employer.",
+    "screens": "browser/loopcv-loops-free-2026-12-23-123346.png, browser/loopcv-matches-list-2026-12-23-123508.png"
+   }
   },
   {
    "id": "granola",
@@ -812,7 +825,7 @@
    "note": "Chatbase is built for customer-facing support/sales agents (Chat Bubble, Helpdesk, voice); the internal-docs route is the Slack channel ('Answer your own team's questions from internal docs'). Apply that framing when pitching it as an internal manual bot."
   }
  ],
- "_updated": "2026-12-18 22:55 — Submagic on the en hero; 22:30 global short published to YouTube (pAYHPGyhKPw) + TikTok (7720640451946073364).",
+ "_updated": "2026-12-23 14:55 KST — LoopCV/Simplify/LazyApply auto-apply cost article published on DEV + Medium (LoopCV affiliate); LoopCV pricing + free-plan run recorded.",
  "_published_articles": [
   {
    "date": "2026-11-26 KST",
@@ -876,6 +889,28 @@
    "devto": "https://dev.to/workcheatkeyai/same-ai-email-three-detectors-two-say-100-ai-and-last-week-one-said-7-44cp",
    "medium": "https://medium.com/@workcheatkeyai/same-ai-email-three-detectors-two-say-100-ai-and-last-week-one-said-7-9c34d5ac159f",
    "notes": "AI-detector benchmark, first of its kind in this series. Two texts, byte-identical to the ones scanned on 2026-12-09 (148-word boardroom status update / 120-word plain-speech rewrite, both written by me), re-run on 16 Dec 2026 14:05-14:25 KST. Originality.ai (AI Score only, 2 credits/scan): A 97% AI (scan 62728159), B 88% AI (62728178), B re-run 88% (62728203); 96->90 credits. ZeroGPT (logged out): A 100% AI (1,008 chars / 148 words), B 100% AI (640 chars / 119 words). Copyleaks (logged out, 25,000-char box): A 100% AI (149 AI/0 human, 13 AI phrases, sensitivity 2/3), B 100% AI (120 AI/0, 2 AI phrases). KEY FINDING: the SAME plain paragraph scored 7% AI on 2026-12-09 and 88% AI on 2026-12-16 — 81 points with no edit, same account, same 'Originality 5.0' label. GPTZero could not be measured: its free scan now routes to app.gptzero.me behind an hCaptcha that did not clear after 60+ s on a normal browser; brief allowed substituting Copyleaks. GPTZero pricing was still read live and appears in the article's pricing table. Pricing (2026-12-16): Originality Free $0 100 credits one time (10K words; plan table also lists 60 credits renewing daily = 3 scans/day), Pro $14.95/mo monthly or $12.95/mo billed yearly ($155.40/yr), Enterprise $179 / $136.58 yearly; Copyleaks free 25,000 characters per scan with no account, Personal $16.99/mo or $13.99/mo yearly ($167.88/yr, 300,000 words), Pro $99.99 / $74.99 yearly (25 seats); GPTZero Free 10,000 words/mo + 1 Advanced scan + 5 AI Highlights, Premium $23.99/mo or $12.99/mo yearly (300K words), Professional $45.99 / $24.99 yearly (500K words); ZeroGPT $0 forever, 15,000 characters per box, no card — its personal plan cards did not render on zerogpt.com/pricing today, so no ZeroGPT paid price was quoted. Dev.to: AI disclosure 'Some AI (AI-assisted)' (public label 'AI-assisted'), tags ai/writing/productivity/tools (only 3 registered: ai, writing, productivity), cover downloads/cheatkey-article-cover-ai-detector-2026-12-16-1000x420.png. Medium: imported from the noindex page https://phappyj.github.io/cheatkey/en/tmp/ai-detector-test-2026-12-16.html (both comparison tables rendered to PNG and embedded), canonical set to the DEV URL (verified in the live page head: link rel=canonical = dev.to article), topics Artificial Intelligence/Productivity/Writing, SEO description 139 chars, the temp page now meta-refreshes to the DEV article so Medium's 'Originally published at' footer resolves. Known blemish: the import merged the deck and the affiliate disclosure into one italic block; split in the editor before publishing. Checks: DEV curl 200 with 'AI-assisted' + tables; Medium 403 to curl (Cloudflare) but verified logged-in and canonical tag read live. Both figures were then switched to Medium's full-bleed image layout (source PNGs are 1,560px wide and were being shown at ~690px in-column) and re-published ('Your changes have been published'); the live page now shows both tables edge to edge. Screens: downloads/devto-2026-12-16.png, downloads/medium-2026-12-16.png (top of story), downloads/medium-2026-12-16-table.png (full-bleed results table)"
+  },
+  {
+   "date": "2026-12-23 KST",
+   "title": "The Same 100 Auto-Applications: €8.99, $39.99, or $99 Upfront",
+   "devto": "https://dev.to/workcheatkeyai/the-same-100-auto-applications-eu899-3999-or-99-upfront-469i",
+   "medium": "https://medium.com/@workcheatkeyai/the-same-100-auto-applications-8-99-39-99-or-99-upfront-7d6d6769cbe6",
+   "notes": "Auto-apply cost comparison, first of its kind in this series. Live prices read 2026-12-23 14:07-14:36 KST: LoopCV (loopcv.pro/pricing Monthly/3 Months/Yearly + FAQ + help), Simplify+ (help.simplify.jobs 5623502 & 4455305: $19.99/week, $39.99/month, $89.99/3 months; 100 Autopilot credits/week reset Thursday, 1 credit per successful submission; free: 5 credits/day by viewing 5 matches), LazyApply (lazyapply.com: Basic $99/yr 15/day, Premium $149/yr 150/day, Ultimate $999/yr 1,500/day; refund policy: 30-day, initial only, <100 applications, 'demonstrably fails'). Teal read live ($13/7d, $29/30d, $79/90d; no auto-submit) but not in table; Jobscan plan page blank logged out, JobCopilot pricing timed out — noted in article. Measured LoopCV run: new free account (email sign-up), synthetic 1-page CV 'Alex Morgan', search Marketing Manager / Seoul / Any, auto-apply OFF: 34 jobs found, 15 matched, 19 rejected, 0 emails, 0 applications; 5 ready to apply / 3 extension supported / 7 external apply required; all LinkedIn; salary N/A. Dev.to: AI disclosure 'Some AI (AI-assisted)' (public 'AI-assisted'), tags ai/career/productivity/saas, cover downloads/cheatkey-article-cover-autoapply-2026-12-23-1000x420.png, HTTP 200. Affiliate links at top, right after the pricing table and in 'Who should pay for what' (3 × loopcv.pro?via=heejae), hub link 5×. Medium: imported from noindex page https://phappyj.github.io/cheatkey/en/tmp/auto-apply-cost-2026-12-23.html (3 tables as PNG figures at 1560px), canonical set to the DEV URL and verified in the live head (link rel=canonical), topics Artificial Intelligence/Productivity/Careers, SEO description 152 chars; top paragraph split in the editor into subtitle / disclosure / 'Where to start'; temp page meta-refreshes to the DEV article so the 'Originally published at' footer resolves. Medium: curl 403 (Cloudflare), verified logged-in live page + public RSS feed (medium.com/feed/@workcheatkeyai 200 contains the story). Screens: downloads/devto-2026-12-23.png, downloads/medium-2026-12-23.png",
+   "files": [
+    "work/global-1223/article.md",
+    "work/global-1223/render_assets.py",
+    "work/global-1223/build_import_page.py",
+    "work/global-1223/test-cv-alex-morgan.pdf",
+    "cheatkey-site/en/tmp/auto-apply-cost-2026-12-23.html",
+    "cheatkey-site/en/tmp/autoapply-table-1-run-2026-12-23.png",
+    "cheatkey-site/en/tmp/autoapply-table-2-pricing-2026-12-23.png",
+    "cheatkey-site/en/tmp/autoapply-table-3-cost-2026-12-23.png",
+    "downloads/cheatkey-article-cover-autoapply-2026-12-23-1000x420.png"
+   ],
+   "screenshots": [
+    "downloads/devto-2026-12-23.png",
+    "downloads/medium-2026-12-23.png"
+   ]
   }
  ]
 }
