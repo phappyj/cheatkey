@@ -649,7 +649,8 @@
      "cons": "DPI 최대 2,400 · 손 크면 작음",
      "best": false
     }
-   ]
+   ],
+   "views": 73
   },
   {
    "id": "deal-029",
@@ -718,7 +719,7 @@
      "best": false
     }
    ],
-   "views": 86
+   "views": 88
   },
   {
    "id": "deal-028",
@@ -994,7 +995,7 @@
      "best": false
     }
    ],
-   "views": 93
+   "views": 94
   },
   {
    "id": "deal-024",
@@ -1063,7 +1064,7 @@
      "best": false
     }
    ],
-   "views": 1247
+   "views": 1249
   },
   {
    "id": "deal-023",
@@ -1270,7 +1271,7 @@
      "best": false
     }
    ],
-   "views": 1052
+   "views": 1053
   },
   {
    "id": "deal-020",
@@ -1408,7 +1409,7 @@
      "best": false
     }
    ],
-   "views": 715
+   "views": 716
   },
   {
    "id": "deal-018",
@@ -2707,5 +2708,5 @@
    "views": 184
   }
  ],
- "viewsAsOf": "2026-12-23"
+ "viewsAsOf": "2026-12-24"
 }
