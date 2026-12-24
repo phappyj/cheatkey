@@ -678,7 +678,7 @@
      "best": false
     }
    ],
-   "views": 73
+   "views": 81
   },
   {
    "id": "deal-029",
@@ -1437,7 +1437,7 @@
      "best": false
     }
    ],
-   "views": 716
+   "views": 720
   },
   {
    "id": "deal-018",
@@ -1575,7 +1575,7 @@
      "best": false
     }
    ],
-   "views": 375
+   "views": 377
   },
   {
    "id": "deal-016",
@@ -1782,7 +1782,7 @@
      "best": false
     }
    ],
-   "views": 70
+   "views": 71
   },
   {
    "id": "deal-013",
@@ -1920,7 +1920,7 @@
      "best": false
     }
    ],
-   "views": 11
+   "views": 12
   },
   {
    "id": "deal-011",
@@ -2148,7 +2148,7 @@
      "best": false
     }
    ],
-   "views": 374
+   "views": 375
   },
   {
    "id": "deal-008",
@@ -2376,7 +2376,7 @@
      "best": false
     }
    ],
-   "views": 1206
+   "views": 1208
   },
   {
    "id": "deal-005",
@@ -2678,7 +2678,7 @@
      "best": false
     }
    ],
-   "views": 540
+   "views": 541
   },
   {
    "id": "deal-001",
@@ -2736,5 +2736,5 @@
    "views": 184
   }
  ],
- "viewsAsOf": "2026-12-24"
+ "viewsAsOf": "2026-12-25"
 }
