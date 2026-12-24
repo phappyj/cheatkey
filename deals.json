@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "tips": [
+  {
+   "id": "tip-022",
+   "no": "22",
+   "tag": "AI · 일정·캘린더",
+   "title": "약속 메일 12통, <span class=\"accent\">캘린더 옮겨 적기</span>는 <span class=\"accent\">라벨 하나</span>로",
+   "sub": "미팅이 잡힌 메일에 Gmail 라벨 '약속'만 붙이면, Make가 최대 15분 안에 본문을 읽어 날짜·시간·장소·제목을 뽑고 Google 캘린더에 일정으로 넣습니다. 내가 하는 일은 라벨 하나이고, 설정은 5개 모듈로 10분입니다. 무료 플랜은 월 1,000크레딧·활성 시나리오 2개·최소 15분 간격이라, 메일 1통에 약 5크레딧이면 월 190통 안팎까지 0원입니다. 다만 AI가 날짜를 잘못 읽을 수 있어 처음엔 시험 메일로 확인해야 하고, 반복 일정이나 참석자 초대 발송은 이 구성으로 되지 않습니다.",
+   "steps": [
+    {
+     "k": "1. Gmail에 '약속'·'등록완료' 라벨 두 개 만들기",
+     "v": "Gmail 오른쪽 설정(톱니) → 라벨 → 새 라벨 만들기로 '약속'과 '등록완료' 두 개를 만듭니다. '약속'은 캘린더로 보내라는 버튼이고, '등록완료'는 이미 일정을 만든 메일에 붙여 다시 잡히지 않게 하는 표시입니다. 약속 메일이 오면 라벨을 '약속' 하나만 붙이세요. 라벨은 Gmail 왼쪽 목록에서 메일을 끌어다 놓거나 체크 후 라벨 아이콘으로 붙입니다. 따로 필터를 만들지 않아도 됩니다 — 일정으로 바꾸고 싶은 메일만 내가 고르니까요."
+    },
+    {
+     "k": "2. Make: 라벨 감시 → 본문 → AI가 4칸 추출 (모듈 1~3)",
+     "v": "Make에서 새 시나리오를 열고 첫 모듈로 Gmail > Watch emails를 놓습니다. Filter type을 Gmail filter로 바꾸고 검색어 칸에 label:약속 -label:등록완료 를 넣으세요. Folder는 모든 메일(All Mail), Criteria는 All emails, Limit은 1, Mark email as read는 No로 둡니다. 두 번째는 Gmail > Get an email — Message ID를 1번 모듈의 값에 매핑하고 Content format은 Full content로 둡니다. 세 번째는 Make AI Toolkit > Extract information from text입니다. Text 칸 맨 위에 오늘 날짜를 넣고(아래 복붙 프롬프트 첫 줄) 제목과 본문을 이어 붙인 뒤, Information에 네 항목(제목·시작·종료·장소)을 추가하고 각 Description에 아래 프롬프트를 그대로 붙여넣으세요. 오늘 날짜를 꼭 넣어야 '내일', '다음 주 화요일' 같은 상대 날짜가 풀립니다. Make AI Toolkit은 무료 플랜에서도 Make AI Provider로 돌아가고 Free 주간 입력 토큰은 200,000개입니다."
+    },
+    {
+     "k": "3. 캘린더에 일정 생성 + 라벨 교체 (모듈 4~5)",
+     "v": "네 번째 모듈은 Google Calendar > Create an Event — Calendar는 내 캘린더, Event name에는 제목, Start date에는 시작, End date에는 종료, Location에는 장소, Description에는 보낸 사람과 메일 원문 요약을 넣습니다. Attendees는 비워 두고(초대 메일이 나가지 않게), Add Google Meet도 No로 둡니다. 다섯 번째는 Gmail > Update email labels로 '약속' 라벨을 떼고 '등록완료'를 붙여 같은 메일이 다시 잡히지 않게 합니다. 3번과 4번 사이에 Filter를 하나 넣어 '시작에 -가 포함된다' 같은 조건을 걸면 날짜를 못 읽은 메일이 엉뚱한 일정으로 생기지 않습니다. 완성한 뒤 Run once로 시험 메일 한 통을 넣어 캘린더에 제대로 들어가는지 눈으로 확인하고 켜세요. 크레딧은 메일 1통에 Watch 1 + Get 1 + AI Toolkit 1 + Create an Event 1 + Update labels 1 = 5에 AI 토큰이 조금 더해져 약 5.2크레딧(추정)이라 무료 1,000크레딧으로 월 190통 안팎, 주간 토큰 200,000개(메일 1통 약 2,000토큰이면 주 100통)가 먼저 막히지는 않습니다. 반복 일정('매주 화요일')은 시리즈로 만들지 못하고 그날 한 건만 생깁니다."
+    }
+   ],
+   "note": "2026-12-24 08:40~08:55 KST에 공개 페이지만 열어 확인한 조건입니다. Make 계정 로그인·시나리오 실행은 하지 않았기 때문에 실제 반영 시간·날짜 추출 정확도·일정 생성 결과는 제가 돌려 본 값이 아니고, 영상과 아래 그림·메일·일정 예시도 캡처가 아니라 순서를 그린 도식입니다. 확인한 것: ① make.com/pricing(2026-12-24) — Free $0 · 월 1,000크레딧 · 활성 시나리오 2개 · 최소 실행 간격 15분 · 실행 1회 최대 5분 · 로그 7일 / Core 월 $12(1,000크레딧당 $1.20) · Pro $21 · Teams $38, 'Make + AI' 칸에 Make AI Toolkit·AI Content Extractor 모두 전 플랜 포함 ② apps.make.com/ai-tools(2026-11-11 갱신) — Make AI Toolkit은 전 플랜에서 Make AI Provider 사용(커스텀 AI 제공자 연결은 유료 플랜), Free 플랜 주간 입력 토큰 200,000 한도, Extract information from text의 입력은 Text와 Information(Name/Description/Type) ③ help.make.com/how-features-use-credits(2026-12-16 갱신) — AI Toolkit은 Make AI Provider에서 '1크레딧/오퍼레이션 + 토큰 사용량' ④ help.make.com의 2026-08-25 AI Provider 토큰 요율 안내 — Small/Medium 입력 18,080토큰당 1크레딧·출력 2,260토큰당 1크레딧, Large 입력 3,616토큰당 1크레딧 ⑤ apps.make.com/gmail-modules(2026-03-10 갱신) — Watch emails(Gmail filter·Folder·Label·Criteria·Limit·Content format), Get an email(Message ID·Content format), Update email labels(Message ID·라벨) ⑥ apps.make.com/google-calendar(2026-09-18 갱신) — Event 모듈에 Create an Event·Search Events·Update an Event·Delete an Event 등, 21개 트리거·16개 액션. 확인하지 못한 것: ① 라벨을 붙였을 때 Watch emails의 Gmail filter(label:약속 -label:등록완료)가 그 라벨이 붙은 메일을 바로 잡는지 — 계정에서 직접 돌려보지 않았습니다 ② '다음 주 화요일' 같은 상대 날짜·오전/오후·종료 시간 유추의 실제 정확도 ③ 메일 1통 약 5크레딧·약 2,000토큰·월 190통은 메일 길이를 가정한 추정치입니다 ④ Create an Event의 세부 필드 이름(Event name·Start date·End date·Location·Description·Attendees·Add Google Meet)은 Make 공개 문서에 필드 표가 없어 같은 모듈을 다룬 공개 가이드 기준입니다 — 실제 화면의 필드명과 다를 수 있습니다 ⑤ 반복 일정('매주 화요일')을 시리즈로 만들지 못하고 첫 회만 생기며, 참석자 초대 발송·중복 일정 검사는 이 구성에 넣지 않았습니다. (Make.com 제휴 링크 · 가입 시 수수료를 받을 수 있습니다)",
+   "prompt": "■ Make AI Toolkit > Extract information from text 에 붙여넣는 값\n\n[Text 칸 맨 위에 오늘 날짜를 꼭 넣으세요 — Make 함수]\n오늘 날짜: {{formatDate(now; \"YYYY-MM-DD\")}} (Asia/Seoul)\n메일 제목: {{1.제목}}\n메일 본문:\n{{1.본문}}\n\n[Information 항목 4개 — Name / Type / Description]\n\n1) 이름: 제목 / Type: Text\nDescription: 메일에서 약속·미팅의 제목을 뽑아라. '12/29(화) 오후 2시 거래처 미팅'이면 \"거래처 미팅\". 20자 안으로. [회의]·[요청] 같은 머리말은 빼라. 찾을 수 없으면 메일 제목을 그대로 써라.\n\n2) 이름: 시작 / Type: Text\nDescription: 약속 시작 일시. 반드시 \"YYYY-MM-DD HH:mm\" 24시간 형식 (예: 2026-12-29 14:00). 맨 위의 오늘 날짜(Asia/Seoul)를 기준으로 '내일', '다음 주 화요일', '모레 오후 2시' 같은 상대 날짜를 계산하라. 오전/오후를 24시간으로 바꿔라(오후 2시 → 14:00). 날짜나 시각이 없거나 애매하면 빈 값으로 두고 절대 지어내지 마라.\n\n3) 이름: 종료 / Type: Text\nDescription: 약속 종료 일시. \"YYYY-MM-DD HH:mm\" 형식. 메일에 종료 시각이나 소요 시간(예: 1시간)이 있으면 그대로 계산하고, 없으면 시작 시각 + 1시간. 시작이 비어 있으면 빈 값으로 두라.\n\n4) 이름: 장소 / Type: Text\nDescription: 약속 장소. 예: \"본사 3층 3회의실\", \"강남역 2번 출구 스타벅스\". 메일에 적힌 표현 그대로 30자 안으로. 없으면 빈 값. '온라인·화상회의'면 \"온라인\"이라고만 써라.\n\n[확인 규칙]\n- 메일에 실제로 있는 내용만 뽑는다. 없는 날짜·장소를 만들어내지 않는다.\n- 확신이 안 드는 날짜는 빈 값으로 두고, 사람이 메일을 다시 보게 한다.\n- 3번 모듈과 4번 모듈 사이에 Filter를 넣어 '시작에 -가 포함된다'일 때만 캘린더에 넣는다.",
+   "link": "https://www.make.com/en/register?pc=cheatkey",
+   "linkLabel": "Make.com 무료로 시작하기 (1,000크레딧) →",
+   "published": "2026-12-24T08:30:00+09:00",
+   "views": [],
+   "tool": "Make.com"
+  },
   {
    "id": "tip-021",
    "no": "21",

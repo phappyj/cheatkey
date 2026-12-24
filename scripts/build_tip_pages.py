@@ -38,6 +38,10 @@ TODAY = dt.date.today().isoformat()
 
 # 검색 유입용 제목·설명. 없으면 deals.json 값에서 자동 생성한다.
 SEO_OVERRIDES = {
+    "tip-022": {
+        "title": "약속 메일 캘린더 자동 등록 Make.com 사용법 — Gmail 라벨 하나로 미팅 일정 만들기 (무료 1,000크레딧) | 직장인 치트키",
+        "desc": "약속이 잡힌 Gmail 메일에 라벨 '약속'을 붙이면, Make가 최대 15분 안에 본문을 읽어 Make AI Toolkit(Extract information from text)으로 날짜·시간·장소·제목을 뽑고 Google Calendar Create an Event로 일정을 만들고 라벨을 '등록완료'로 바꿉니다. 2026-12-24 make.com/pricing에서 확인한 무료 1,000크레딧·활성 시나리오 2개·15분 간격, Make AI Toolkit Free 주간 입력 토큰 200,000, Gmail Watch emails·Get an email·Update email labels와 Google Calendar Create an Event 모듈, 메일 1통 약 5크레딧이면 월 190통 안팎인 계산, 직접 돌려보지 못한 부분까지 정리했습니다.",
+    },
     "tip-021": {
         "title": "계약서 독소조항 자동 검토 Make.com 사용법 — 30쪽 계약서 3줄 요약, 서명 전 확인 (무료 1,000크레딧) | 직장인 치트키",
         "desc": "계약서 PDF를 구글 드라이브에서 Google 문서로 열어 폴더에 두면, Make가 새 문서를 감지해 Google Docs Get Content로 본문을 읽고 Make AI Toolkit이 위험 조항 3개를 원문·이유·위치와 함께 구글시트 한 줄에 정리합니다. 2026-12-22 make.com/pricing에서 확인한 무료 1,000크레딧·활성 시나리오 2개·15분 간격·파일 5MB, Make AI Toolkit의 전 플랜 Make AI Provider와 Free 주간 입력 토큰 200,000 한도, Google Docs Watch Documents·Get Content of a Document 모듈과 토큰 기반 크레딧 계산, 실제로 계정에서 돌려보지 못한 부분까지 정리했습니다.",
@@ -127,6 +131,11 @@ SEO_OVERRIDES = {
 # 첫 화면(히어로 직하) 카드용 문구. 없으면 deals.json 의 sub/note 에서 자동으로 만든다.
 # result: 이 툴이 해주는 핵심 결과 한 줄 / cta: 1탭 버튼 문구 / free: 무료 한도·주의점 한 줄
 HERO = {
+    "tip-022": {
+        "result": "약속 메일 라벨 → 15분 안에 AI가 캘린더 일정으로",
+        "cta": "Make 무료로 시작하기",
+        "free": "무료 월 1,000크레딧·15분 간격 · 메일 1통 약 5크레딧이면 월 190통 안팎(추정)",
+    },
     "tip-021": {
         "result": "계약서 30쪽 → 독소조항 3줄 + 근거 조항·페이지, 시트 한 줄",
         "cta": "Make 무료로 시작하기",
