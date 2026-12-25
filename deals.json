@@ -677,7 +677,8 @@
      "cons": "500ml라 물 보충 잦음 · 필터 교체 필요",
      "best": false
     }
-   ]
+   ],
+   "views": 332
   },
   {
    "id": "deal-030",
@@ -746,7 +747,7 @@
      "best": false
     }
    ],
-   "views": 81
+   "views": 89
   },
   {
    "id": "deal-029",
@@ -815,7 +816,7 @@
      "best": false
     }
    ],
-   "views": 88
+   "views": 90
   },
   {
    "id": "deal-028",
@@ -1160,7 +1161,7 @@
      "best": false
     }
    ],
-   "views": 1249
+   "views": 1251
   },
   {
    "id": "deal-023",
@@ -1574,7 +1575,7 @@
      "best": false
     }
    ],
-   "views": 1051
+   "views": 1054
   },
   {
    "id": "deal-017",
@@ -1712,7 +1713,7 @@
      "best": false
     }
    ],
-   "views": 180
+   "views": 181
   },
   {
    "id": "deal-015",
@@ -2444,7 +2445,7 @@
      "best": false
     }
    ],
-   "views": 1208
+   "views": 1210
   },
   {
    "id": "deal-005",
@@ -2804,5 +2805,5 @@
    "views": 184
   }
  ],
- "viewsAsOf": "2026-12-25"
+ "viewsAsOf": "2026-12-26"
 }
