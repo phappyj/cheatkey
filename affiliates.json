@@ -11,9 +11,10 @@
    "name": "Make.com",
    "url": "https://www.make.com/en/register?pc=cheatkey",
    "offer": "1 month Core plan free for new accounts",
-   "status": "active — en hub Hero Pick 2026-11-30 07:30 (Before/After global short) + section 03 card; make.com/pricing and the compare table read live 2026-11-30, sign-up page itself was 'sign-ups temporarily disabled' that morning",
+   "status": "active — en hub Hero Pick 2026-12-25 22:30 global short (1,000 free credits ÷ 288/day = 3.5 days; screens from our own 25 Dec 2026 free-org run) + section 03 card; earlier hero 2026-11-30 07:30",
    "source": "PartnerStack (approved before network decline; dash.partnerstack.com shows '참여 중인 프로그램 없음' until 2026-12-02 reapply)",
    "placed_on": [
+    "en/index.html (Hero Pick + section 03 '1,000 free credits sound generous — a 3-module flow eats them in 3.5 days', 2026-12-25 22:30 global short — replaced LoopCV; LoopCV returned to the top of the collapsed list as 'Dec 23 pick · 15 matched jobs'; Make.com left the collapsed list so the list keeps 14 entries)",
     "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'Make vs Zapier vs n8n: The Same Workflow Costs $2.70, $26.65 and €8.00 per 1,000 Runs' (2026-12-09): https://dev.to/workcheatkeyai/make-vs-zapier-vs-n8n-the-same-workflow-costs-270-2665-and-eu800-per-1000-runs-1ond",
     "en/index.html (Hero Pick + section 03 'Try today's pick, free', 2026-11-30 07:30 global short — replaced Klap; Klap moved to the collapsed list)",
     "KR hub tips card #10 + tips/tip-010.html — tip-010 Korean short (2026-11-26 08:30, https://youtube.com/shorts/f9Nsar_CzTc), data-loc tips",
@@ -59,7 +60,18 @@
     "result": "History row: Manual run · Success · Less than 1 sec · Credits 2 · Operations 2 · Data transfer 58.0 B → 1 credit per module, schedule is not a module.",
     "screen": "downloads/medium-2026-12-09.png (article cover) + browser capture of the history row 2026-12-09 14:26 KST"
    },
-   "pricing_checked_2026_12_09": "2026-12-09 14:07 KST on make.com/pricing (annual billing): Free $0 1,000 credits/mo, 2 active scenarios, 15-minute minimum interval, 5-min execution, 7-day logs; Core $9/mo (10,000 credits, $0.90 per 1,000), Pro $16/mo ($1.60/1,000), Teams $29/mo ($2.90/1,000). New sign-ups were open again (the 11-30 maintenance block is gone)."
+   "pricing_checked_2026_12_09": "2026-12-09 14:07 KST on make.com/pricing (annual billing): Free $0 1,000 credits/mo, 2 active scenarios, 15-minute minimum interval, 5-min execution, 7-day logs; Core $9/mo (10,000 credits, $0.90 per 1,000), Pro $16/mo ($1.60/1,000), Teams $29/mo ($2.90/1,000). New sign-ups were open again (the 11-30 maintenance block is gone).",
+   "pricing_checked_2026_12_25": "2026-12-25 22:36-22:45 BKK (26 Dec 00:36-00:45 KST) on make.com/pricing, Annual and Monthly toggles: Free $0 — 1,000 credits/month, 2 active scenarios, 15-minute minimum scheduling interval, 5-minute max scenario execution time, 5 MB max file size, 512 MB data transfer, 7-day execution log storage, 3,500+ apps, credits expire at the end of the term; Core $9/mo billed yearly (Save 15%, $0.90 per 1,000 credits) or $10.59/mo billed monthly — 10,000 credits/month, unlimited active scenarios, 1-minute minimum interval, 40-minute execution, 30-day logs; Pro $16/mo yearly ($18.82 monthly, $1.60/1,000); Teams $29/mo yearly ($34.12 monthly, $2.90/1,000). Register page https://www.make.com/en/register?pc=cheatkey opened normally today (Cloudflare check cleared) — the 11-30 maintenance block is gone. The '1 month Core plan free for new accounts' affiliate-program offer was NOT shown on the sign-up page today, so it was left out of the video and hub copy.",
+   "measured_run_2026_12_25": {
+    "account": "the user's existing free Make org (eu1.make.com organization 6436633, Google sign-in phappyj@gmail.com); plan page: 'Free · 1,000 credits / month · $0.00 billed monthly', usage resets 2026. 12. 28., Monthly credits 2 / 1,000 before the run",
+    "scenario": "new scenario 'Cheatkey credit test — 3 modules' (ID 9412179): Tools > Set variable [1] step1=1 → Tools > Set variable [2] step2=2 → Tools > Set variable [3] step3=3; scheduling setting shown as 'Every 15 minutes', toggle Inactive; Run once (manual)",
+    "result": "History row 2026. 12. 26. AM 12:43:26 — Manual run · Success · Less than 1 sec · Credits 3 · Operations 3 · Data transfer 47.0 B → 1 credit per module (3 modules = 3 credits)",
+    "credits_after": "Monthly credits 5 / 1,000 (1% used), i.e. 2 → 5 (+3) after the run",
+    "math": "15-min minimum interval → 4 runs/hour → 96 runs/day → 3 credits × 96 = 288 credits/day → 1,000 ÷ 288 = 3.47 days (my own calculation assuming the scenario runs at the 15-minute floor)",
+    "screens": "browser/make-scenario-3modules-2026-12-25-2026-12-25-224320.png, browser/make-history-3credits-2026-12-25-2026-12-25-224359.png, browser/make-subscription-5credits-2026-12-25-2026-12-25-224417.png, browser/make-pricing-annual-2026-12-25-2026-12-25-224439.png, browser/make-compare-table-2026-12-25-2026-12-25-224454.png (copied to build-global-2026-12-25-2230-make/assets/)",
+    "no_external_accounts": "Only Make's built-in Tools modules were used — no Gmail/Sheets/Slack connection was made for this run."
+   },
+   "video_2026_12_25": "downloads/cheatkey-global-short-2026-12-25-2230-make.mp4 (14.53s, 1080x1920, 30fps, 6 cuts, 1.56MB upload copy) — YouTube https://youtube.com/shorts/tlazRuA3Twc (public, title 'Make's Free Plan Gives 1,000 Credits. A 3-Module Flow Eats Them in 3.5 Days #Shorts', pinned first comment by @workcheatkeyai, ASR text replaced with the 5 narration lines) · TikTok https://www.tiktok.com/@workcheatkeyai/video/7723272394424536372 (public '모두') · contact sheet downloads/cheatkey-global-short-2026-12-25-2230-contact.png · first frame downloads/cheatkey-global-2026-12-25-first.png"
   },
   {
    "id": "quso",
@@ -598,8 +610,9 @@
    "dashboard": "https://loopcv.getrewardful.com",
    "platform": "Rewardful (instant, no manual review)",
    "partner_since": "2026-11-19",
-   "status": "active — en hub Hero Pick 2026-12-23 22:30 global short (one job title + city in, 15 matched jobs out in ~1 min; screens from our own 23 Dec 2026 free-account run) + section 03 card; earlier hero 2026-11-25 07:30",
+   "status": "active — returned to the top of the collapsed 'View all tested tools' list 2026-12-25 22:30 (badge 'Dec 23 pick · 15 matched jobs') when Make.com took the hero; earlier en hub Hero Pick 2026-12-23 22:30 global short (one job title + city in, 15 matched jobs out in ~1 min; screens from our own 23 Dec 2026 free-account run) + section 03 card; earlier hero 2026-11-25 07:30",
    "placed_on": [
+    "en/index.html (collapsed 'View all tested tools' list top entry, 2026-12-25 22:30 — back in the list when Make.com took the hero; badge 'Dec 23 pick · 15 matched jobs')",
     "en/index.html (Hero Pick + section 03 'One job title came back as 15 matched jobs in a minute', 2026-12-23 22:30 global short — replaced Decktopus)",
     "en/index.html (verified stack #2 'Job hunt', 2026-11-26 22:30 — kept while LoopCV is the hero)",
     "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'The Same 100 Auto-Applications: €8.99, $39.99, or $99 Upfront' (2026-12-23): https://dev.to/workcheatkeyai/the-same-100-auto-applications-eu899-3999-or-99-upfront-469i · https://medium.com/@workcheatkeyai/the-same-100-auto-applications-8-99-39-99-or-99-upfront-7d6d6769cbe6",
@@ -831,7 +844,7 @@
    "note": "Chatbase is built for customer-facing support/sales agents (Chat Bubble, Helpdesk, voice); the internal-docs route is the Slack channel ('Answer your own team's questions from internal docs'). Apply that framing when pitching it as an internal manual bot."
   }
  ],
- "_updated": "2026-12-23 23:58 KST — LoopCV en-hub Hero Pick + 2026-12-23 22:30 global short (YouTube qlMdhdFNlO4 · TikTok 7722513328127495445); Decktopus back to the collapsed list.",
+ "_updated": "2026-12-25 23:10 KST — Make.com en-hub Hero Pick + 2026-12-25 22:30 global short (YouTube tlazRuA3Twc · TikTok 7723272394424536372); LoopCV back to the top of the collapsed list.",
  "_published_articles": [
   {
    "date": "2026-11-26 KST",
