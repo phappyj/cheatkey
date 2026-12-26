@@ -747,7 +747,7 @@
      "best": false
     }
    ],
-   "views": 89
+   "views": 92
   },
   {
    "id": "deal-029",
@@ -1161,7 +1161,7 @@
      "best": false
     }
    ],
-   "views": 1251
+   "views": 1252
   },
   {
    "id": "deal-023",
@@ -1506,7 +1506,7 @@
      "best": false
     }
    ],
-   "views": 720
+   "views": 723
   },
   {
    "id": "deal-018",
@@ -2445,7 +2445,7 @@
      "best": false
     }
    ],
-   "views": 1210
+   "views": 1216
   },
   {
    "id": "deal-005",
@@ -2747,7 +2747,7 @@
      "best": false
     }
    ],
-   "views": 541
+   "views": 542
   },
   {
    "id": "deal-001",
@@ -2805,5 +2805,5 @@
    "views": 184
   }
  ],
- "viewsAsOf": "2026-12-26"
+ "viewsAsOf": "2026-12-27"
 }
