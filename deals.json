@@ -675,7 +675,8 @@
      "cons": "커브드 모니터 미지원 · 셋 중 가장 비쌈",
      "best": false
     }
-   ]
+   ],
+   "views": 1247
   },
   {
    "id": "deal-031",
@@ -813,7 +814,7 @@
      "best": false
     }
    ],
-   "views": 100
+   "views": 101
   },
   {
    "id": "deal-029",
@@ -1227,7 +1228,7 @@
      "best": false
     }
    ],
-   "views": 1253
+   "views": 1258
   },
   {
    "id": "deal-023",
@@ -1365,7 +1366,7 @@
      "best": false
     }
    ],
-   "views": 201
+   "views": 202
   },
   {
    "id": "deal-021",
@@ -1434,7 +1435,7 @@
      "best": false
     }
    ],
-   "views": 1053
+   "views": 1054
   },
   {
    "id": "deal-020",
@@ -1572,7 +1573,7 @@
      "best": false
     }
    ],
-   "views": 724
+   "views": 726
   },
   {
    "id": "deal-018",
@@ -1641,7 +1642,7 @@
      "best": false
     }
    ],
-   "views": 1054
+   "views": 1055
   },
   {
    "id": "deal-017",
@@ -1986,7 +1987,7 @@
      "best": false
     }
    ],
-   "views": 129
+   "views": 131
   },
   {
    "id": "deal-012",
@@ -2511,7 +2512,7 @@
      "best": false
     }
    ],
-   "views": 1216
+   "views": 1217
   },
   {
    "id": "deal-005",
@@ -2871,5 +2872,5 @@
    "views": 184
   }
  ],
- "viewsAsOf": "2026-12-28"
+ "viewsAsOf": "2026-12-29"
 }
