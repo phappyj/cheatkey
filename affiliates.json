@@ -11,9 +11,10 @@
    "name": "Make.com",
    "url": "https://www.make.com/en/register?pc=cheatkey",
    "offer": "1 month Core plan free for new accounts",
-   "status": "active — en hub Hero Pick 2026-12-25 22:30 global short (1,000 free credits ÷ 288/day = 3.5 days; screens from our own 25 Dec 2026 free-org run) + section 03 card; earlier hero 2026-11-30 07:30",
+   "status": "active — returned to the top of the collapsed 'View all tested tools' list 2026-12-29 00:31 KST (badge 'Dec 25 pick · 1,000 free credits') when Fliki took the hero; en hub Hero Pick + section 03 2026-12-25 22:30 global short (1,000 free credits ÷ 288/day = 3.5 days; screens from our own 25 Dec 2026 free-org run); earlier hero 2026-11-30 07:30",
    "source": "PartnerStack (approved before network decline; dash.partnerstack.com shows '참여 중인 프로그램 없음' until 2026-12-02 reapply)",
    "placed_on": [
+    "en/index.html (collapsed 'View all tested tools' list top entry, 2026-12-29 00:31 KST — back in the list when Fliki took the hero; badge 'Dec 25 pick · 1,000 free credits')",
     "en/index.html (Hero Pick + section 03 '1,000 free credits sound generous — a 3-module flow eats them in 3.5 days', 2026-12-25 22:30 global short — replaced LoopCV; LoopCV returned to the top of the collapsed list as 'Dec 23 pick · 15 matched jobs'; Make.com left the collapsed list so the list keeps 14 entries)",
     "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'Make vs Zapier vs n8n: The Same Workflow Costs $2.70, $26.65 and €8.00 per 1,000 Runs' (2026-12-09): https://dev.to/workcheatkeyai/make-vs-zapier-vs-n8n-the-same-workflow-costs-270-2665-and-eu800-per-1000-runs-1ond",
     "en/index.html (Hero Pick + section 03 'Try today's pick, free', 2026-11-30 07:30 global short — replaced Klap; Klap moved to the collapsed list)",
@@ -264,12 +265,13 @@
    "payout": "$50 minimum, Wise on the 1st (payout email phappyj@gmail.com registered); PayPal on request above $50",
    "dashboard": "https://affiliates.fliki.ai",
    "partner_since": "2026-11-18",
-   "status": "active — en hub Hero Pick 2026-11-27 22:30 → demoted to the collapsed \"View all tested tools\" list 2026-11-28 07:30 (Submagic took the hero)",
+   "status": "active — en hub Hero Pick 2026-12-29 00:31 KST (28 Dec 22:30 BKK) global short: own 29 Dec 2026 run (819-char script → 9 scenes / 00:44, 720x1280 export, 0.8 of 3 credits) + section 03 card; earlier hero 2026-11-27 22:30 → collapsed list 2026-11-28 07:30 → hero again 2026-12-29",
    "rules": "No ads or promo/discount sites",
    "placed_on_2026_11_27": "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'Same Script, Two AI Video Tools: Fliki Exported While Pictory Was Still Rendering' (2026-11-27, free-plan test + Standard pricing; Fliki's BF code deliberately NOT used): https://dev.to/workcheatkeyai/same-script-two-ai-video-tools-fliki-exported-while-pictory-was-still-rendering-4c4f · https://medium.com/@workcheatkeyai/same-script-two-ai-video-tools-fliki-exported-while-pictory-was-still-rendering-bf90a01ef033",
    "test_2026_11_27": "Free plan, 792-char English script -> 11 scenes, 48.5 s, 'Jonah' multilingual English voice, auto headlines + burned-in subtitles; export 720p 1280x720 MP4 5.9 MB (downloads/uk-four-day-workweek-trial-results-revenue-stable-quit-rates-halved.mp4), watermark on free. Default voice was 'auto voice · Korean' from the KR account locale; longest sentence was split mid-clause across scenes 6-7. New free account created 2026-11-27 via Google phappyj@gmail.com (no card).",
    "pricing_checked_2026_11_27": "2026-11-27 14:12-14:14 KST on fliki.ai/pricing + the in-app plan picker: Free $0 3 credits/mo, 300 voices, 80+ languages, 720p, watermark, no card; Standard $28/user/mo (1,000 voices incl. 500 ultra-realistic, 1080p, videos to 15 min, no watermark, commercial rights); Premium $88/user/mo (600 credits, 2,000+ voices, 40-min videos, AI video clips, API); yearly billing halves the monthly rate and the in-app picker quoted Standard $14/mo = $168 first year then $336/yr; FAQ says 5 minutes of free audio/video per month while the calculator prices stock video at 0.5 credits/min",
    "placed_on": [
+    "en/index.html (Hero Pick + section 03 '819 characters in — a 44-second, 9-scene video out', 2026-12-29 00:31 KST global short — replaced Make.com; Make.com returned to the top of the collapsed list as 'Dec 25 pick · 1,000 free credits'; Fliki left the collapsed list so the list keeps 14 entries)",
     "en/index.html (collapsed 'View all tested tools' list — badge \"Yesterday's pick · 3 free credits\", 2026-11-28 07:30)",
     "en/index.html (section 03 'Try today's pick, free' card, 2026-11-27 22:30)",
     "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 2026-11-27 article 'I Ran Fliki and Pictory on the Same 700-Word Script'"
@@ -295,7 +297,36 @@
     "captured": "2026-11-27 22:38-22:43 KST on fliki.ai"
    },
    "video": "downloads/cheatkey-global-short-2026-11-27-2230-fliki.mp4 (22:30 global short, 13.44s, new Before/After format)",
-   "bundle": {}
+   "bundle": {},
+   "pricing_checked_2026_12_29": "2026-12-29 00:34-00:36 KST on fliki.ai/pricing, logged out (Monthly toggle): Free $0 — 3 credits/month, 300 voices across 80+ languages, stock images/clips/music, AI images & thumbnails, 720p with Fliki.ai watermark, no credit card required; Standard $28/user/month — 180 credits/month, 1,000 voices (500 ultra-realistic), 1080p without watermark, videos up to 15 minutes, 1 voice clone, 1 brand kit; Premium $88/user/month — 600 credits/month, 2,000+ voices (1,000+ ultra-realistic), videos up to 40 minutes, photo avatars, API. Compare table (Monthly): Free — Credits 3, Export length 5 minutes, Video resolution 720p, Scene limits 100, Standard voices 300; Standard — 180 / 15 min / 1080p / 200 / 1000; Premium — 600 / 40 min / 1080p / 300 / 2000+. FAQ: free plan includes 3 minutes of video a month at 720p with a Fliki watermark, or up to 12 minutes of voiceover; credits are charged per minute of audio generated or video exported; editing text and re-generating re-charges. The page showed a Christmas Sale banner (40% off annual with code FLIKINY40) — NOT used anywhere (Fliki affiliate rule: no ads/promo/discount promotion).",
+   "free_plan_2026_12_29": {
+    "plan": "Free monthly — $0, no credit card required",
+    "credits": "3 credits/month (≈3 min of finished video per FAQ; 1 credit ≈ 1 minute)",
+    "voices": "300 voices across 80+ languages",
+    "limits": "720p export with Fliki.ai watermark; 5-minute export cap; 100 scenes; workflows limited",
+    "checked_on": "2026-12-29 00:34-00:36 KST on fliki.ai/pricing (Monthly)"
+   },
+   "paid_plans_2026_12_29": {
+    "standard": "$28/user/month — 180 credits/month, 1,000 voices (500 ultra-realistic), 1080p without watermark, videos up to 15 min, 1 voice clone, 1 brand kit",
+    "premium": "$88/user/month — 600 credits/month, 2,000+ voices, videos up to 40 min, photo avatars, API",
+    "checked_on": "2026-12-29 00:34-00:36 KST on fliki.ai/pricing (Monthly)"
+   },
+   "test_2026_12_29": {
+    "account": "the user's free Fliki monthly plan (Google phappyj@gmail.com, active since 2026-11-27; usage page: 3.0 credits available before the run, 0.0 of 3 used)",
+    "script": "819 characters, 144 words (build-global-2026-12-28-2230-fliki/script.txt) — 'Most meetings start before anyone knows what decision they need. …'",
+    "settings": "Script to video; aspect ratio 9:16; scene per sentence; auto subtitles; voice Jonah (English, Clear professional) — the voice dialog opened on Korean because of the KR account locale and was switched to English by hand",
+    "timeline": "clicked Generate video ~00:39:50 KST → editor ready with the 9-scene timeline ~00:41:55 → Export 720p → ready 00:42 (dialog: 'Exported Dec 29, 12:42 am') → downloaded 00:44 KST; total ~4 min from paste to MP4",
+    "result": "9 scenes, 00:44 (scene durations 3.5 / 5.75 / 5.25 / 9 / 6.5 / 3.25 / 4.25 / 3.25 / 3.5 s). Scene 4 is the 9-second long sentence, kept whole (no mid-clause split this time). Exported MP4: 720x1280, 30 fps, 44.69 s, 7.56 MB, with the Fliki.ai watermark at top centre and burned-in captions.",
+    "credits_used": "0.8 of 3 credits (usage page after run: '2.2 credits available · Plan credits: 0.8 of 3 used (26%)', credits reset Jan 28, 2027) → ~1 credit per 56 s of this kind of video",
+    "auto_text": "Fliki wrote its own on-screen text: scene 1 headline 'Prepare Before You Invite' (Decision to make / Person responsible / Deadline to meet), scene 2 TIP + 'Align before you invite' (Decision needed / One clear owner / A firm deadline), and later 'cap it at twenty minutes', 'Make Room for Key Voices'",
+    "issues": "Headline 2 'Align before you invite' is yellow on a white notebook — low contrast, hard to read; scene 1 holds 3.5 s on an empty meeting room; the project title auto-set to 'how to run fewer meetings with prep before the invite'",
+    "screens": "browser/fliki-editor-2026-12-29-loaded-2026-12-29-004631.png, browser/fliki-usage-after-2026-12-29-2026-12-29-004512.png, browser/fliki-export-2026-12-29-ready-2026-12-29-004355.png, browser/fliki-pricing-2026-12-29-cards-2026-12-29-003543.png, browser/fliki-pricing-2026-12-29-compare2-2026-12-29-003554.png (copied to build-global-2026-12-28-2230-fliki/assets/)",
+    "export_file": "downloads/how-to-run-fewer-meetings-with-prep-before-the-invite.mp4 (720x1280, 30 fps, 44.69 s, 7,556,758 bytes)"
+   },
+   "honest_limit_2026_12_29": "Free plan is 3 credits/month (~3 min of video), 720p with a Fliki.ai watermark, 5-minute export cap, 100 scenes; this 44-second 9:16 video cost 0.8 of the 3 credits. In my run one auto headline sits yellow-on-white and is hard to read, and scene 1 holds 3.5 s on an empty meeting room. The voice dialog opened on Korean (account locale) and had to be switched to English.",
+   "video_2026_12_29": "downloads/cheatkey-global-short-2026-12-29-0031-fliki.mp4 (14.70s, 1080x1920, 30fps, 6 cuts, upload copy 2.0MB) — YouTube https://youtube.com/shorts/-HEamO9OvZY (public, title '819 Characters In. A 44-Second Video Out — 0.8 Credits. #Shorts', pinned first comment by @workcheatkeyai, English caption track replaced with the narration script) · TikTok https://www.tiktok.com/@workcheatkeyai/video/7724387919422590229 (public '모두') · contact sheet downloads/cheatkey-global-short-2026-12-29-contact.png · first frame downloads/cheatkey-global-short-2026-12-29-first.png",
+   "asr_note_2026_12_29": "Right after publish the English caption track was there but its one caption block (00:00-01:29) was empty — no ASR text. In the caption editor the script (5 narration sentences) was entered → auto-sync produced 3 blocks: 00:02-05:07 'One pasted script. A 44-second video back. Nine scenes, a voice, and captions.', 05:07-08:20 'It wrote the headline, the tip box, and the bullets.', 08:20-14:18 'It's Fliki. Free: three credits, 720p. Tap the channel name above and hit the bio link!' → 완료 → '영어 자막이 게시되었습니다.'",
+   "material_2026_12_29": "All product pixels are from our own 29 Dec 2026 run: frames of our own Fliki 9:16 export (t=1.5/6.0/11.5/15/33/43.5 s) and the Fliki editor screen (9 scenes, 00:44, script panel + timeline). The first cut crops the top 200 px of the export frame so the Fliki.ai watermark is not visible in the first 3 s (tool reveal at cut 5). Title: '819 Characters In. A 44-Second Video Out — 0.8 Credits. #Shorts'."
   },
   {
    "id": "rytr",
@@ -844,7 +875,7 @@
    "note": "Chatbase is built for customer-facing support/sales agents (Chat Bubble, Helpdesk, voice); the internal-docs route is the Slack channel ('Answer your own team's questions from internal docs'). Apply that framing when pitching it as an internal manual bot."
   }
  ],
- "_updated": "2026-12-25 23:10 KST — Make.com en-hub Hero Pick + 2026-12-25 22:30 global short (YouTube tlazRuA3Twc · TikTok 7723272394424536372); LoopCV back to the top of the collapsed list.",
+ "_updated": "2026-12-29 01:25 KST — Fliki en-hub Hero Pick + 2026-12-29 00:31 KST global short (YouTube -HEamO9OvZY · TikTok 7724387919422590229); Make.com back to the top of the collapsed list.",
  "_published_articles": [
   {
    "date": "2026-11-26 KST",
