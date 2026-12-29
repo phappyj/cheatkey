@@ -10,6 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="⚡ 직장인 치트키 — 오늘의 원픽 최저가">
 <meta property="og:description" content="3종 비교로 고른 오늘의 원픽 + 바로 쓰는 AI 치트키. 1탭으로 쿠팡 최저가 확인.">
+<link rel="canonical" href="https://phappyj.github.io/cheatkey/">
 <meta property="og:url" content="https://phappyj.github.io/cheatkey/">
 <meta property="og:image" content="https://phappyj.github.io/cheatkey/og.png">
 <meta property="og:image:width" content="1200">
@@ -175,6 +176,17 @@
   .hero-foot{
     display:flex;align-items:center;justify-content:space-between;gap:8px;
     margin:9px 3px 0;font-size:10.5px;color:var(--ink-3);font-weight:500;
+  }
+  /* 대가성 문구: 구매 버튼 바로 아래에 전문으로 (하단 푸터 문구는 그대로 유지) */
+  .hero-disc{
+    margin:6px 3px 0;font-size:10.5px;line-height:1.5;color:var(--ink-3);font-weight:500;
+    word-break:keep-all;
+  }
+  /* 큰 숫자 줄 옆 근거 칩: 비교표 가격으로 계산될 때만 표시 */
+  .hero-price .low{
+    font-size:11px;font-weight:800;letter-spacing:-0.01em;
+    color:var(--mint);background:var(--mint-soft);border:1px solid var(--mint-line);
+    padding:2px 6px;border-radius:6px;align-self:center;
   }
 
   /* ───────────── section ───────────── */
@@ -769,7 +781,7 @@
 <div class="sticky" id="sticky" aria-hidden="true">
   <div class="in">
     <span class="pr"><b id="sticky-price"></b><small id="sticky-name"></small></span>
-    <a class="go" id="sticky-go" href="#" target="_blank" rel="noopener sponsored">
+    <a class="go" id="sticky-go" href="#hero" target="_blank" rel="noopener sponsored">
       가격 확인
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
     </a>
@@ -1109,6 +1121,24 @@
     }).join(" · ");
   }
 
+  /* 비교표(comparison) 숫자 가격으로만 계산. 원픽 값이 나머지 모두보다 낮을 때만 문구를 돌려준다(같으면 표시 안 함). */
+  function cheapestTag(d) {
+    var c = Array.isArray(d && d.comparison) ? d.comparison.filter(function (o) { return o && typeof o === "object"; }) : [];
+    if (c.length < 2) return "";
+    var mine = Number(d.price);
+    if (!isFinite(mine) || mine <= 0) return "";
+    var others = [], selfSeen = false;
+    for (var i = 0; i < c.length; i++) {
+      var p = Number(c[i].price);
+      if (!isFinite(p) || p <= 0) return "";
+      if (!selfSeen && c[i].best === true && p === mine) { selfSeen = true; continue; }
+      others.push(p);
+    }
+    if (!selfSeen || !others.length) return "";
+    for (var j = 0; j < others.length; j++) { if (others[j] <= mine) return ""; }
+    return "비교한 " + c.length + "종 중 가장 저렴";
+  }
+
   /* ── 01 히어로 ── */
   var heroCta = null;
 
@@ -1144,6 +1174,10 @@
     if (d.discount) {
       priceHtml += '<span class="off">' + esc(String(d.discount).replace(/\s*할인$/, "")) + '</span>';
     }
+    /* 큰 숫자 줄: 비교표 다른 제품보다 원픽 값이 확실히 낮을 때만 "비교한 N종 중 가장 저렴".
+       쿠팡 전체 최저가라는 뜻이 아니라 같은 날 나란히 놓은 제품끼리의 비교라서 "최저가"라고 쓰지 않는다. */
+    var lowTag = cheapestTag(d);
+    if (priceHtml && lowTag) priceHtml += '<span class="low">' + esc(lowTag) + '</span>';
 
     /* CTA 문구: 누르면 무엇을 얻는지(할인가 확인)가 바로 보이게. 가격·할인율은 위 가격 블록과 겹치지 않게 뺀다 */
     var heroWon = formatWon(d.price);
@@ -1170,7 +1204,8 @@
       '<div class="hero-foot">' +
         '<span>' + esc(footLine(d.seller) || "쿠팡") + '</span>' +
         '<span>쿠팡 파트너스 링크</span>' +
-      '</div>';
+      '</div>' +
+      '<p class="hero-disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>';
 
     heroCta = document.getElementById("hero-cta");
     renderSticky(d);
