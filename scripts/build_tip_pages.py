@@ -38,6 +38,10 @@ TODAY = dt.date.today().isoformat()
 
 # 검색 유입용 제목·설명. 없으면 deals.json 값에서 자동 생성한다.
 SEO_OVERRIDES = {
+    "tip-023": {
+        "title": "Decktopus vs Gamma 비교 — 무료로 발표자료 PPTX 뽑기, 워터마크·한도·요금 실측 (2026-12-29) | 직장인 치트키",
+        "desc": "발표자료를 프롬프트 한 줄로 뽑는 Decktopus와 Gamma를 2026-12-29 요금 페이지에서 비교했습니다. Decktopus는 무료 플랜이 없고 가입 크레딧으로 3장까지(내보내기 차단·워터마크), Pro는 1장 5크레딧·월 750크레딧(약 150장)에 연 $9.99/월·3개월 $19.99·월 $24.99, PDF·PPT·PNG 내보내기. Gamma 무료는 가입 400크레딧(리필 없음)·프롬프트당 10장·PDF/PPTX/PNG/Google Slides 내보내기 가능하지만 'Made with Gamma' 배지가 붙고, Plus는 연 $10/월·월 $13/월에 1,500크레딧·배지 제거. 한국어 프롬프트 사용법과 복붙 프롬프트, 직접 확인하지 못한 한계까지 정리.",
+    },
     "tip-022": {
         "title": "약속 메일 캘린더 자동 등록 Make.com 사용법 — Gmail 라벨 하나로 미팅 일정 만들기 (무료 1,000크레딧) | 직장인 치트키",
         "desc": "약속이 잡힌 Gmail 메일에 라벨 '약속'을 붙이면, Make가 최대 15분 안에 본문을 읽어 Make AI Toolkit(Extract information from text)으로 날짜·시간·장소·제목을 뽑고 Google Calendar Create an Event로 일정을 만들고 라벨을 '등록완료'로 바꿉니다. 2026-12-24 make.com/pricing에서 확인한 무료 1,000크레딧·활성 시나리오 2개·15분 간격, Make AI Toolkit Free 주간 입력 토큰 200,000, Gmail Watch emails·Get an email·Update email labels와 Google Calendar Create an Event 모듈, 메일 1통 약 5크레딧이면 월 190통 안팎인 계산, 직접 돌려보지 못한 부분까지 정리했습니다.",
@@ -131,6 +135,11 @@ SEO_OVERRIDES = {
 # 첫 화면(히어로 직하) 카드용 문구. 없으면 deals.json 의 sub/note 에서 자동으로 만든다.
 # result: 이 툴이 해주는 핵심 결과 한 줄 / cta: 1탭 버튼 문구 / free: 무료 한도·주의점 한 줄
 HERO = {
+    "tip-023": {
+        "result": "발표자료 한 줄로 — 무료는 Gamma, 퀄리티는 Decktopus",
+        "cta": "Decktopus 3장 먼저 뽑아보기",
+        "free": "Decktopus 무료 3장(내보내기 X) · Gamma 무료 400크레딧(배지) · Pro 연 $9.99 vs Plus $10",
+    },
     "tip-022": {
         "result": "약속 메일 라벨 → 15분 안에 AI가 캘린더 일정으로",
         "cta": "Make 무료로 시작하기",

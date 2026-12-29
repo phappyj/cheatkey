@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Decktopus vs Gamma 비교 — 무료로 발표자료 PPTX 뽑기, 워터마크·한도·요금 실측 (2026-12-29) | 직장인 치트키</title>
+<meta name="description" content="발표자료를 프롬프트 한 줄로 뽑는 Decktopus와 Gamma를 2026-12-29 요금 페이지에서 비교했습니다. Decktopus는 무료 플랜이 없고 가입 크레딧으로 3장까지(내보내기 차단·워터마크), Pro는 1장 5크레딧·월 750크레딧(약 150장)에 연 $9.99/월·3개월 $19.99·월 $24.99, PDF·PPT·PNG 내보내기. Gamma 무료는 가입 400크레딧(리필 없음)·프롬프트당 10장·PDF/PPTX/PNG/Google Slides 내보내기 가능하지만 'Made with Gamma' 배지가 붙고, Plus는 연 $10/월·월 $13/월에 1,500크레딧·배지 제거. 한국어 프롬프트 사용법과 복붙 프롬프트, 직접 확인하지 못한 한계까지 정리.">
+<meta name="theme-color" content="#F8F9FA">
+<link rel="canonical" href="https://phappyj.github.io/cheatkey/tips/tip-023.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="직장인 치트키">
+<meta property="og:title" content="Decktopus vs Gamma 비교 — 무료로 발표자료 PPTX 뽑기, 워터마크·한도·요금 실측 (2026-12-29) | 직장인 치트키">
+<meta property="og:description" content="발표자료를 프롬프트 한 줄로 뽑는 Decktopus와 Gamma를 2026-12-29 요금 페이지에서 비교했습니다. Decktopus는 무료 플랜이 없고 가입 크레딧으로 3장까지(내보내기 차단·워터마크), Pro는 1장 5크레딧·월 750크레딧(약 150장)에 연 $9.99/월·3개월 $19.99·월 $24.99, PDF·PPT·PNG 내보내기. Gamma 무료는 가입 400크레딧(리필 없음)·프롬프트당 10장·PDF/PPTX/PNG/Google Slides 내보내기 가능하지만 'Made with Gamma' 배지가 붙고, Plus는 연 $10/월·월 $13/월에 1,500크레딧·배지 제거. 한국어 프롬프트 사용법과 복붙 프롬프트, 직접 확인하지 못한 한계까지 정리.">
+<meta property="og:url" content="https://phappyj.github.io/cheatkey/tips/tip-023.html">
+<meta property="og:image" content="https://phappyj.github.io/cheatkey/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Decktopus vs Gamma 비교 — 무료로 발표자료 PPTX 뽑기, 워터마크·한도·요금 실측 (2026-12-29) | 직장인 치트키">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Decktopus vs Gamma 비교 — 무료로 발표자료 PPTX 뽑기, 워터마크·한도·요금 실측 (2026-12-29) | 직장인 치트키">
+<meta name="twitter:description" content="발표자료를 프롬프트 한 줄로 뽑는 Decktopus와 Gamma를 2026-12-29 요금 페이지에서 비교했습니다. Decktopus는 무료 플랜이 없고 가입 크레딧으로 3장까지(내보내기 차단·워터마크), Pro는 1장 5크레딧·월 750크레딧(약 150장)에 연 $9.99/월·3개월 $19.99·월 $24.99, PDF·PPT·PNG 내보내기. Gamma 무료는 가입 400크레딧(리필 없음)·프롬프트당 10장·PDF/PPTX/PNG/Google Slides 내보내기 가능하지만 'Made with Gamma' 배지가 붙고, Plus는 연 $10/월·월 $13/월에 1,500크레딧·배지 제거. 한국어 프롬프트 사용법과 복붙 프롬프트, 직접 확인하지 못한 한계까지 정리.">
+<meta name="twitter:image" content="https://phappyj.github.io/cheatkey/og.png">
+<meta property="article:published_time" content="2026-12-29T08:30:00+09:00">
+<meta property="article:section" content="AI 치트키">
+<meta property="article:modified_time" content="2026-12-29T08:30:00+09:00">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23FFFFFF'/><text x='50' y='73' font-size='58' text-anchor='middle'>⚡</text></svg>">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --bg:#F8F9FA; --card:#FFFFFF; --line:#EAECEF; --line-2:#F1F2F4;
+    --ink:#111827; --ink-2:#6B7280; --ink-3:#9CA3AF;
+    --navy:#0F172A; --navy-2:#1E293B;
+    --mint:#0E9F6E; --mint-deep:#0B7A55; --mint-soft:#ECFDF5; --mint-line:#BBF0DD;
+    --coral:#F04438; --radius:18px; --max:560px;
+    --shadow:0 1px 2px rgba(17,24,39,.04), 0 10px 28px -20px rgba(17,24,39,.18);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  html{background:var(--bg);scroll-behavior:smooth}
+  body{
+    background:var(--bg); color:var(--ink);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",Roboto,sans-serif;
+    font-size:16px; line-height:1.55; letter-spacing:-0.012em;
+    -webkit-font-smoothing:antialiased; min-height:100dvh; word-break:keep-all;
+  }
+  a{color:inherit}
+  .nav{position:sticky;top:0;z-index:30;background:rgba(248,249,250,.9);
+    -webkit-backdrop-filter:saturate(160%) blur(14px);backdrop-filter:saturate(160%) blur(14px);
+    border-bottom:1px solid rgba(17,24,39,.06)}
+  .nav-in{max-width:var(--max);margin:0 auto;display:flex;align-items:center;gap:10px;
+    padding:calc(9px + env(safe-area-inset-top)) 18px 9px}
+  .brand{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:800;
+    letter-spacing:-0.02em;color:var(--ink);text-decoration:none;white-space:nowrap}
+  .brand .bolt{font-size:13px;line-height:1}
+  .nav .chip{margin-left:auto;display:inline-flex;align-items:center;font-size:11.5px;font-weight:700;
+    color:var(--ink-2);background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:5px 10px;text-decoration:none;white-space:nowrap}
+  .nav .chip:active{background:#F3F4F6}
+  .shell{max-width:var(--max);margin:0 auto;padding:0 18px 72px}
+  .crumb{display:flex;padding:14px 2px 0;font-size:12px;font-weight:700;color:var(--ink-2);
+    text-decoration:none;align-items:center;gap:5px}
+  .crumb .arw{color:var(--mint)}
+  .article{background:var(--card);border:1px solid var(--line);border-radius:22px;
+    box-shadow:var(--shadow);padding:20px 18px 18px;margin-top:10px}
+  .tag{display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:.05em;
+    color:var(--mint);background:var(--mint-soft);border:1px solid var(--mint-line);
+    border-radius:999px;padding:3px 9px;margin-bottom:11px}
+  h1{font-size:24px;line-height:1.34;font-weight:800;letter-spacing:-0.045em;margin:0 0 9px}
+  h1 .accent{color:var(--mint)}
+  .lede{margin:0 0 12px;color:var(--ink-2);font-size:13.2px;font-weight:500;line-height:1.62}
+  .meta{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:11px;font-weight:600;
+    color:var(--ink-3);padding-bottom:15px;border-bottom:1px solid var(--line-2)}
+  .meta .dot{color:#D1D5DB}
+  h2{display:flex;align-items:center;gap:8px;font-size:15.5px;font-weight:800;
+    letter-spacing:-0.03em;margin:24px 0 11px;line-height:1.3}
+  h2 .k{flex:0 0 auto;font-size:10px;font-weight:800;color:var(--mint);letter-spacing:.06em}
+  .steps{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+  .steps li{display:flex;align-items:flex-start;gap:10px;background:#FAFBFC;
+    border:1px solid var(--line-2);border-radius:12px;padding:11px 12px}
+  .steps .num{flex:0 0 21px;height:21px;border-radius:6px;background:#EEF0F3;color:var(--navy);
+    font-weight:800;font-size:11px;display:grid;place-items:center;margin-top:1px;
+    font-variant-numeric:tabular-nums}
+  .steps .body{min-width:0}
+  .steps .k{display:block;font-size:9.5px;font-weight:800;color:var(--mint);letter-spacing:.04em;margin-bottom:3px}
+  .steps .v{font-size:13.4px;font-weight:600;color:#374151;line-height:1.5}
+  .prompt{background:#F7F8FA;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .prompt-bar{display:flex;align-items:center;gap:8px;padding:8px 10px 8px 12px;
+    border-bottom:1px solid var(--line);background:#FCFCFD}
+  .prompt-bar .plabel{font-size:9px;font-weight:800;letter-spacing:.1em;color:var(--ink-3);text-transform:uppercase}
+  .prompt-bar .copy{margin-left:auto;appearance:none;border:1px solid var(--navy);background:var(--navy);
+    color:#fff;font:inherit;font-size:11.5px;font-weight:700;letter-spacing:-0.01em;
+    padding:7px 11px;border-radius:9px;cursor:pointer;display:inline-flex;align-items:center;gap:5px}
+  .prompt-bar .copy:active{transform:scale(.97)}
+  .prompt-bar .copy svg{width:12px;height:12px;color:#6EE7B7}
+  .prompt-bar .copy.done{background:var(--mint);border-color:var(--mint)}
+  .prompt-body{margin:0;padding:12px 13px 14px;font-family:inherit;font-size:12.6px;line-height:1.72;
+    color:#3F4753;white-space:pre-wrap;word-break:break-word}
+  .prompt-foot{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:9px}
+  .prompt-foot a{font-size:11.5px;font-weight:700;color:var(--ink-2);text-decoration:none;
+    border-bottom:1px solid var(--line);padding-bottom:1px}
+  .prompt-foot span{font-size:10.5px;color:var(--ink-3);font-weight:600}
+  .note{background:linear-gradient(180deg,#F7FCF9 0%,#F2FAF6 100%);border:1px solid #DCF3E8;
+    border-radius:14px;padding:13px 14px;margin:0}
+  .note .label{display:block;font-size:9.5px;font-weight:800;letter-spacing:.06em;
+    color:var(--mint-deep);margin-bottom:6px;text-transform:uppercase}
+  .note p{margin:0;font-size:12.4px;line-height:1.7;color:#42554C;font-weight:500}
+  .cta{display:block;margin-top:20px;text-decoration:none;background:var(--navy);color:#fff;
+    border-radius:15px;padding:15px 16px;box-shadow:0 14px 30px -22px rgba(15,23,42,.9)}
+  .cta:active{transform:scale(.99)}
+  .cta .lbl{display:block;font-size:9.5px;font-weight:800;letter-spacing:.08em;color:#6EE7B7;margin-bottom:5px}
+  .cta .txt{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:800;line-height:1.4;letter-spacing:-0.02em}
+  .cta .txt svg{flex:0 0 auto;width:15px;height:15px;color:#6EE7B7}
+  .fine{margin:8px 1px 0;font-size:10.5px;line-height:1.6;color:var(--ink-3);font-weight:500}
+  /* ── 첫 화면 히어로 CTA (모바일 첫 화면에서 바로 눌리는 1탭 버튼) ── */
+  .hero{margin:14px 0 2px;padding:13px 13px 12px;border:1px solid var(--mint-line);
+    border-radius:16px;background:linear-gradient(180deg,#F7FDFA 0%,#EFFAF5 100%)}
+  .hero .hc-k{display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:.06em;
+    color:var(--mint-deep);background:#fff;border:1px solid var(--mint-line);
+    border-radius:999px;padding:3px 8px;margin-bottom:8px}
+  .hero .hc-result{margin:0 0 11px;font-size:14.2px;font-weight:800;line-height:1.5;
+    letter-spacing:-0.035em;color:var(--ink)}
+  .hero-btn{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;
+    min-height:52px;padding:14px 15px;border:0;border-radius:13px;background:var(--mint-deep);
+    color:#fff;font:inherit;font-size:14.5px;font-weight:800;letter-spacing:-0.025em;
+    text-align:center;text-decoration:none;cursor:pointer;
+    box-shadow:0 10px 22px -14px rgba(11,122,85,.85)}
+  .hero-btn:active{transform:scale(.99)}
+  .hero-btn svg{flex:0 0 auto;width:15px;height:15px;color:#A7F3D0}
+  .hc-fine{margin:8px 1px 0;font-size:10.5px;line-height:1.55;color:#55655D;font-weight:600}
+  .hc-fine .aff{color:var(--ink-3);font-weight:600}
+  .mini-cta{display:flex;align-items:center;gap:8px;margin:9px 0 0;padding:11px 13px;
+    background:#fff;border:1px solid var(--mint-line);border-radius:12px;text-decoration:none}
+  .mini-cta:active{background:var(--mint-soft)}
+  .mini-cta .t{min-width:0;font-size:12.4px;font-weight:700;color:#374151;line-height:1.45;
+    letter-spacing:-0.02em}
+  .mini-cta .go{margin-left:auto;flex:0 0 auto;font-size:11.5px;font-weight:800;
+    color:var(--mint-deep);white-space:nowrap}
+  .more{margin-top:26px}
+  .more-head{display:flex;align-items:baseline;gap:8px;margin-bottom:10px;padding:0 2px}
+  .more-head b{font-size:13px;font-weight:800;letter-spacing:-0.03em}
+  .more-head a{margin-left:auto;font-size:11px;font-weight:700;color:var(--ink-2);text-decoration:none}
+  .more-list{display:grid;gap:8px}
+  .more-list a{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);
+    border-radius:14px;padding:13px 14px;box-shadow:0 1px 2px rgba(17,24,39,.03)}
+  .more-list a:active{border-color:#D8DBE0}
+  .more-list .t{display:block;font-size:13px;font-weight:800;letter-spacing:-0.03em;line-height:1.4;margin-bottom:3px}
+  .more-list .t .accent{color:var(--mint)}
+  .more-list .s{display:block;font-size:11px;font-weight:600;color:var(--ink-3)}
+  .back{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:22px;
+    text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:14px;font-size:12.5px;font-weight:800;color:var(--ink)}
+  .back .arw{color:var(--mint)}
+  footer{margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
+  .disclosure{font-size:11px;line-height:1.75;color:#6B7280;font-weight:500;
+    background:#F3F4F6;border-radius:12px;padding:12px 14px;margin:0}
+  .disclosure + .disclosure{margin-top:8px}
+  .colophon{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
+    margin-top:14px;font-size:10.5px;color:var(--ink-3);font-weight:500}
+  .privacy-line{margin:8px 0 0;font-size:10.5px;font-weight:600}
+  .privacy-line a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--line)}
+  .dot-sep{margin:0 4px;color:var(--ink-3)}
+  .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,14px);opacity:0;
+    pointer-events:none;background:var(--navy);color:#fff;font-size:12px;font-weight:700;
+    padding:10px 16px;border-radius:999px;transition:opacity .18s ease,transform .18s ease;z-index:60}
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+
+  /* ── 목록(/tips/) ── */
+  .list-head{background:var(--card);border:1px solid var(--line);border-radius:22px;
+    box-shadow:var(--shadow);padding:20px 18px 18px;margin-top:10px}
+  .list-head h1{margin-bottom:8px}
+  .list-head .lede{margin:0}
+  .tlist{display:grid;gap:10px;margin-top:16px}
+  .tlist a{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);
+    border-radius:16px;padding:15px 15px 14px;box-shadow:0 1px 2px rgba(17,24,39,.03)}
+  .tlist a:active{border-color:#D8DBE0}
+  .tlist .no{font-size:10px;font-weight:800;letter-spacing:.06em;color:var(--mint);margin-bottom:6px;display:block}
+  .tlist .t{display:block;font-size:15.5px;font-weight:800;letter-spacing:-0.04em;line-height:1.38;margin-bottom:5px}
+  .tlist .t .accent{color:var(--mint)}
+  .tlist .s{display:block;font-size:12px;line-height:1.6;color:var(--ink-2);font-weight:500}
+  .tlist .g{display:block;margin-top:8px;font-size:10.5px;font-weight:700;color:var(--ink-3)}
+  @media (min-width:520px){
+    h1{font-size:26px}
+    .article{padding:24px 22px 20px}
+  }
+</style>
+<!-- Google Analytics 4 (Work Cheatkey · G-E23M7R0R8N) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E23M7R0R8N"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-E23M7R0R8N');
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://phappyj.github.io/cheatkey/tips/tip-023.html#article",
+      "headline": "Decktopus vs Gamma 비교 — 무료로 발표자료 PPTX 뽑기, 워터마크·한도·요금 실측 (2026-12-29) | 직장인 치트키",
+      "description": "발표자료를 프롬프트 한 줄로 뽑는 Decktopus와 Gamma를 2026-12-29 요금 페이지에서 비교했습니다. Decktopus는 무료 플랜이 없고 가입 크레딧으로 3장까지(내보내기 차단·워터마크), Pro는 1장 5크레딧·월 750크레딧(약 150장)에 연 $9.99/월·3개월 $19.99·월 $24.99, PDF·PPT·PNG 내보내기. Gamma 무료는 가입 400크레딧(리필 없음)·프롬프트당 10장·PDF/PPTX/PNG/Google Slides 내보내기 가능하지만 'Made with Gamma' 배지가 붙고, Plus는 연 $10/월·월 $13/월에 1,500크레딧·배지 제거. 한국어 프롬프트 사용법과 복붙 프롬프트, 직접 확인하지 못한 한계까지 정리.",
+      "datePublished": "2026-12-29T08:30:00+09:00",
+      "dateModified": "2026-12-29T08:30:00+09:00",
+      "inLanguage": "ko-KR",
+      "image": [
+        "https://phappyj.github.io/cheatkey/og.png"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "직장인 치트키",
+        "url": "https://phappyj.github.io/cheatkey/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "직장인 치트키",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://phappyj.github.io/cheatkey/og.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://phappyj.github.io/cheatkey/tips/tip-023.html"
+      },
+      "articleSection": "AI · PPT·발표자료",
+      "keywords": "AI · PPT·발표자료, 월요일 발표 PPT 12장, Decktopus vs 무료 Gamma, Decktopus"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://phappyj.github.io/cheatkey/tips/tip-023.html#howto",
+      "name": "월요일 발표 PPT 12장, Decktopus vs 무료 Gamma",
+      "description": "발표자료를 프롬프트 한 줄로 뽑는 두 도구를 2026-12-29 라이브 요금 페이지에서 정면 비교했습니다. Decktopus는 무료 플랜이 없고 가입 크레딧으로 3장까지 만들 수 있지만 내보내기(PDF·PPT·PNG)가 막혀 있고 Decktopus 워터마크가 붙습니다.",
+      "inLanguage": "ko-KR",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "두 도구에 같은 프롬프트 한 줄 — 목적·장수·항목을 한국어로",
+          "text": "두 도구 모두 프롬프트를 한국어로 쓰면 한국어 슬라이드를 만듭니다(Decktopus는 2026-11-29 직접 생성해 확인, Gamma는 공식 도움말 안내). Decktopus는 Slides를 Auto, Language를 한국어로 두거나 첫 줄에 '한국어로'를 넣고, Gamma는 대시보드 프롬프트 바 아래 형식을 Presentation으로 고른 뒤 프롬프트 첫 줄에 '한국어로'와 장수를 적습니다. 장수는 Gamma 무료가 프롬프트당 10장까지인 반면, Decktopus는 장수를 지정해도 자동으로 늘어날 수 있습니다(11-29에 6장을 요청했더니 15장이 생성됨). 아래 복붙 프롬프트를 그대로 넣고 맨 아래 [내 상황] 세 줄만 채우세요. 두 도구 모두 내가 주지 않은 숫자·일정·실적은 [ ]로 비워 두라고 지시하는 게 핵심입니다 — AI가 그럴듯한 수치를 지어내는 걸 막는 가장 쉬운 방법입니다."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Decktopus — 무료 3장으로 맛보고, 내보내기는 Pro부터 (1장 5크레딧·월 750크레딧)",
+          "text": "가입하면 주는 무료 크레딧으로 3장짜리 발표자료를 한 번 만들어 볼 수 있습니다(Decktopus FAQ: 무료 플랜 없음, 가입 크레딧으로 3장). 다만 그 3장은 내보내기(PDF·PPT·PNG)를 누르면 결제창이 뜨고 Decktopus 워터마크가 붙습니다(도움말센터·2026-11-29 직접 확인). 슬라이드 1장에 5크레딧이라 3장은 15크레딧이고, Pro는 월 750크레딧(약 150장)에 PDF·PPT·PNG 내보내기, Loop 발표 연습 코칭, 버전 기록이 포함됩니다. 2026-12-29 요금 페이지 기준 Pro는 연 결제 월 $9.99(연 $119.88), 3개월 결제 월 $19.99(3개월 $59.97), 월 결제 $24.99입니다. Business는 좌석당 월 $19.99(연 $239.88/좌석)부터, 월 결제 $44.99에 월 1,000크레딧·팀 워크스페이스가 붙습니다. 학생은 코드 SUPPORTEDUCATION으로 50% 할인입니다. 화면 언어는 7개(영어·프랑스어·독일어·포르투갈어·스페인어·터키어·아랍어)뿐이라 한국어 UI는 없지만, 프롬프트를 한국어로 쓰면 한국어 슬라이드가 나오는 건 직접 확인했습니다. 11-29 테스트에서는 6장을 요청했는데 15장이 나왔고, 무료 크레딧으로는 그중 3장까지만 열렸습니다."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Gamma — 무료 400크레딧으로 PPTX까지, 배지와 리필 없음이 함정 (Plus 연 $10/월)",
+          "text": "Gamma 무료는 신용카드 없이 가입하면 400크레딧을 한 번 주고, 그 크레딧은 매달 리필되지 않습니다(친구 초대 시 추가). 프롬프트당 최대 10장까지 만들 수 있고, PDF·PPTX·PNG·Google Slides로 내보내기와 PDF·PPTX 가져오기까지 무료입니다. 대신 무료 플랜에서 PDF·PPTX로 내보내거나 공유·게시하면 'Made with Gamma' 배지가 붙습니다(도움말센터). 배지를 없애는 건 Plus부터로, 1,500크레딧/월·프롬프트당 100장·고급 이미지 모델이 포함되고 2026-12-29 기준 연 결제 월 $10(연 $120), 월 결제 $13입니다. Pro는 연 $20/월(월 $28)에 4,000크레딧, Ultra는 연 $99/월(월 $110)에 20,000크레딧입니다. 유료 크레딧은 최대 2배까지 이월됩니다. 인터페이스는 브라우저 언어를 따라가며 한국어를 지원하고, 프롬프트를 한국어로 쓰면 한국어로 생성됩니다(공식 도움말). 무료 배지가 신경 쓰이지 않고 개인 인쇄용이라면 브라우저 인쇄(Ctrl+P)는 배지 없이 나온다고 도움말에 적혀 있습니다."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "직장인 치트키",
+          "item": "https://phappyj.github.io/cheatkey/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AI 치트키 전체",
+          "item": "https://phappyj.github.io/cheatkey/tips/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "월요일 발표 PPT 12장, Decktopus vs 무료 Gamma"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="nav">
+  <div class="nav-in">
+    <a class="brand" href="../"><span class="bolt">⚡</span>직장인 치트키</a>
+    <a class="chip" href="../">허브로</a>
+  </div>
+</div>
+
+<div class="shell">
+  <a class="crumb" href="../"><span class="arw">←</span> 직장인 치트키 전체 허브로</a>
+
+  <main>
+    <article class="article">
+      <span class="tag">AI · PPT·발표자료 · 23</span>
+      <h1>월요일 발표 PPT 12장, <span class="accent">Decktopus</span> vs <span class="accent">무료 Gamma</span></h1>
+      <p class="lede">발표자료를 프롬프트 한 줄로 뽑는 두 도구를 2026-12-29 라이브 요금 페이지에서 정면 비교했습니다. Decktopus는 무료 플랜이 없고 가입 크레딧으로 3장까지 만들 수 있지만 내보내기(PDF·PPT·PNG)가 막혀 있고 Decktopus 워터마크가 붙습니다. Pro는 1장에 5크레딧, 월 750크레딧(약 150장)으로 연 결제 월 $9.99·3개월 $19.99·월 $24.99이고, 프롬프트를 한국어로 쓰면 한국어 슬라이드가 나옵니다(2026-11-29 직접 생성 확인). Gamma는 무료로 가입 시 400크레딧(리필 없음)을 주고 프롬프트당 10장, PDF·PPTX·PNG·Google Slides 내보내기를 무료로 허용하지만 무료 내보내기에는 'Made with Gamma' 배지가 붙습니다. Plus는 연 결제 월 $10·월 $13에 1,500크레딧과 배지 제거입니다. 결론은 '0원으로 내보내려면 Gamma, 한국어 디자인·발표 연습까지 원하면 Decktopus Pro'입니다.</p>
+      <div class="meta">
+        <span>2026. 12. 29.</span>
+        <span class="dot">·</span>
+        <span>읽는 데 9분</span>
+        <span class="dot">·</span>
+        <span>프롬프트 1탭 복사</span>
+      </div>
+
+      <section class="hero" aria-label="바로 시작하기">
+        <span class="hc-k">이 툴이 해주는 것</span>
+        <p class="hc-result">발표자료 한 줄로 — 무료는 Gamma, 퀄리티는 Decktopus</p>
+        <a class="hero-btn" href="https://www.decktopus.com?via=heejae" target="_blank" rel="noopener sponsored" data-aff="Decktopus" data-cat="AI Tips" data-id="tip-023" data-loc="tip_hero_cta"><span>Decktopus 3장 먼저 뽑아보기</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <p class="hc-fine"><span class="aff">제휴 링크</span> · Decktopus 무료 3장(내보내기 X) · Gamma 무료 400크레딧(배지) · Pro 연 $9.99 vs Plus $10</p>
+      </section>
+
+      <h2><span class="k">01</span>3단계면 끝</h2>
+      <ol class="steps"><li><span class="num">1</span><span class="body"><span class="k">두 도구에 같은 프롬프트 한 줄 — 목적·장수·항목을 한국어로</span><span class="v">두 도구 모두 프롬프트를 한국어로 쓰면 한국어 슬라이드를 만듭니다(Decktopus는 2026-11-29 직접 생성해 확인, Gamma는 공식 도움말 안내). Decktopus는 Slides를 Auto, Language를 한국어로 두거나 첫 줄에 '한국어로'를 넣고, Gamma는 대시보드 프롬프트 바 아래 형식을 Presentation으로 고른 뒤 프롬프트 첫 줄에 '한국어로'와 장수를 적습니다. 장수는 Gamma 무료가 프롬프트당 10장까지인 반면, Decktopus는 장수를 지정해도 자동으로 늘어날 수 있습니다(11-29에 6장을 요청했더니 15장이 생성됨). 아래 복붙 프롬프트를 그대로 넣고 맨 아래 [내 상황] 세 줄만 채우세요. 두 도구 모두 내가 주지 않은 숫자·일정·실적은 [ ]로 비워 두라고 지시하는 게 핵심입니다 — AI가 그럴듯한 수치를 지어내는 걸 막는 가장 쉬운 방법입니다.</span></span></li><li><span class="num">2</span><span class="body"><span class="k">Decktopus — 무료 3장으로 맛보고, 내보내기는 Pro부터 (1장 5크레딧·월 750크레딧)</span><span class="v">가입하면 주는 무료 크레딧으로 3장짜리 발표자료를 한 번 만들어 볼 수 있습니다(Decktopus FAQ: 무료 플랜 없음, 가입 크레딧으로 3장). 다만 그 3장은 내보내기(PDF·PPT·PNG)를 누르면 결제창이 뜨고 Decktopus 워터마크가 붙습니다(도움말센터·2026-11-29 직접 확인). 슬라이드 1장에 5크레딧이라 3장은 15크레딧이고, Pro는 월 750크레딧(약 150장)에 PDF·PPT·PNG 내보내기, Loop 발표 연습 코칭, 버전 기록이 포함됩니다. 2026-12-29 요금 페이지 기준 Pro는 연 결제 월 $9.99(연 $119.88), 3개월 결제 월 $19.99(3개월 $59.97), 월 결제 $24.99입니다. Business는 좌석당 월 $19.99(연 $239.88/좌석)부터, 월 결제 $44.99에 월 1,000크레딧·팀 워크스페이스가 붙습니다. 학생은 코드 SUPPORTEDUCATION으로 50% 할인입니다. 화면 언어는 7개(영어·프랑스어·독일어·포르투갈어·스페인어·터키어·아랍어)뿐이라 한국어 UI는 없지만, 프롬프트를 한국어로 쓰면 한국어 슬라이드가 나오는 건 직접 확인했습니다. 11-29 테스트에서는 6장을 요청했는데 15장이 나왔고, 무료 크레딧으로는 그중 3장까지만 열렸습니다.</span></span></li><li><span class="num">3</span><span class="body"><span class="k">Gamma — 무료 400크레딧으로 PPTX까지, 배지와 리필 없음이 함정 (Plus 연 $10/월)</span><span class="v">Gamma 무료는 신용카드 없이 가입하면 400크레딧을 한 번 주고, 그 크레딧은 매달 리필되지 않습니다(친구 초대 시 추가). 프롬프트당 최대 10장까지 만들 수 있고, PDF·PPTX·PNG·Google Slides로 내보내기와 PDF·PPTX 가져오기까지 무료입니다. 대신 무료 플랜에서 PDF·PPTX로 내보내거나 공유·게시하면 'Made with Gamma' 배지가 붙습니다(도움말센터). 배지를 없애는 건 Plus부터로, 1,500크레딧/월·프롬프트당 100장·고급 이미지 모델이 포함되고 2026-12-29 기준 연 결제 월 $10(연 $120), 월 결제 $13입니다. Pro는 연 $20/월(월 $28)에 4,000크레딧, Ultra는 연 $99/월(월 $110)에 20,000크레딧입니다. 유료 크레딧은 최대 2배까지 이월됩니다. 인터페이스는 브라우저 언어를 따라가며 한국어를 지원하고, 프롬프트를 한국어로 쓰면 한국어로 생성됩니다(공식 도움말). 무료 배지가 신경 쓰이지 않고 개인 인쇄용이라면 브라우저 인쇄(Ctrl+P)는 배지 없이 나온다고 도움말에 적혀 있습니다.</span></span></li></ol>
+      <a class="mini-cta" href="https://www.decktopus.com?via=heejae" target="_blank" rel="noopener sponsored"
+        data-aff="Decktopus" data-cat="AI Tips" data-id="tip-023"
+        data-loc="tip_after_steps">
+        <span class="t">이 3단계, Decktopus에서 그대로 해보기</span>
+        <span class="go">열어보기 →</span>
+      </a>
+    <h2><span class="k">02</span>복사해서 그대로 쓰는 프롬프트</h2>
+    <div class="prompt">
+      <div class="prompt-bar">
+        <span class="plabel">Prompt</span>
+        <button class="copy" type="button" data-copy="■ Decktopus·Gamma 공용 — 발표자료 한 줄로 뽑는 복붙 프롬프트
+
+너는 팀장님 보고용 주간 발표자료를 만드는 비서야. 아래 상황을 바탕으로 한국어 발표자료 6장을 만들어줘.
+
+[구성]
+1장 주간 요약 — 지난주 성과 1건과 이번 주 우선순위 3개를 표지에 바로
+2장 성과와 결과 — 한 일이 아니라 실제로 만든 결과 중심으로
+3장 실행 계획 — 이번 주 핵심 과업 · 완료 기준 · 담당 · 마감일
+4장 리스크 대응 — 문제와 대응 방향을 함께, 판단이 필요한 것은 따로 표시
+5장 요청사항 — 팀장님 판단이나 지원이 필요한 항목만
+6장 다음 주 — 가장 먼저 착수할 일 1개와 확인할 것
+
+[공통 규칙]
+- 내가 주지 않은 실적·일정·수치는 절대 만들지 말고 [ ]로 비워둘 것
+- 한 슬라이드에 문장 3개 이내, 20자 안쪽으로 끊을 것
+- '소중한 시간 내주셔서' 같은 상투적 인사 금지
+- 각 슬라이드 아래에 발표할 때 할 말을 한 줄로 달 것
+
+[도구별 설정]
+- Decktopus: Slides Auto · Language 한국어(또는 첫 줄에 '한국어로'). 장수는 자동으로 늘어날 수 있으니 필요 없는 장은 지울 것. 무료 크레딧은 3장까지만 열리고 내보내기는 Pro부터.
+- Gamma: 형식 Presentation · 프롬프트 첫 줄에 '한국어로' 명시. 무료는 프롬프트당 10장까지, 6장 요청이면 맞게 나옴. 무료 PDF·PPTX 내보내기에는 'Made with Gamma' 배지가 붙음.
+
+[내 상황]
+- 직무/부서:
+- 지난주 한 일 3가지:
+- 이번 주 우선순위:
+- 팀장님이 판단해줘야 할 것:" data-tip="tip-023">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg><span class="copy-label">복사하기</span>
+        </button>
+      </div>
+      <pre class="prompt-body">■ Decktopus·Gamma 공용 — 발표자료 한 줄로 뽑는 복붙 프롬프트
+
+너는 팀장님 보고용 주간 발표자료를 만드는 비서야. 아래 상황을 바탕으로 한국어 발표자료 6장을 만들어줘.
+
+[구성]
+1장 주간 요약 — 지난주 성과 1건과 이번 주 우선순위 3개를 표지에 바로
+2장 성과와 결과 — 한 일이 아니라 실제로 만든 결과 중심으로
+3장 실행 계획 — 이번 주 핵심 과업 · 완료 기준 · 담당 · 마감일
+4장 리스크 대응 — 문제와 대응 방향을 함께, 판단이 필요한 것은 따로 표시
+5장 요청사항 — 팀장님 판단이나 지원이 필요한 항목만
+6장 다음 주 — 가장 먼저 착수할 일 1개와 확인할 것
+
+[공통 규칙]
+- 내가 주지 않은 실적·일정·수치는 절대 만들지 말고 [ ]로 비워둘 것
+- 한 슬라이드에 문장 3개 이내, 20자 안쪽으로 끊을 것
+- '소중한 시간 내주셔서' 같은 상투적 인사 금지
+- 각 슬라이드 아래에 발표할 때 할 말을 한 줄로 달 것
+
+[도구별 설정]
+- Decktopus: Slides Auto · Language 한국어(또는 첫 줄에 '한국어로'). 장수는 자동으로 늘어날 수 있으니 필요 없는 장은 지울 것. 무료 크레딧은 3장까지만 열리고 내보내기는 Pro부터.
+- Gamma: 형식 Presentation · 프롬프트 첫 줄에 '한국어로' 명시. 무료는 프롬프트당 10장까지, 6장 요청이면 맞게 나옴. 무료 PDF·PPTX 내보내기에는 'Made with Gamma' 배지가 붙음.
+
+[내 상황]
+- 직무/부서:
+- 지난주 한 일 3가지:
+- 이번 주 우선순위:
+- 팀장님이 판단해줘야 할 것:</pre>
+    </div>
+    <div class="prompt-foot">
+      <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT에서 열기 ↗</a>
+      <span>복사해서 ChatGPT·클로드에 붙여넣으면 됩니다.</span>
+    </div>
+    <h2><span class="k">03</span>솔직한 무료·유료 조건</h2>
+    <aside class="note">
+      <span class="label">직접 확인한 조건</span>
+      <p>2026-12-29 10:35~10:55 KST에 공개 페이지만 열어 확인한 조건입니다. 새 계정 가입·결제·드래프트 생성은 하지 않았고, 영상 속 Decktopus 슬라이드는 2026-11-29에 실제로 생성한 화면, Gamma 슬라이드는 2026-11-30에 내보낸 PDF 첫 장(배지 포함)입니다. 확인한 것: ① decktopus.com/pricing(2026-12-29) — Pro 월 750 AI크레딧(~150장), PDF·PPT·PNG 내보내기, 연 $9.99/월(연 $119.88)·3개월 $19.99/월(3개월 $59.97)·월 $24.99, Business 좌석당 연 $19.99/월(연 $239.88)·3개월 $39.99/월·월 $44.99, 1,000크레딧/좌석·월 ② decktopus.com FAQ(2026-12-29) — 무료 플랜 없음, 신규 가입 크레딧으로 3장, 슬라이드 1장 5크레딧, 내보내기 PDF·PPT·PNG(표준/압축), 인터페이스 7개 언어(한국어 없음), 프롬프트 언어로 100개 이상 언어 생성, 학생 50% 할인 코드 SUPPORTEDUCATION ③ help.decktopus.com 'Can I use Decktopus without a subscription?' — 첫 덱은 무료지만 내보내기 불가·Decktopus 워터마크 ④ 2026-11-29 직접 생성 결과 — 한국어 프롬프트로 한국어 슬라이드 생성, 6장 요청에 15장 나옴, 무료 크레딧은 3장까지만 열리고 내보내기 클릭 시 결제창(decktopus-paywall-2026-11-30.png) ⑤ gamma.app/pricing(2026-12-29, Pay monthly/annual 전환 확인) — Free $0: 가입 400크레딧·프롬프트당 10장·PDF/PPTX/PNG/Google Slides 내보내기·PDF/PPTX 가져오기 / Plus 월 $13·연 $10/월($120): 1,500크레딧·100장·브랜딩 제거·고급 이미지 모델 / Pro 월 $28·연 $20/월($240): 4,000크레딧 / Ultra 월 $110·연 $99/월($1,188): 20,000크레딧 ⑥ help.gamma.app — Free 크레딧은 리필되지 않음, 무료플랜 PDF·PPTX 내보내기와 공유·게시·임베드에 'Made with Gamma' 배지, Plus부터 제거, Ctrl+P 브라우저 인쇄는 배지 없음, 유료 크레딧 2배 이월, 한국어 포함 여러 언어 지원(프롬프트를 그 언어로 쓰면 해당 언어로 생성). 확인하지 못한 것과 한계: ① 요금·크레딧은 조사 시점 기준이며 지역·계정·프로모션에 따라 달라질 수 있음 ② Gamma 무료 400크레딧으로 한국어 발표자료를 실제로 몇 장까지 만들 수 있는지는 직접 생성해 보지 않았음(Gamma는 크레딧 소모가 모델·길이·작업에 따라 달라진다고만 안내) ③ Gamma의 실제 한국어 문장 품질은 직접 생성해 비교하지 못했고, 공식 도움말상 '한국어로 프롬프트를 쓰면 한국어로 생성된다'는 안내만 확인함 ④ Decktopus의 한국어 품질은 11-29에 6장짜리 보고 덱 3장을 눈으로 본 것으로, 긴 덱·표·차트가 많은 덱의 품질은 확인하지 못함 ⑤ 무료 덱 3장·내보내기 차단은 11-29 실제 화면과 도움말 기준이며 오늘 새 계정으로 재확인하지는 않았음. (Decktopus 제휴 링크 · 첫 3회 결제 50% 커미션 · 가입 시 수수료를 받을 수 있습니다)</p>
+    </aside>
+      <h2><span class="k">04</span>한 번만 써볼 링크</h2>
+    <a class="cta" href="https://www.decktopus.com?via=heejae" target="_blank" rel="noopener sponsored" data-aff="Decktopus" data-cat="AI Tips" data-loc="tip_page">
+      <span class="lbl">이번 주에 한 번 써보기 · 제휴 링크</span>
+      <span class="txt">Decktopus 무료 크레딧으로 3장 먼저 뽑아보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a>
+    <p class="fine">가격·무료 범위는 결제 화면에서 최종 확인하세요. 링크를 통한 가입 시 수수료가 발생할 수 있습니다.</p>
+    </article>
+
+    <section class="more">
+      <div class="more-head">
+        <b>다른 AI 치트키</b>
+        <a href="./">전체 23개 →</a>
+      </div>
+      <div class="more-list"><a href="tip-022.html"><span class="t">약속 메일 12통, <span class="accent">캘린더 옮겨 적기</span>는 <span class="accent">라벨 하나</span>로</span><span class="s">AI · 일정·캘린더 · 3단계 + 복사용 프롬프트</span></a><a href="tip-021.html"><span class="t">계약서 30쪽 서명 전, <span class="accent">독소조항 3줄</span>만 <span class="accent">자동으로</span></span><span class="s">AI · 계약서 검토 · 3단계 + 복사용 프롬프트</span></a><a href="tip-020.html"><span class="t">출근길에 읽고 까먹는 메일, <span class="accent">별표 하나</span>로 <span class="accent">할 일·답장</span>까지</span><span class="s">AI · 메일·할 일 · 3단계 + 복사용 프롬프트</span></a></div>
+    </section>
+
+    <a class="back" href="../"><span class="arw">←</span> 직장인 치트키 전체 허브로</a>
+  </main>
+
+  <footer>
+    <p class="disclosure">
+      이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+    </p>
+    <p class="disclosure">
+      해외 AI 툴 제휴 활동의 일환으로, 링크를 통한 가입·결제 시 일정액의 수수료를 제공받습니다. 가격·무료 범위·요금제는 수시로 바뀌니 결제 직전 판매처에서 최종 확인해 주세요.
+    </p>
+    <div class="colophon">
+      <span>© 2026 직장인 치트키 · @cheatkey.work</span>
+      <span>자료 확인 2026. 11. 25.</span>
+    </div>
+    <p class="privacy-line">
+      <a href="../privacy.html">Privacy Policy · 개인정보처리방침</a>
+      <span class="dot-sep">·</span>
+      <a href="../terms.html">이용약관</a>
+      <span class="dot-sep">·</span>
+      <a href="../en/">English</a>
+    </p>
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ── GA4: 제휴 CTA 클릭 추적 (affiliate_click) ──
+   허브·팁·영문 툴 페이지 공통. data-aff 가 있거나, 아래 제휴 도메인으로 나가는
+   링크 클릭이면 GA4 로 affiliate_click 을 보냅니다.
+   파라미터: link_url, link_text, link_domain, page_type, item_id, channel
+   (+ 기존 리포트 호환용 tool_name, category, location) */
+(function () {
+  "use strict";
+  var AFF_HOSTS = /(^|\.)(coupang\.com|klap\.app|pictory\.ai|make\.com|quso\.ai|speakai\.co|decktopus\.com|loopcv\.pro|submagic\.co|fliki\.ai|rytr\.me|lunacal\.ai|dub\.co|originality\.ai|revid\.ai|taja\.ai|pixa\.com|getpixa\.link)$/;
+  function track(event, params) {
+    try { if (typeof gtag === "function") gtag("event", event, params || {}); } catch (e) {}
+  }
+  function pageType() {
+    var p = location.pathname;
+    if (/\/en\/tools(\/index\.html)?\/?$/.test(p)) return "tools_index";
+    if (/\/en\/tools\/[^\/]+\.html$/.test(p)) return "tool_page";
+    if (/\/en(\/index\.html)?\/?$/.test(p)) return "hub_en";
+    if (/\/tips(\/index\.html)?\/?$/.test(p)) return "tips_index";
+    if (/\/tips\/[^\/]+\.html$/.test(p)) return "tip_page";
+    return "hub_ko";
+  }
+  function up(el, name) {
+    var n = 0;
+    while (el && el.getAttribute && n < 6) {
+      var v = el.getAttribute(name);
+      if (v) return v;
+      el = el.parentElement; n++;
+    }
+    return "";
+  }
+  function itemId(a, host, url) {
+    var v = up(a, "data-id") || up(a, "data-deal") || up(a, "data-tip") || up(a, "data-tool");
+    if (v) return v;
+    var m = location.pathname.match(/\/(tip-\d+)\.html$/);
+    if (m) return m[1];
+    m = location.pathname.match(/\/tools\/([^\/]+)\.html$/);
+    if (m) return m[1];
+    m = location.search.match(/[?&]deal=([^&]+)/);
+    if (m) return decodeURIComponent(m[1]);
+    var slug = a.getAttribute("data-aff") || "";
+    if (!slug && /(^|\.)coupang\.com$/.test(host)) {
+      var seg = url.pathname.split("/").filter(Boolean).pop() || "";
+      slug = seg ? "coupang-" + seg : "coupang";
+    }
+    if (!slug) slug = host.replace(/^www\./, "").split(".").slice(-2).join("_");
+    return slug.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "");
+  }
+  function defaultTool(host) {
+    if (/(^|\.)coupang\.com$/.test(host)) return "Coupang";
+    if (/(^|\.)make\.com$/.test(host)) return "Make.com";
+    return "";
+  }
+  function defaultCat(host) {
+    if (/(^|\.)coupang\.com$/.test(host)) return "Deals";
+    if (/(^|\.)make\.com$/.test(host)) return "Automation";
+    return "";
+  }
+  function channel(host) {
+    if (/(^|\.)coupang\.com$/.test(host)) return "coupang_partners";
+    if (/(^|\.)klap\.app$/.test(host)) return "klap_referral";
+    if (/(^|\.)make\.com$/.test(host)) return "make_referral";
+    return "ai_tool_affiliate";
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest("a[href]") : null;
+    if (!a) return;
+    var url;
+    try { url = new URL(a.href, location.href); } catch (err) { return; }
+    if (url.protocol !== "http:" && url.protocol !== "https:") return;
+    var host = url.hostname.toLowerCase();
+    var aff = a.getAttribute("data-aff");
+    if (!aff && !AFF_HOSTS.test(host)) return;
+    var text = (a.textContent || "").replace(/\s+/g, " ").trim();
+    if (!text) text = a.getAttribute("aria-label") || "";
+    track("affiliate_click", {
+      link_url: url.href,
+      link_text: text.slice(0, 100),
+      link_domain: host,
+      page_type: pageType(),
+      item_id: itemId(a, host, url),
+      channel: channel(host),
+      tool_name: aff || defaultTool(host),
+      category: a.getAttribute("data-cat") || defaultCat(host),
+      location: a.getAttribute("data-loc") || pageType()
+    });
+  }, true);
+})();
+
+/* ── 프롬프트 복사 (prompt_copy) ── */
+(function () {
+  "use strict";
+  function track(event, params) {
+    try { if (typeof gtag === "function") gtag("event", event, params || {}); } catch (e) {}
+  }
+  var toast = document.getElementById("toast");
+  function showToast(msg) {
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add("on");
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(function () { toast.classList.remove("on"); }, 1800);
+  }
+  function legacyCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "-1000px";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest ? e.target.closest("[data-copy]") : null;
+    if (!btn) return;
+    var text = btn.getAttribute("data-copy") || "";
+    function done(ok) {
+      if (!ok) { showToast("복사가 안 되면 프롬프트를 길게 눌러 선택해 주세요"); return; }
+      btn.classList.add("done");
+      var label = btn.querySelector(".copy-label");
+      if (label) {
+        var prev = label.textContent;
+        label.textContent = "복사됨";
+        setTimeout(function () { label.textContent = prev; btn.classList.remove("done"); }, 1600);
+      }
+      showToast("프롬프트를 복사했습니다");
+      track("prompt_copy", { tip_id: btn.getAttribute("data-tip") || "" });
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(legacyCopy(text)); });
+    } else {
+      done(legacyCopy(text));
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
