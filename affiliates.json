@@ -870,12 +870,14 @@
    "video": "downloads/cheatkey-tip-reel-2026-12-03-0830.mp4 (10.2s, 6 paper-style cuts, BGM galactic_rap 0.28) — YouTube https://youtube.com/shorts/EqWeIIpY4gI",
    "placed_on": [
     "phappyj.github.io/cheatkey/tips/tip-016.html — tips[0] card, CTA link, 3-step guide (2026-12-03)",
-    "cheatkeywork.tistory.com/12 — AI 업무 자동화 (2026-12-03)"
+    "cheatkeywork.tistory.com/12 — AI 업무 자동화 (2026-12-03)",
+    "dev.to/workcheatkeyai + medium.com/@workcheatkeyai — 'Chatbase vs Tidio Lyro vs Intercom Fin: What 1,000 Support Conversations Actually Cost' (2026-12-30): https://dev.to/workcheatkeyai/chatbase-vs-tidio-lyro-vs-intercom-fin-what-1000-support-conversations-actually-cost-kc0 · https://medium.com/@workcheatkeyai/chatbase-vs-tidio-lyro-vs-intercom-fin-what-1-000-support-conversations-actually-cost-e426fdbe9795"
    ],
-   "note": "Chatbase is built for customer-facing support/sales agents (Chat Bubble, Helpdesk, voice); the internal-docs route is the Slack channel ('Answer your own team's questions from internal docs'). Apply that framing when pitching it as an internal manual bot."
+   "note": "Chatbase is built for customer-facing support/sales agents (Chat Bubble, Helpdesk, voice); the internal-docs route is the Slack channel ('Answer your own team's questions from internal docs'). Apply that framing when pitching it as an internal manual bot.",
+   "pricing_checked_2026_12_30": "2026-12-30 16:05-16:40 KST on chatbase.com/pricing (monthly and yearly toggles): Hobby $40/mo 700 credits / Basic $150 4,000 / Business $500 15,000; yearly $32/$120/$400 per month (20% off); auto-recharge $40 per 1,000 credits; add-ons extra agent $25/mo, remove branding $99/mo, extra storage $25 per 10MB/mo. Docs: 1-5 credits per AI reply by model (Auto 1, GPT-6.1 Sol/Terra 2, Claude 5.6 Sonnet 2, Gemini 3.8 Flash 2, GPT-5.5 4, Claude 5.5 Opus 5), Action reply 2x, Procedure adds, voice 6 credits/min. Terms §4.5 (7-day trial needs a payment method, auto-converts) and §5.1 ('Chatbase does not offer a free plan'). Worked examples: 1,000 conversations x 3 replies = 3,000 credits = $150 (Auto) / $230 (2-credit) / $310 (2-credit + 1 Action, 8,000 credits) / $500 (Opus, 15,000 credits)."
   }
  ],
- "_updated": "2026-12-29 01:19 KST — Fliki en-hub Hero Pick + 2026-12-29 00:31 KST global short (YouTube -HEamO9OvZY · TikTok 7724387919422590229); Make.com back to the top of the collapsed list.",
+ "_updated": "2026-12-30 16:50 KST — Global article 9th: 'Chatbase vs Tidio Lyro vs Intercom Fin: What 1,000 Support Conversations Actually Cost' (Dev.to + Medium); chatbase placed_on + pricing_checked_2026_12_30.",
  "_published_articles": [
   {
    "date": "2026-11-26 KST",
@@ -961,6 +963,30 @@
     "downloads/devto-2026-12-23.png",
     "downloads/medium-2026-12-23.png",
     "downloads/medium-2026-12-23-table.png"
+   ]
+  },
+  {
+   "date": "2026-12-30 KST",
+   "title": "Chatbase vs Tidio Lyro vs Intercom Fin: What 1,000 Support Conversations Actually Cost",
+   "devto": "https://dev.to/workcheatkeyai/chatbase-vs-tidio-lyro-vs-intercom-fin-what-1000-support-conversations-actually-cost-kc0",
+   "medium": "https://medium.com/@workcheatkeyai/chatbase-vs-tidio-lyro-vs-intercom-fin-what-1-000-support-conversations-actually-cost-e426fdbe9795",
+   "notes": "AI support-agent pricing comparison, first of its kind in this series. Live prices read 2026-12-30 16:05-16:40 KST: Chatbase (chatbase.com/pricing monthly/yearly + docs + terms): Hobby $40/mo 700 credits ($32 yearly), Basic $150/mo 4,000 ($120), Business $500/mo 15,000 ($400), auto-recharge $40/1,000 credits; 1-5 credits per AI reply by model (Auto 1 ... Claude 5.5 Opus 5), Action reply 2x, Procedure adds, voice 6 credits/min; Terms §4.5 trial needs a card and auto-converts, §5.1 'Chatbase does not offer a free plan'. Tidio (tidio.com/pricing With Lyro AI tab): Starter $39/mo 50 conversations (annual $33), Growth 100 $75 / 200 $140 / 300 $210 / 500 $350 / 750 $525 / 1,000 $700 (annual 100 $63 ... 1,000 $583), 10 seats, Auto-upgrade at 95%, self-serve max 1,000, Free = 50 human conv/mo + 100 Flows visitors + one-time 50 Lyro AI conv, 7-day no-card trial starts at signup with 100 conv; Human-only annual Starter $24/mo 100 conv. Intercom (intercom.com/pricing): Fin $0.99/outcome ($1.99 voice outcome), one outcome max per conversation, refunded if reopened; seats Essential $29 monthly (list $39) / $19 annual, Advanced $99/$85, Expert $139/$132, Copilot $35/$29; Fin on existing helpdesk $0.99/outcome min ~50 outcomes; 14-day trial. Intercom calculator at 1,000 conv & 76% default resolution: 760 outcomes $752.40 + 4 Advanced seats $340 = $1,092.40/mo. Measured Tidio run: new email account (no card), onboarding 8 questions, site URL phappyj.github.io/cheatkey/en/ scanned to 2 website sources (hub + terms.html), trial meter 'Lyro AI Growth [Trial] 100 AI + human conversations, 0/100 used, ends 6 Jan 2027'; Test Lyro chat: Q1 tools (13 of 15 hub tools listed in <6s, missed Pixa and Fliki), Q2 Make.com price (correct, omitted $10.59 monthly), Q3 refund policy (correctly said site has no payments); after 5 test exchanges meter still 0/100 used. Chatbase and Intercom accounts not created. Dev.to: AI disclosure 'Some AI (AI-assisted)' (public 'AI-assisted'), tags ai/saas/productivity/agents, cover downloads/cheatkey-article-cover-support-agent-2026-12-30-1000x420.png, HTTP 200. Affiliate links: link.chatbase.co/park-hee-jae x3 (top, after pricing table, 'Who should pay for what'), hub link x9. Medium: imported from noindex page https://phappyj.github.io/cheatkey/en/tmp/support-agent-cost-2026-12-30.html (3 tables as 1560px PNG figures), top merged paragraph split in the editor into deck / disclosure / 'Where to start', canonical set to the Dev.to URL (verified in live head), topics Artificial Intelligence / Productivity / SaaS, SEO description 135 chars; temp page now meta-refreshes to the Dev.to article. Medium curl 403 (Cloudflare) — verified logged-in live page + public RSS feed (medium.com/feed/@workcheatkeyai 200, new story at top). Screens: downloads/devto-cheatkey-2026-12-30.png, downloads/medium-cheatkey-2026-12-30.png, downloads/medium-cheatkey-2026-12-30-table.png.",
+   "files": [
+    "work/global-1230/article.md",
+    "work/global-1230/render_assets.py",
+    "work/global-1230/build_import_page.py",
+    "work/global-1230/notes.md",
+    "cheatkey-site/en/tmp/support-agent-cost-2026-12-30.html",
+    "cheatkey-site/en/tmp/support-agent-table-1-pricing-2026-12-30.png",
+    "cheatkey-site/en/tmp/support-agent-table-2-cost-2026-12-30.png",
+    "cheatkey-site/en/tmp/support-agent-table-3-breakeven-2026-12-30.png",
+    "cheatkey-site/en/tmp/support-agent-cover-2026-12-30.png",
+    "downloads/cheatkey-article-cover-support-agent-2026-12-30-1000x420.png"
+   ],
+   "screenshots": [
+    "downloads/devto-cheatkey-2026-12-30.png",
+    "downloads/medium-cheatkey-2026-12-30.png",
+    "downloads/medium-cheatkey-2026-12-30-table.png"
    ]
   }
  ]
