@@ -38,6 +38,10 @@ TODAY = dt.date.today().isoformat()
 
 # 검색 유입용 제목·설명. 없으면 deals.json 값에서 자동 생성한다.
 SEO_OVERRIDES = {
+    "tip-024": {
+        "title": "회의록 액션아이템 자동 정리 Make.com 사용법 — 회의록 1장 → 담당자별 할 일 시트 (무료 1,000크레딧) | 직장인 치트키",
+        "desc": "회의록을 구글 드라이브 '회의록' 폴더에 Google 문서로 저장하면 Make가 새 문서를 감지해 Google Docs Get Content of a Document로 본문을 읽고, Make AI Toolkit(Extract information from text)이 담당자·할 일·기한을 뽑아 구글시트 Add a Row로 담당자별 한 줄씩 쌓습니다. 2026-12-31 make.com/pricing에서 확인한 무료 1,000크레딧·활성 시나리오 2개·15분 간격·5분 실행, AI Toolkit Free 주간 입력 토큰 200,000과 입력 9,040토큰=1크레딧 요율, Watch Documents·Iterator·Google Sheets Add a Row 모듈, 회의록 1건 약 7~8크레딧이면 월 130건 안팎인 계산, 직접 돌려보지 못한 부분까지 정리했습니다.",
+    },
     "tip-023": {
         "title": "Decktopus vs Gamma 비교 — 무료로 발표자료 PPTX 뽑기, 워터마크·한도·요금 실측 (2026-12-29) | 직장인 치트키",
         "desc": "발표자료를 프롬프트 한 줄로 뽑는 Decktopus와 Gamma를 2026-12-29 요금 페이지에서 비교했습니다. Decktopus는 무료 플랜이 없고 가입 크레딧으로 3장까지(내보내기 차단·워터마크), Pro는 1장 5크레딧·월 750크레딧(약 150장)에 연 $9.99/월·3개월 $19.99·월 $24.99, PDF·PPT·PNG 내보내기. Gamma 무료는 가입 400크레딧(리필 없음)·프롬프트당 10장·PDF/PPTX/PNG/Google Slides 내보내기 가능하지만 'Made with Gamma' 배지가 붙고, Plus는 연 $10/월·월 $13/월에 1,500크레딧·배지 제거. 한국어 프롬프트 사용법과 복붙 프롬프트, 직접 확인하지 못한 한계까지 정리.",
@@ -135,6 +139,11 @@ SEO_OVERRIDES = {
 # 첫 화면(히어로 직하) 카드용 문구. 없으면 deals.json 의 sub/note 에서 자동으로 만든다.
 # result: 이 툴이 해주는 핵심 결과 한 줄 / cta: 1탭 버튼 문구 / free: 무료 한도·주의점 한 줄
 HERO = {
+    "tip-024": {
+        "result": "회의록 → 담당자·할 일·기한을 시트에 한 줄씩",
+        "cta": "Make 무료로 시작하기",
+        "free": "무료 월 1,000크레딧·15분 간격 · 회의록 1건 약 7~8크레딧이면 월 130건 안팎(추정)",
+    },
     "tip-023": {
         "result": "발표자료 한 줄로 — 무료는 Gamma, 퀄리티는 Decktopus",
         "cta": "Decktopus 3장 먼저 뽑아보기",
