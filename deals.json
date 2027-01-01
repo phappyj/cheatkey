@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "tips": [
   {
    "id": "tip-024",
@@ -733,7 +733,7 @@
      "best": false
     }
    ],
-   "views": 0
+   "views": 1215
   },
   {
    "id": "deal-033",
@@ -800,7 +800,7 @@
      "best": false
     }
    ],
-   "views": 126
+   "views": 125
   },
   {
    "id": "deal-032",
@@ -867,7 +867,7 @@
      "best": false
     }
    ],
-   "views": 1352
+   "views": 1359
   },
   {
    "id": "deal-031",
@@ -1005,7 +1005,7 @@
      "best": false
     }
    ],
-   "views": 104
+   "views": 105
   },
   {
    "id": "deal-029",
@@ -1350,7 +1350,7 @@
      "best": false
     }
    ],
-   "views": 97
+   "views": 98
   },
   {
    "id": "deal-024",
@@ -1626,7 +1626,7 @@
      "best": false
     }
    ],
-   "views": 1054
+   "views": 1057
   },
   {
    "id": "deal-020",
@@ -1764,7 +1764,7 @@
      "best": false
     }
    ],
-   "views": 726
+   "views": 727
   },
   {
    "id": "deal-018",
@@ -2703,7 +2703,7 @@
      "best": false
     }
    ],
-   "views": 1220
+   "views": 1226
   },
   {
    "id": "deal-005",
@@ -2779,7 +2779,7 @@
      "best": false
     }
    ],
-   "views": 231
+   "views": 232
   },
   {
    "id": "deal-004",
@@ -3063,5 +3063,5 @@
    "views": 184
   }
  ],
- "viewsAsOf": "2026-12-31"
+ "viewsAsOf": "2027-01-02"
 }
