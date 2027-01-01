@@ -592,9 +592,10 @@
    "dashboard": "https://www.revid.ai/affiliate",
    "platform": "In-app affiliate page (one-click join, no approval)",
    "partner_since": "2026-11-19",
-   "status": "active — link issued; moved from en hub Hero Pick to the collapsed tested-tools list 2026-11-29 07:30 (Klap took the hero); pricing re-read live 2026-11-28 22:37-22:44 KST",
+   "status": "active — en hub Hero Pick 2027-01-01 22:30 KST global short (my own first run on a free account, 1 Jan 2027: 215-char prompt → 26.81 s video, 5 scenes, 5 voice lines, 1 music track; estimate 'about 20 credits', sidebar 70 → 65; no free plan, export/download/publish need a paid plan) + section 03 card; earlier 11-22 and 11-28 global shorts (site/pricing screens only), dev.to list entry",
    "rules": "No coupon/deal sites, no brand-keyword ads, no self-referral, no ads-driven commissions",
    "placed_on": [
+    "en/index.html (Hero Pick + section 03 '215 characters in, a 26.81-second video out — estimate 20 credits, balance 70 → 65', 2027-01-01 22:30 KST global short — replaced Chatbase; Chatbase returned to the top of the collapsed list and Revid left the list, list stays 15)",
     "en/index.html (collapsed 'View all tested tools' list — badge 'Last night's pick · a few free credits', 2026-11-29 07:30)",
     "en/index.html (Hero Pick, 2026-11-28 22:30 global short — replaced Submagic)",
     "en/index.html (section 03 'Try today's pick, free' card, 2026-11-28 22:30)",
@@ -629,7 +630,21 @@
     "credits": "a typical 30-second video with Pro moving images and a voiceover costs 40-80 credits, so 2,000 credits ≈ 25-50 videos; credits refill at renewal and do not stack"
    },
    "video": "downloads/cheatkey-global-short-2026-11-28-2230-revid.mp4 (22:30 global short, 13.07s) — https://youtube.com/shorts/4OzHqgS9DLs + https://www.tiktok.com/@workcheatkeyai/video/7713222101968129301",
-   "asr_note": "YouTube auto-captions (ASR) generated for the 28 Nov 22:30 short; the Studio 자막 page errored ('오류가 발생했습니다') and saving a cleared track failed ('자막 트랙을 업데이트할 수 없습니다'), so the track could not be deleted this round — retry on a later run."
+   "asr_note": "YouTube auto-captions (ASR) generated for the 28 Nov 22:30 short; the Studio 자막 page errored ('오류가 발생했습니다') and saving a cleared track failed ('자막 트랙을 업데이트할 수 없습니다'), so the track could not be deleted this round — retry on a later run.",
+   "pricing_checked_2027_01_01": "2027-01-01 22:40-22:42 KST, revid.ai/pricing logged in (monthly toggle): Hobby $39/mo; Growth $99 → $39/mo, 2,000 AI credits/month ('Discount locked in forever'); Ultra $199/mo, 12,000 AI credits/month; FAQ: Elite $89/mo or $74 billed yearly, 5,000 credits; yearly Growth $32/mo, Ultra $166/mo; Ultra scales 30k $459, 50k $749, 100k $1,459, 200k $2,799; Credit Boost packs 1,000 $49, 4,000 $99, 10,000 $199, 100,000 $1,900 (one-time, do not expire); FAQ: 'A typical 30-second video with Pro moving images and a voiceover costs about 40 to 80 credits, so 2,000 credits cover roughly 25 to 50 of them a month'; FAQ: 'You can sign up without a credit card, and new accounts usually get free credits to try video generation. A free account can also search viral videos. You need a paid plan to export, download or publish a video. Regular creation uses the monthly credits that come with a paid plan.'; FAQ: 'Plan credits refill to your plan amount at each renewal; they do not stack month to month.'",
+   "measured_run_2027_01_01": {
+    "when": "2027-01-01 22:36-22:41 KST — my own free Revid account (Google sign-in phappyj@gmail.com, no card), brand-new",
+    "start_credits": "70 credits shown in the sidebar before the run (create screen screenshot 22:36:51 KST)",
+    "prompt": "Three email habits that save an office worker an hour a day. Habit one: reply in under two minutes or schedule it. Habit two: put the ask in the first sentence. Habit three: end every email with one clear next step. (215 characters)",
+    "settings": "9:16 · Animated AI images · Auto ~36 s · Auto voice · Auto music · low-cost model",
+    "estimate": "'Estimated cost: about 20 credits' on the create screen; Generate video clicked 22:36:5x KST",
+    "result": "Preview dialog: 'Three Email Habits to Save an Hour a Day' — editor shows 00:26.81, 5 voiceover blocks, 5 image blocks, 1 music track (educational-368418), captions burned in; 5 scenes; ready ~2 min later (preview screenshot 22:38:55 KST)",
+    "balance_after": "65 credits in the sidebar after the run (result screenshot 22:38:55 KST) → 70 → 65, 5 credits net",
+    "export": "Clicking Download opened the 'Join the growth loop' plan modal (Hobby $39 / Growth $99→$39 / Ultra $199); the video was not downloaded (no paid step taken)",
+    "note": "No first-person claim beyond this run; numbers quoted in the video are the visible estimate and the sidebar balance before/after."
+   },
+   "video_global_2027_01_01": "downloads/cheatkey-global-short-2027-01-01-2230-revid.mp4 (14.10s, 1080x1920, 30fps, 6 cuts, whiteboard theme, AndrewMultilingual +10%, BGM galactic_rap 0.09) — YouTube https://youtube.com/shorts/EFQvWW4B4e8 (공개, 첫 댓글 고정, 자동 동기화 영어 자막 게시) · TikTok https://www.tiktok.com/@workcheatkeyai/video/7725837721729535233 (모두)",
+   "material_2027_01_01": "build-global-2027-01-01-2230-revid/assets/ from browser/rv-*.png screenshots, 1 Jan 2027 22:36-22:41 KST: create.png (Prompt to Video + 'about 20 credits' + 70 credits), preview.png (result dialog, 65 credits), paywall.png ('Join the growth loop'), editor.png (00:26.81 timeline: 5 voiceover + 5 images + 1 music), pricing.png, fs_*.png (fullscreen preview frames 0.68 / 7.33 / 12.65 / 17.48 / 22.4 s)"
   },
   {
    "id": "loopcv",
@@ -850,7 +865,7 @@
    "dashboard": "https://partners.dub.co/programs/chatbase",
    "platform": "Dub.co Partner Network",
    "approved": "2026-12-02 (Dub email approved 2026-12-02 04:55 UTC / 13:55 KST)",
-   "status": "active — en hub Hero Pick 2026-12-30 22:30 KST global short (live chat on chatbase.com, 30 Dec 2026: Hobby 700 message credits a month → agents stop responding until 00:00 UTC on the 1st; auto-recharge $40 per 1,000; no free plan) + section 03 card; earlier tip-016 (2026-12-03 08:30 Korean short + hub + Tistory) and the 2026-12-30 Dev.to/Medium cost article",
+   "status": "active — en hub Hero Pick 2026-12-30 22:30 KST global short (live chat on chatbase.com, 30 Dec 2026: Hobby 700 message credits a month → agents stop responding until 00:00 UTC on the 1st; auto-recharge $40 per 1,000; no free plan) + section 03 card; earlier tip-016 (2026-12-03 08:30 Korean short + hub + Tistory) and the 2026-12-30 Dev.to/Medium cost article → returned to the top of the collapsed 'View all tested tools' list 2027-01-01 22:30 KST when Revid took the hero (badge 'Dec 30 pick · 700 credits'; list stays 15)",
    "rules": "Affiliate disclosure required; no brand-term bidding",
    "pricing_checked": "2026-12-03 08:37-08:41 KST on chatbase.co/pricing and /legal/terms: monthly Hobby $40 / Basic $150 / Business $500; yearly $32 / $120 / $400 per month (save $96 / $360 / $1,200 a year). Hobby: 700 message credits/mo, 1 agent, 2 members, 200 test credits, 5 AI actions, 2 procedures, 40MB training text. Add-ons: extra agent $25/mo, remove branding $99/mo, extra storage $25 per 10MB/mo, auto-recharge $40 per 1,000 credits.",
    "free_plan": {
@@ -869,6 +884,7 @@
    "pricing_2026_12_03": "Monthly Hobby $40 / Basic $150 / Business $500; yearly $32 / $120 / $400 per month billed annually (20% off).",
    "video": "downloads/cheatkey-tip-reel-2026-12-03-0830.mp4 (10.2s, 6 paper-style cuts, BGM galactic_rap 0.28) — YouTube https://youtube.com/shorts/EqWeIIpY4gI",
    "placed_on": [
+    "en/index.html (collapsed 'View all tested tools' list top entry, 2027-01-01 22:30 KST global short — back in the list when Revid took the hero; badge 'Dec 30 pick · 700 credits')",
     "en/index.html (Hero Pick + section 03 '700 credits a month — then your agent stops answering until 00:00 UTC on the 1st', 2026-12-30 22:30 KST global short — replaced Fliki; Fliki returned to the top of the collapsed list as 'Dec 29 pick · 9 scenes, 00:44'; list now 15 entries)",
     "phappyj.github.io/cheatkey/tips/tip-016.html — tips[0] card, CTA link, 3-step guide (2026-12-03)",
     "cheatkeywork.tistory.com/12 — AI 업무 자동화 (2026-12-03)",
@@ -890,7 +906,7 @@
    "material_2026_12_30": "build-global-2026-12-30-2230-chatbase/assets/ (docs.png, q1.png, q1b.png, q2.png, q2head.png) from browser/cb-*.png screenshots, 30 Dec 2026 22:36-22:44 KST"
   }
  ],
- "_updated": "2026-12-30 23:35 KST — 2026-12-30 22:30 KST global short published: YouTube https://youtube.com/shorts/WIyRtUGvjUU + TikTok https://www.tiktok.com/@workcheatkeyai/video/7725099817331854598; en hub Hero Pick → Chatbase (commit 91c8300); Fliki back to collapsed list. Previous: Global article 9th + chatbase pricing_checked_2026_12_30.",
+ "_updated": "2027-01-01 22:55 KST — 2027-01-01 22:30 KST global short published: YouTube https://youtube.com/shorts/EFQvWW4B4e8 + TikTok https://www.tiktok.com/@workcheatkeyai/video/7725837721729535233; en hub Hero Pick → Revid (commit pending); Chatbase back to the top of the collapsed list. Previous: 2026-12-30 22:30 KST Chatbase.",
  "_published_articles": [
   {
    "date": "2026-11-26 KST",
